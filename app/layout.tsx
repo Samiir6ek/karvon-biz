@@ -22,6 +22,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://karvon-biz.uz"),
   title: "Karvon — Xalqaro biznes ta’limi har bir o‘zbek o‘quvchisi uchun",
   description:
     "Cambridge A-Level va IB standartlari asosida o‘zbek tilidagi bepul biznes darslari va 24 ta real kompaniya tahlili.",
@@ -29,6 +30,9 @@ export const metadata: Metadata = {
     title: "Karvon — Xalqaro biznes ta’limi har bir o‘zbek o‘quvchisi uchun",
     description:
       "Cambridge A-Level va IB standartlari asosida o‘zbek tilidagi bepul biznes darslari va 24 ta real kompaniya tahlili.",
+  },
+  verification: {
+    google: "cVN39U-uOlWasNH3h-CGGWNRtSEH_mNoln_wbCBn0fs",
   },
 };
 
