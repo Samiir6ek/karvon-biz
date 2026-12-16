@@ -42,7 +42,7 @@ export function Navbar() {
 
         <div className="hidden lg:block">
           <a
-            href="https://t.me/karvon_edu"
+            href="https://t.me/karvon_biz"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-1 rounded-full bg-(--color-teal) px-4 py-2 text-sm font-semibold text-white transition-opacity hover:opacity-90"
@@ -78,7 +78,7 @@ export function Navbar() {
             </Link>
           ))}
           <a
-            href="https://t.me/karvon_edu"
+            href="https://t.me/karvon_biz"
             target="_blank"
             rel="noopener noreferrer"
             className="mt-2 flex items-center justify-center gap-1 rounded-full bg-(--color-teal) px-4 py-2.5 text-sm font-semibold text-white"

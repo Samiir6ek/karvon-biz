@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { X, Download, ArrowRight, RotateCcw, Share2 } from "lucide-react";
 import Link from "next/link";
 import { getTrack } from "@/data/curriculum";
@@ -501,9 +501,27 @@ export function ProofCardModal({
 }) {
   const [name, setName] = useState("");
   const [sharing, setSharing] = useState(false);
+  const [previewScale, setPreviewScale] = useState(1);
+  const previewContainerRef = useRef<HTMLDivElement | null>(null);
   const exportCanvasRef = useRef<HTMLCanvasElement | null>(null);
   const title = getTrack(trackId)?.titleUz ?? trackTitle;
   const bekatLabel = String(trackId).padStart(2, "0");
+
+  // Scale the fixed 1600x1008 design canvas to fit the container width via a
+  // plain CSS transform (rather than an <svg>+<foreignObject> viewBox scale,
+  // which several WebKit/Safari versions fail to apply to embedded HTML,
+  // clipping the right/bottom of the card) so every element scales
+  // identically regardless of modal width or browser.
+  useEffect(() => {
+    const container = previewContainerRef.current;
+    if (!container) return;
+    const observer = new ResizeObserver((entries) => {
+      const width = entries[0]?.contentRect.width;
+      if (width) setPreviewScale(width / CARD_W);
+    });
+    observer.observe(container);
+    return () => observer.disconnect();
+  }, []);
 
   // Strictly locked until the student has actually passed (score >= 4/5).
   if (score < 4) return null;
@@ -569,21 +587,25 @@ export function ProofCardModal({
         </div>
 
         {/*
-          Fixed 1600x1008 design canvas scaled proportionally via an <svg viewBox>
-          + <foreignObject>, so every element (logo, type, medallion) scales
-          identically regardless of modal width — the exact same numbers the
-          1600x1008 PNG exporter below uses.
+          Fixed 1600x1008 design canvas, scaled to fit the container width via
+          a ResizeObserver-driven CSS transform, so every element (logo, type,
+          medallion) scales identically regardless of modal width or browser —
+          the exact same numbers the 1600x1008 PNG exporter below uses.
         */}
         <div
+          ref={previewContainerRef}
           className="relative mx-auto mb-4 w-full max-w-[560px] overflow-hidden rounded-[28px]"
           style={{ aspectRatio: `${CARD_W} / ${CARD_H}` }}
         >
-          <svg
-            viewBox={`0 0 ${CARD_W} ${CARD_H}`}
-            className="absolute inset-0 h-full w-full"
-            xmlns="http://www.w3.org/2000/svg"
+          <div
+            className="absolute left-0 top-0 overflow-hidden rounded-[28px]"
+            style={{
+              width: CARD_W,
+              height: CARD_H,
+              transform: `scale(${previewScale})`,
+              transformOrigin: "top left",
+            }}
           >
-            <foreignObject x="0" y="0" width={CARD_W} height={CARD_H}>
               <div
                 className="relative h-full w-full overflow-hidden rounded-[28px]"
                 style={{
@@ -743,8 +765,7 @@ export function ProofCardModal({
                   KARVON.UZ
                 </div>
               </div>
-            </foreignObject>
-          </svg>
+          </div>
         </div>
 
         <input

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { companyStories } from "@/data/companyStories";
+import { Card } from "@/components/ui/Card";
 
 export const metadata = {
   title: "Hafta Hikoyasi | Karvon",
@@ -53,6 +54,25 @@ export default function StoriesPage() {
           </Link>
         ))}
       </div>
+
+      <Card className="mt-10 flex flex-col items-center gap-4 text-center sm:flex-row sm:justify-between sm:text-left">
+        <div>
+          <p className="font-heading font-bold text-(--color-slate)">
+            Har hafta yangi hikoyani birinchi bo‘lib o‘qing
+          </p>
+          <p className="mt-1 text-sm text-(--color-slate)/60">
+            Telegram kanalimizga qo‘shiling — yangi son chiqqanda darhol xabar beramiz.
+          </p>
+        </div>
+        <a
+          href="https://t.me/karvon_biz"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex items-center gap-2 rounded-full bg-(--color-teal) px-5 py-2.5 text-sm font-semibold text-white"
+        >
+          Telegram <ArrowRight size={15} />
+        </a>
+      </Card>
     </div>
   );
 }

@@ -88,7 +88,7 @@ export default function VideosPage() {
         </div>
         <div className="flex gap-3">
           <a
-            href="https://t.me/karvon_edu"
+            href="https://t.me/karvon_biz"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 rounded-full bg-(--color-teal) px-5 py-2.5 text-sm font-semibold text-white"

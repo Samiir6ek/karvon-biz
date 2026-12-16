@@ -25,7 +25,7 @@ export default function Home() {
               Darslarni boshlash <ArrowRight size={16} />
             </Link>
             <a
-              href="https://t.me/karvon_edu"
+              href="https://t.me/karvon_biz"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-2 rounded-full border border-[#9E2A2B] bg-white px-6 py-3 text-sm font-semibold text-[#9E2A2B] transition-colors hover:bg-[#9E2A2B]/5"

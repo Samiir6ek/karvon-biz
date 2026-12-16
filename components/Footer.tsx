@@ -29,7 +29,7 @@ export function Footer() {
 
         <div className="flex items-center gap-4">
           <a
-            href="https://t.me/karvon_edu"
+            href="https://t.me/karvon_biz"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Telegram"
@@ -40,7 +40,7 @@ export function Footer() {
             </svg>
           </a>
           <a
-            href="https://instagram.com/karvon_edu"
+            href="https://www.instagram.com/karvon.biz/"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Instagram"
@@ -53,8 +53,9 @@ export function Footer() {
             </svg>
           </a>
           <a
-            href="mailto:hello@karvon.uz"
-            aria-label="Email"
+            href="mailto:info@karvon-biz.uz"
+            title="info@karvon-biz.uz"
+            aria-label="Email: info@karvon-biz.uz"
             className="text-slate-400 transition-colors hover:text-white"
           >
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
