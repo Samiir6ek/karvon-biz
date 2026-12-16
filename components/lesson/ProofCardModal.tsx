@@ -4,7 +4,6 @@ import { useEffect, useRef, useState } from "react";
 import { X, Download, ArrowRight, RotateCcw, Share2 } from "lucide-react";
 import Link from "next/link";
 import { getTrack } from "@/data/curriculum";
-import { KarvonLogo } from "@/components/KarvonLogo";
 
 // Single fixed coordinate system shared by the on-screen preview and the
 // PNG exporter, so every element scales identically regardless of modal width.
@@ -417,9 +416,10 @@ async function drawProofCard(
   ctx.restore();
 }
 
-function GirihMedallion({ num }: { num: string }) {
+/** Girih medallion graphic only (no enclosing <svg>), for embedding at any size via a parent nested <svg>. */
+function GirihMedallionContent({ num }: { num: string }) {
   return (
-    <svg viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg" className="h-full w-full">
+    <>
       <polygon
         points="120,8 148,46 196,44 194,92 232,120 194,148 196,196 148,194 120,232 92,194 44,196 46,148 8,120 46,92 44,44 92,46"
         fill={LAPIS_2}
@@ -432,8 +432,8 @@ function GirihMedallion({ num }: { num: string }) {
           <polygon points="158,48 182,58 172,82 148,72" fill={CRIMSON} stroke={BRASS} strokeWidth="2" />
         </g>
       ))}
-      <rect x="64" y="64" width="112" height="112" stroke={BRASS} strokeWidth="3.5" />
-      <rect x="64" y="64" width="112" height="112" transform="rotate(45 120 120)" stroke={BRASS} strokeWidth="3.5" />
+      <rect x="64" y="64" width="112" height="112" stroke={BRASS} strokeWidth="3.5" fill="none" />
+      <rect x="64" y="64" width="112" height="112" transform="rotate(45 120 120)" stroke={BRASS} strokeWidth="3.5" fill="none" />
       <polygon
         points="120,66 158,82 174,120 158,158 120,174 82,158 66,120 82,82"
         fill={LAPIS_CORE}
@@ -452,35 +452,60 @@ function GirihMedallion({ num }: { num: string }) {
       >
         {num}
       </text>
-    </svg>
+    </>
   );
 }
 
-function IkatWatermark({ style }: { style?: React.CSSProperties }) {
+/** Karvon's Do‘ppi-K mark, light (white-on-dark) variant, path data only for embedding in a parent nested <svg>. */
+function KarvonMarkLight() {
   return (
-    <svg
-      viewBox="-14 0 154 164"
-      className="absolute"
-      style={style}
-      xmlns="http://www.w3.org/2000/svg"
-      aria-hidden="true"
-    >
-      <path d={IKAT_WATERMARK_PATH} fill={IKAT_CREAM} opacity="0.14" />
-      <path d={IKAT_WATERMARK_PATH} fill={IKAT_BLUE} opacity="0.14" transform="translate(10,8) scale(0.85)" />
-    </svg>
-  );
-}
-
-function TripleDiamondRule() {
-  return (
-    <svg viewBox="0 0 120 14" className="h-3.5 w-28" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <line x1="0" y1="7" x2="120" y2="7" stroke={GOLD} strokeWidth="0.6" />
-      <g stroke={GOLD} strokeWidth="0.9" fill="none">
-        <rect x="46" y="2.5" width="9" height="9" transform="rotate(45 50.5 7)" />
-        <rect x="55.5" y="1.5" width="11" height="11" transform="rotate(45 61 7)" fill={GOLD} />
-        <rect x="65" y="2.5" width="9" height="9" transform="rotate(45 69.5 7)" />
-      </g>
-    </svg>
+    <>
+      <path d="M8 12L17 5L26 12V58H8V12Z" fill="#FFFFFF" />
+      <path d="M10.5 13.2L17 8L23.5 13.2V55.5H10.5V13.2Z" stroke="#133B5C" strokeWidth="1.2" fill="none" />
+      <rect x="12" y="14.5" width="10" height="39.5" stroke="#D97706" strokeWidth="0.9" fill="none" />
+      <path d="M12.5 18H15.5V15.5M21.5 18H18.5V15.5" stroke="#133B5C" strokeWidth="1.1" fill="none" />
+      <path d="M12.5 50.5H15.5V53M21.5 50.5H18.5V53" stroke="#133B5C" strokeWidth="1.1" fill="none" />
+      <path
+        d="M17 22.5C20.5 26 21.5 31.5 20.5 36.5C19.6 40.5 17.5 43.5 15.2 44.5C13.5 43 13 39.5 14 35.5C15 31.5 13.8 27 17 22.5Z"
+        fill="#9E2A2B"
+        stroke="#133B5C"
+        strokeWidth="1.3"
+      />
+      <path
+        d="M17 27.5C18.7 29.8 19.2 33.2 18.4 36.2C17.8 38.4 16.6 40 15.6 40.5C15 39.4 15 37.3 15.6 34.8C16.2 32.3 15.6 29.8 17 27.5Z"
+        fill="#D97706"
+      />
+      <path
+        d="M26 31.5C32.5 24 41.5 14.5 55 11.5C50 20.5 42.5 28.5 31.5 33.5L26 31.5Z"
+        fill="#9E2A2B"
+        stroke="#FFFFFF"
+        strokeWidth="2.2"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M28.5 31.2C34.5 24.5 42 17.2 51.2 14.2"
+        stroke="#133B5C"
+        strokeWidth="1.1"
+        strokeDasharray="2 1.8"
+        strokeLinecap="round"
+        fill="none"
+      />
+      <path
+        d="M26 34.5L31.5 32.5C42.5 37.5 50 45.5 55 54.5C41.5 51.5 32.5 42 26 34.5Z"
+        fill="#9E2A2B"
+        stroke="#FFFFFF"
+        strokeWidth="2.2"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M28.5 34.8C34.5 41.5 42 48.8 51.2 51.8"
+        stroke="#133B5C"
+        strokeWidth="1.1"
+        strokeDasharray="2 1.8"
+        strokeLinecap="round"
+        fill="none"
+      />
+    </>
   );
 }
 
@@ -501,27 +526,34 @@ export function ProofCardModal({
 }) {
   const [name, setName] = useState("");
   const [sharing, setSharing] = useState(false);
-  const [previewScale, setPreviewScale] = useState(1);
-  const previewContainerRef = useRef<HTMLDivElement | null>(null);
   const exportCanvasRef = useRef<HTMLCanvasElement | null>(null);
   const title = getTrack(trackId)?.titleUz ?? trackTitle;
   const bekatLabel = String(trackId).padStart(2, "0");
+  const fullTitle = `${trackId}-Bekat: ${toSentenceCase(title)}`;
 
-  // Scale the fixed 1600x1008 design canvas to fit the container width via a
-  // plain CSS transform (rather than an <svg>+<foreignObject> viewBox scale,
-  // which several WebKit/Safari versions fail to apply to embedded HTML,
-  // clipping the right/bottom of the card) so every element scales
-  // identically regardless of modal width or browser.
+  // Wrapped title lines for the native-SVG preview below, measured with the
+  // exact font/width the 1600x1008 PNG exporter uses, so both wrap identically.
+  const [titleLines, setTitleLines] = useState<string[]>(() => {
+    if (typeof document === "undefined") return [fullTitle];
+    const ctx = document.createElement("canvas").getContext("2d");
+    if (!ctx) return [fullTitle];
+    ctx.font = `800 68px ${HEADING_FONT}`;
+    return wrapText(ctx, fullTitle, 740).slice(0, 3);
+  });
+
   useEffect(() => {
-    const container = previewContainerRef.current;
-    if (!container) return;
-    const observer = new ResizeObserver((entries) => {
-      const width = entries[0]?.contentRect.width;
-      if (width) setPreviewScale(width / CARD_W);
+    let cancelled = false;
+    document.fonts.ready.then(() => {
+      if (cancelled) return;
+      const ctx = document.createElement("canvas").getContext("2d");
+      if (!ctx) return;
+      ctx.font = `800 68px ${HEADING_FONT}`;
+      setTitleLines(wrapText(ctx, fullTitle, 740).slice(0, 3));
     });
-    observer.observe(container);
-    return () => observer.disconnect();
-  }, []);
+    return () => {
+      cancelled = true;
+    };
+  }, [fullTitle]);
 
   // Strictly locked until the student has actually passed (score >= 4/5).
   if (score < 4) return null;
@@ -587,186 +619,177 @@ export function ProofCardModal({
         </div>
 
         {/*
-          Fixed 1600x1008 design canvas, scaled to fit the container width via
-          a ResizeObserver-driven CSS transform, so every element (logo, type,
-          medallion) scales identically regardless of modal width or browser —
-          the exact same numbers the 1600x1008 PNG exporter below uses.
+          Single self-contained responsive <svg viewBox="0 0 1600 1008">: the
+          entire card is drawn with native SVG primitives only (no
+          <foreignObject>), so the viewBox scales every element identically at
+          any modal width in every browser — including WebKit/Safari, where
+          foreignObject-embedded HTML can fail to follow the ancestor SVG's
+          viewBox scale and clip the right/bottom of the card. Same geometry
+          (coordinates, fonts, colors) as the 1600x1008 PNG exporter above, so
+          "Kartani yuklab olish (PNG)" and "Ulashish" stay pixel-identical.
         */}
-        <div
-          ref={previewContainerRef}
-          className="relative mx-auto mb-4 w-full max-w-[560px] overflow-hidden rounded-[28px]"
-          style={{ aspectRatio: `${CARD_W} / ${CARD_H}` }}
+        <svg
+          viewBox={`0 0 ${CARD_W} ${CARD_H}`}
+          className="mx-auto mb-4 block h-auto w-full max-w-[560px] rounded-xl shadow-lg"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <div
-            className="absolute left-0 top-0 overflow-hidden rounded-[28px]"
-            style={{
-              width: CARD_W,
-              height: CARD_H,
-              transform: `scale(${previewScale})`,
-              transformOrigin: "top left",
-            }}
+          <defs>
+            <linearGradient id="proofCardBg" x1="0" y1="0" x2={CARD_W} y2={CARD_H} gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stopColor={LAPIS_1} />
+              <stop offset="50%" stopColor={LAPIS_2} />
+              <stop offset="100%" stopColor={LAPIS_3} />
+            </linearGradient>
+            <radialGradient id="proofCardGlow" cx={1230} cy={445} r={240} fx={1230} fy={445} gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stopColor="rgba(217,119,6,0.14)" />
+              <stop offset="100%" stopColor="rgba(217,119,6,0)" />
+            </radialGradient>
+            <clipPath id="proofCardClip">
+              <rect x="0" y="0" width={CARD_W} height={CARD_H} rx="44" />
+            </clipPath>
+          </defs>
+
+          <rect x="0" y="0" width={CARD_W} height={CARD_H} rx="44" fill="url(#proofCardBg)" />
+
+          <g clipPath="url(#proofCardClip)">
+            {/* Visible stepped ikat corner watermarks */}
+            <g transform="translate(1540 -140) scale(2.56)" opacity={0.14} fill={IKAT_CREAM}>
+              <path d={IKAT_WATERMARK_PATH} />
+            </g>
+            <g transform="translate(1580 -110) scale(1.9)" opacity={0.14} fill={IKAT_BLUE}>
+              <path d={IKAT_WATERMARK_PATH} />
+            </g>
+            <g transform={`translate(-140 ${CARD_H - 330}) scale(2.56)`} opacity={0.14} fill={IKAT_CREAM}>
+              <path d={IKAT_WATERMARK_PATH} />
+            </g>
+            <g transform={`translate(-100 ${CARD_H - 290}) scale(1.9)`} opacity={0.14} fill={IKAT_BLUE}>
+              <path d={IKAT_WATERMARK_PATH} />
+            </g>
+
+            {/* Warm radial glow behind the medallion */}
+            <rect x="0" y="0" width={CARD_W} height={CARD_H} fill="url(#proofCardGlow)" />
+          </g>
+
+          {/* Outer double hairline brass-gold frame + stepped corner brackets */}
+          <rect x="36" y="36" width={CARD_W - 72} height={CARD_H - 72} rx="20" fill="none" stroke={BRASS} strokeWidth="2" />
+          <rect x="46" y="46" width={CARD_W - 92} height={CARD_H - 92} rx="14" fill="none" stroke={BRASS} strokeWidth="1" />
+          {[
+            [36, 36, 1, 1],
+            [CARD_W - 36, 36, -1, 1],
+            [36, CARD_H - 36, 1, -1],
+            [CARD_W - 36, CARD_H - 36, -1, -1],
+          ].map(([x, y, dx, dy], i) => (
+            <path
+              key={i}
+              d={`M${x + dx * 56} ${y} L${x + dx * 22} ${y} L${x + dx * 22} ${y + dy * 22} L${x} ${y + dy * 22} L${x} ${y + dy * 56}`}
+              fill="none"
+              stroke={BRASS}
+              strokeWidth="3"
+            />
+          ))}
+
+          {/* Left column */}
+          <svg x={96} y={110} width={124} height={135} viewBox="0 0 64 64">
+            <KarvonMarkLight />
+          </svg>
+          <text x={248} y={202} fontFamily={HEADING_FONT} fontWeight={800} fontSize={84} fill="#FFFFFF">
+            karvon
+          </text>
+          <text x={248} y={238} fontFamily={BODY_FONT} fontWeight={600} fontSize={24} fill={TEXT_SUBTLE} style={{ letterSpacing: "3px" }}>
+            XALQARO BIZNES TA’LIMI
+          </text>
+          <text x={96} y={480} fontFamily={BODY_FONT} fontWeight={700} fontSize={24} fill={GOLD} style={{ letterSpacing: "4px" }}>
+            MUVAFFAQIYATLI YAKUNLANDI
+          </text>
+          {titleLines.map((line, i) => (
+            <text key={i} x={96} y={600 + i * 78.2} fontFamily={HEADING_FONT} fontWeight={800} fontSize={68} fill="#FFFFFF">
+              {line}
+            </text>
+          ))}
+
+          {/* Name plate */}
+          <rect x={96} y={780} width={740} height={76} rx={38} fill="rgba(11, 30, 51, 0.8)" stroke={BRASS} strokeWidth={2} />
+          <rect x={-7} y={-7} width={14} height={14} transform="translate(96 818) rotate(45)" fill={BRASS} />
+          <rect x={-7} y={-7} width={14} height={14} transform="translate(836 818) rotate(45)" fill={BRASS} />
+          <text x={132} y={819} dominantBaseline="middle" fontFamily={BODY_FONT} fontWeight={700} fontSize={25} fill="#FFFFFF">
+            TALABA: {(name.trim() || "Karvon o‘quvchisi").toUpperCase()}
+          </text>
+
+          {/* Right column, centered at x = 1230 */}
+          <text
+            x={1230}
+            y={135}
+            textAnchor="middle"
+            fontFamily={BODY_FONT}
+            fontWeight={600}
+            fontSize={24}
+            fill={TEXT_META}
+            style={{ letterSpacing: "4px" }}
           >
-              <div
-                className="relative h-full w-full overflow-hidden rounded-[28px]"
-                style={{
-                  background: `linear-gradient(135deg, ${LAPIS_1} 0%, ${LAPIS_2} 50%, ${LAPIS_3} 100%)`,
-                }}
-              >
-                {/* Warm radial glow behind the medallion */}
-                <div
-                  className="pointer-events-none absolute"
-                  style={{
-                    left: 1230 - 240,
-                    top: 445 - 240,
-                    width: 480,
-                    height: 480,
-                    borderRadius: "9999px",
-                    background: "radial-gradient(circle, rgba(217,119,6,0.16) 0%, rgba(217,119,6,0) 70%)",
-                  }}
+            BEKAT SINOVI &#8226; {bekatLabel} / 05
+          </text>
+
+          <svg x={1010} y={225} width={440} height={440} viewBox="0 0 240 240" fill="none">
+            <GirihMedallionContent num={bekatLabel} />
+          </svg>
+
+          {[1, 2, 3, 4, 5].map((n) => (
+            <rect
+              key={n}
+              x={998 + (n - 1) * 96}
+              y={705}
+              width={80}
+              height={14}
+              rx={7}
+              fill={n <= trackId ? GOLD : LAPIS_MUTED}
+            />
+          ))}
+
+          <text
+            x={1230}
+            y={751}
+            textAnchor="middle"
+            fontFamily={BODY_FONT}
+            fontWeight={600}
+            fontSize={24}
+            fill={TEXT_META}
+            style={{ letterSpacing: "1.5px" }}
+          >
+            {trackId} / 5 BEKAT &#8226; {score}/5 NATIJA
+          </text>
+
+          <g>
+            <line x1={1150} y1={787} x2={1310} y2={787} stroke={GOLD} strokeWidth={2} />
+            {[-32, 0, 32].map((dx, i) => {
+              const r = i === 1 ? 16 : 13;
+              return (
+                <rect
+                  key={dx}
+                  x={-r}
+                  y={-r}
+                  width={r * 2}
+                  height={r * 2}
+                  transform={`translate(${1230 + dx} 787) rotate(45)`}
+                  fill={i === 1 ? GOLD : "none"}
+                  stroke={GOLD}
+                  strokeWidth={2.8}
                 />
+              );
+            })}
+          </g>
 
-                {/* Visible stepped ikat corner watermarks */}
-                <IkatWatermark style={{ right: -60, top: -140, width: 420, height: 446 }} />
-                <IkatWatermark
-                  style={{ left: -140, bottom: -330, width: 420, height: 446, transform: "scaleX(-1)" }}
-                />
-
-                {/* Outer double hairline brass-gold frame + stepped corner brackets */}
-                <svg
-                  viewBox={`0 0 ${CARD_W} ${CARD_H}`}
-                  className="pointer-events-none absolute inset-0 h-full w-full"
-                  aria-hidden="true"
-                >
-                  <rect x="36" y="36" width={CARD_W - 72} height={CARD_H - 72} rx="20" fill="none" stroke={BRASS} strokeWidth="2" />
-                  <rect x="46" y="46" width={CARD_W - 92} height={CARD_H - 92} rx="14" fill="none" stroke={BRASS} strokeWidth="1" />
-                  {[
-                    [36, 36, 1, 1],
-                    [CARD_W - 36, 36, -1, 1],
-                    [36, CARD_H - 36, 1, -1],
-                    [CARD_W - 36, CARD_H - 36, -1, -1],
-                  ].map(([x, y, dx, dy], i) => (
-                    <path
-                      key={i}
-                      d={`M${x + dx * 56} ${y} L${x + dx * 22} ${y} L${x + dx * 22} ${y + dy * 22} L${x} ${y + dy * 22} L${x} ${y + dy * 56}`}
-                      fill="none"
-                      stroke={BRASS}
-                      strokeWidth="3"
-                    />
-                  ))}
-                </svg>
-
-                {/* Left column */}
-                <div className="absolute flex items-center gap-7" style={{ left: 96, top: 110 }}>
-                  <KarvonLogo light iconOnly className="shrink-0 [&_svg]:h-[135px] [&_svg]:w-[124px]" />
-                  <div className="flex flex-col leading-none">
-                    <span className="font-heading font-extrabold text-white" style={{ fontSize: 84, letterSpacing: "-0.01em" }}>
-                      karvon
-                    </span>
-                    <span
-                      className="mt-3 font-semibold"
-                      style={{ fontSize: 24, letterSpacing: "0.16em", color: TEXT_SUBTLE }}
-                    >
-                      XALQARO BIZNES TA’LIMI
-                    </span>
-                  </div>
-                </div>
-
-                <div
-                  className="absolute font-bold"
-                  style={{ left: 96, top: 480, fontSize: 24, letterSpacing: "0.16em", color: GOLD }}
-                >
-                  MUVAFFAQIYATLI YAKUNLANDI
-                </div>
-
-                <h4
-                  className="font-heading absolute font-extrabold text-white"
-                  style={{ left: 96, top: 540, maxWidth: 740, fontSize: 68, lineHeight: 1.15 }}
-                >
-                  {trackId}-Bekat: {toSentenceCase(title)}
-                </h4>
-
-                <div
-                  className="absolute flex items-center justify-start rounded-full border-2"
-                  style={{
-                    left: 96,
-                    top: 780,
-                    width: 740,
-                    height: 76,
-                    padding: "0 36px",
-                    borderColor: BRASS,
-                    background: "rgba(11, 30, 51, 0.8)",
-                  }}
-                >
-                  <span className="absolute -left-[7px] top-1/2 h-3.5 w-3.5 -translate-y-1/2 rotate-45" style={{ backgroundColor: BRASS }} />
-                  <span className="font-bold text-white" style={{ fontSize: 25, letterSpacing: "0.08em" }}>
-                    TALABA: {(name.trim() || "Karvon o‘quvchisi").toUpperCase()}
-                  </span>
-                  <span className="absolute -right-[7px] top-1/2 h-3.5 w-3.5 -translate-y-1/2 rotate-45" style={{ backgroundColor: BRASS }} />
-                </div>
-
-                {/* Right column, centered at x = 1230 */}
-                <div
-                  className="absolute flex flex-col items-center font-semibold"
-                  style={{ left: 1230 - 400, top: 135 - 14, width: 800, fontSize: 24, letterSpacing: "0.16em", color: TEXT_META }}
-                >
-                  BEKAT SINOVI&nbsp;&nbsp;•&nbsp;&nbsp;{bekatLabel} / 05
-                </div>
-
-                <div
-                  className="absolute"
-                  style={{ left: 1230 - 220, top: 445 - 220, width: 440, height: 440 }}
-                >
-                  <GirihMedallion num={bekatLabel} />
-                </div>
-
-                <div className="absolute flex items-center gap-4" style={{ left: 1230 - 232, top: 445 + 220 + 40 }}>
-                  {[1, 2, 3, 4, 5].map((n) => (
-                    <span
-                      key={n}
-                      className="rounded-full"
-                      style={{ width: 80, height: 14, backgroundColor: n <= trackId ? GOLD : LAPIS_MUTED }}
-                    />
-                  ))}
-                </div>
-
-                <div
-                  className="absolute font-semibold"
-                  style={{
-                    left: 1230 - 400,
-                    top: 445 + 220 + 40 + 14 + 14,
-                    width: 800,
-                    textAlign: "center",
-                    fontSize: 24,
-                    color: TEXT_META,
-                  }}
-                >
-                  {trackId} / 5 BEKAT&nbsp;&nbsp;•&nbsp;&nbsp;{score}/5 NATIJA
-                </div>
-
-                <div
-                  className="absolute"
-                  style={{ left: 1230 - 56, top: 445 + 220 + 40 + 14 + 14 + 40 }}
-                >
-                  <TripleDiamondRule />
-                </div>
-
-                <div
-                  className="absolute font-bold"
-                  style={{
-                    left: 1230 - 400,
-                    top: 445 + 220 + 40 + 14 + 14 + 40 + 36,
-                    width: 800,
-                    textAlign: "center",
-                    fontSize: 28,
-                    letterSpacing: "0.25em",
-                    color: GOLD,
-                  }}
-                >
-                  KARVON-BIZ.UZ
-                </div>
-              </div>
-          </div>
-        </div>
+          <text
+            x={1230}
+            y={827}
+            textAnchor="middle"
+            fontFamily={BODY_FONT}
+            fontWeight={700}
+            fontSize={28}
+            fill={GOLD}
+            style={{ letterSpacing: "6px" }}
+          >
+            KARVON-BIZ.UZ
+          </text>
+        </svg>
 
         <input
           value={name}

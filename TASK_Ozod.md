@@ -35,7 +35,7 @@ Build Karvon, a mobile-first, fast, modern interactive learning website in Uzbek
 ### Top Navigation Bar (Clean & Minimal)
 - Left: karvon geometric SVG logo mark
 - Center Links: `5 Bekat` (`/library`) | `Video Darslar` (`/videos` with a subtle Amber "SOON" pill badge) | `Kalkulyatorlar` (`/tools`) | `Kompaniyalar` (`/companies`) | `Lug‘at` (`/glossary`)
-- Right CTA: `Telegram ↗` (`https://t.me/karvon_uz`)
+- Right CTA: `Telegram ↗` (`https://t.me/karvon_biz`)
 
 ### A. Homepage (`/`)
 1. Hero Section:
