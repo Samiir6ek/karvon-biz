@@ -1,0 +1,31 @@
+{
+  "lessonId": "3.1",
+  "hook": [
+    "Tasavvur qiling, Toshkentdagi supermarketlar tarmog‘i (Korzinka) xaridorlardan so‘rovnoma o‘tkazdi: \"Siz tabiiy, shakarsiz, qimmatroq organik sharbatlarni sotib olasizmi?\" So‘rovnomada qatnashganlarning 80% i \"Ha, albatta! Sog‘lig‘imiz muhim!\" deb belgiladi.",
+    "Lekin sharbatlar peshtaxtaga qo‘yilgach, xaridorlarning 85% i baribir yonidagi oddiy, arzonroq ichimlikni savatga soldi. Nega? Chunki odamlar so‘rovnomada o‘zlarini aqlli va sog‘lom ko‘rsatish uchun javob beradi, kassada esa hamyoniga qarab qaror qiladi.",
+    "Bundan tashqari, narx o‘zgarganda turli mahsulotlarga xaridorlar turlicha reaksiya beradi: agar non yoki benzin narxi 15% oshsa, odamlar baribir sotib olaveradi. Agar qimmat kofe yoki kiyim narxi 15% oshsa, xaridorlarning yarmi darhol boshqa do‘konga qochadi. Iqtisodiyotda bu hodisa Talabning Narx Egiluvchanligi (Price Elasticity of Demand — PED) deyiladi."
+  ],
+  "sections": [
+    {
+      "heading": "Mijozni To‘g‘ri O‘rganishning 3 Qoidasi (Market Research)",
+      "paragraphs": [
+        "Xalqaro biznes dasturlari (Cambridge 9609 va IB) kompaniyalarni ikki turga ajratadi: Mahsulotga yo‘naltirilgan (Product-Oriented) — avval o‘ziga yoqqan narsani yasaydi, keyin \"Endi buni kimga sotsam ekan?\" deb o‘ylaydi (ko‘pincha bankrot bo‘ladi). Bozorga yo‘naltirilgan (Market-Oriented) — avval mijozning og‘rig‘i va byudjetini o‘rganadi, keyin aynan shunga mos mahsulot yaratadi.",
+        "Bozor tadqiqoti ikki usulda olib boriladi: Birlamchi tadqiqot (Primary Research) — o‘zingiz yangi ma'lumot yig‘asiz (kassadagi real cheklarni kuzatish, kuzatuv, A/B narx testi). Ikkilamchi tadqiqot (Secondary Research) — tayyor statistikadan foydalanasiz (Stat.uz hisobotlari, Markaziy bank inflyatsiya ko‘rsatkichlari, raqobatchilarning ochiq narxlari)."
+      ],
+      "note": "Tanlama xatosidan ehtiyot bo‘ling (Sampling Bias): agar siz faqat Toshkent markazidagi IT-park xodimlaridan so‘rovnoma olsangiz, bu natija butun O‘zbekiston bozorini aks ettirmaydi!"
+    }
+  ],
+  "sandbox": { "type": "ped-simulator" },
+  "takeaways": [
+    "So‘zga emas, harakatga ishoning: mijozlarning \"sotib olaman\" degan gapidan ko‘ra, real kassa cheklari va kichik narx sinovlari 10 barobar aniqroq.",
+    "Narx oshirish hamma joyda ishlamaydi: raqobatchisi ko‘p sohada (Elastic) narx oshirish tushumni tushirib yuboradi; noyob yoki hayotiy zarur mahsulotda (Inelastic) esa foydani keskin oshiradi.",
+    "Noto‘g‘ri auditoriyadan so‘ramang: tanlama (Sample) sizning haqiqiy maqsadli mijozlaringizni aniq aks ettirishi shart."
+  ],
+  "proBox": {
+    "heading": "Xalqaro Imtihon Terminologiyasi (Cambridge 9609 Topics 3.1-3.2 & IB 4.3-4.4)",
+    "bullets": [
+      { "term": "Price Elasticity of Demand (PED)", "body": "PED = % talab miqdori o‘zgarishi / % narx o‘zgarishi. Agar |PED| > 1 → Price Elastic (narxni tushirish tushumni oshiradi). Agar |PED| < 1 → Price Inelastic (narxni oshirish tushumni oshiradi)." },
+      { "term": "Sampling Methods", "body": "Random Sampling (tasodifiy), Stratified Sampling (qatlamli — yosh va daromad guruhlari bo‘yicha aniq ulushda) va Quota Sampling (kvotali)." }
+    ]
+  }
+}

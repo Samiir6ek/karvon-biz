@@ -1,0 +1,35 @@
+{
+  "lessonId": "5.1",
+  "hook": [
+    "Tasavvur qiling, sizda 500 million so‘m bor va Toshkentda oddiy oziq-ovqat do‘koni ochmoqchisiz. Atrofingizga qarang: bir tomonda Korzinka (o‘zining yangi Korzinka Mahalla do‘konlari bilan), ikkinchi tomonda Havas diskaunterlari, uchinchi tomonda esa Uzum Tezkor 25 daqiqada uyingizga olib kelib beryapti.",
+    "Bu bozorda oddiy do‘kon ochib, ular bilan narx bo‘yicha urushish — o‘zini jarlikka tashlash bilan barobar. Nega? Garvard biznes maktabi professori Maykl Porter (Porter's Five Forces) buni 5 ta raqobat kuchi bilan tushuntiradi: bu sohada raqobat o‘ta shafqatsiz, yangi o‘yinchi kirishi oson, xaridor esa 100 metr naridagi boshqa do‘konga osongina o‘tib ketadi.",
+    "Endi teskarisiga qarang: o‘sha 500 million so‘mga hamma narsa sotadigan supermarket emas, faqat diabetik va shakarsiz shirinliklar yoki faqat professional sportchilar ozuqasi do‘konini ochsangiz-chi? Birdaniga Korzinka ham, Havas ham sizga raqobatchi bo‘lmay qoladi — siz o‘zingizning tor, yuqori marjali bozoringizda (Niche Focus) qirolga aylanasiz!"
+  ],
+  "sections": [
+    {
+      "heading": "G‘alaba Qozonishning 3 Ta Asosiy Strategiyasi",
+      "paragraphs": ["Maykl Porter aytadiki, bozorda \"o‘rtada qolib ketgan\" (Stuck in the Middle) kompaniyalar eng tez sinadi — na eng arzon, na eng zo‘r, na eng maxsus bo‘la olmaganlar. G‘oliblar esa 3 ta yo‘ldan faqat bittasini tanlaydi:"],
+      "table": {
+        "headers": ["Strategiya", "Qanday Ishlaydi?", "Real Misol", "Kimga Mos?"],
+        "rows": [
+          ["Eng past tannarx yetakchiligi (Cost Leadership)", "Eng arzon narxni taklif qilish uchun xarajatni minimal darajaga tushirish.", "Havas, Artel", "Faqat juda katta kapital va ulkan hajmga ega gigantlarga mos."],
+          ["Farqlanish (Differentiation)", "Noyob sifat, dizayn, tezlik yoki servis orqali boshqalardan ajralib turish va qimmatroq sotish.", "Apple, Korzinka", "Kuchli brend va innovatsiyaga ega kompaniyalarga mos."],
+          ["Tor yo‘nalishga fokus (Focus / Niche)", "Butun bozorni emas, kichik, ammo sodiq auditoriyani mukammal qondirish.", "Bolalar uchun allergiyasiz kiyimlar, maxsus IT-akademiya", "Yangi boshlovchilar va kichik bizneslar uchun eng xavfsiz va eng daromadli yo‘l!"]
+        ]
+      }
+    }
+  ],
+  "sandbox": { "type": "five-forces" },
+  "takeaways": [
+    "Gigantlar bilan ularning maydonida urishmang: katta tarmoqlar (Havas, Korzinka) narx bo‘yicha har doim kichik do‘konni yengadi — ular bilan Cost Leadership o‘ynamang.",
+    "\"O‘rtada qolib ketmang\" (Stuck in the Middle): yo eng arzon bo‘ling, yo eng noyob bo‘ling, yoki tor yo‘nalishda (Niche) tengsiz bo‘ling.",
+    "Kichik hovuzda katta baliq bo‘ling: tor bozorda (Niche) reklama arzonroq, mijozlar sodiqroq va foyda marjasi 2-3 barobar yuqori bo‘ladi."
+  ],
+  "proBox": {
+    "heading": "Xalqaro Imtihon Terminologiyasi (Cambridge 9609 Topics 6.1-6.2 & IB Business Management Toolkit)",
+    "bullets": [
+      { "term": "Barriers to Entry", "body": "Yangi raqobatchilarning sohaga kirishini qiyinlashtiruvchi omillar — katta boshlang‘ich kapital, patentlar, davlat litsenziyalari, kuchli brend sodiqligi va Economies of Scale." },
+      { "term": "SWOT Analysis", "body": "Kompaniya strategiyasini baholashda ichki omillar (Strengths — kuchli tomonlar, Weaknesses — zaif tomonlar) va tashqi muhit omillari (Opportunities — imkoniyatlar, Threats — tahdidlar) ni birlashtiruvchi asosiy vosita." }
+    ]
+  }
+}

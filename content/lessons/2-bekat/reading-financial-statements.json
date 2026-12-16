@@ -1,0 +1,37 @@
+{
+  "lessonId": "2.3",
+  "hook": [
+    "O‘zbekistonda Payme, Click va yirik aksiyadorlik jamiyatlari har chorakda o‘z moliyaviy natijalarini ochiq e'lon qiladi. Ko‘pchilik bu raqamlarni ko‘rib, \"Bu faqat buxgalterlar uchun\" deb o‘tib ketadi.",
+    "Aslida esa investorlar va bankirlar istalgan kompaniyaning sog‘lig‘ini tekshirish uchun atigi ikkita asosiy hujjatga qaraydi (O‘zbekiston buxgalteriya standartlari — BHMS bo‘yicha 1-shakl va 2-shakl): 1) Foyda va Zararlar Hisoboti (Income Statement / 2-shakl) — kompaniyaning 1 yillik videosi: yil davomida qancha pul kirdi, qanchasi xarajatga ketdi va qancha sof foyda qoldi? 2) Buxgalteriya Balansi (Balance Sheet / 1-shakl) — kompaniyaning bitta kundagi fotosurati: bugun kompaniyaning qancha mulki (Assets), qancha qarzi (Liabilities) va egalarining sof ulushi (Equity) bor?"
+  ],
+  "sections": [
+    {
+      "heading": "Professional Investorlar Tekshiradigan 3 Ta Asosiy Ko‘rsatkich",
+      "paragraphs": [
+        "Xom raqamlar aldamchi bo‘lishi mumkin: 1 milliard so‘m foyda kichik kafe uchun mo‘jiza, lekin 100 milliard so‘m tushum qilgan bank uchun juda kam. Shuning uchun mutaxassislar foizli nisbatlarga qaraydi:"
+      ],
+      "table": {
+        "headers": ["Ko‘rsatkich", "Formula", "Nima Uchun Kerak?"],
+        "rows": [
+          ["Yalpi Foyda Marjasi (Gross Profit Margin)", "Yalpi foyda / Tushum × 100%", "Mahsulotning o‘zini qanchalik qimmatga sota olayotganingizni ko‘rsatadi (IT kompaniyalarda 70–80%, supermarketlarda 15–25%)."],
+          ["Sof Foyda Marjasi (Net Profit Margin)", "Sof foyda / Tushum × 100%", "Soliqlar, oylik va reklamadan keyin har 100 so‘m tushumdan cho‘ntakda necha so‘m qolganini ko‘rsatadi."],
+          ["Joriy Likvidlik (Current Ratio)", "Qisqa muddatli aktivlar / Qisqa muddatli qarzlar", "Kompaniya yaqin 1 yil ichidagi qarzlarini to‘lay oladimi? Sog‘lom me'yor: 1.5 dan 2.0 gacha."]
+        ]
+      }
+    }
+  ],
+  "sandbox": { "type": "company-xray" },
+  "takeaways": [
+    "Video va Fotosuratni ajrating: Income Statement (2-shakl) — yillik daromad videosi; Balance Sheet (1-shakl) — kompaniya mulki va qarzlarining bugungi fotosurati.",
+    "Hajm emas, marja (Margin) muhim: katta tushum kichik marja bilan katta xavf tug‘diradi — kichik bozor o‘zgarishi ham kompaniyani zararga olib kirishi mumkin.",
+    "Likvidlik — omon qolish sharti: Current Ratio 1.0 dan pastga tushsa, kompaniya qisqa muddatli qarzlarini to‘lashga qiynaladi."
+  ],
+  "proBox": {
+    "heading": "Xalqaro imtihon terminologiyasi (Cambridge 9609 Topics 10.1-10.2 & IB 3.4-3.6)",
+    "bullets": [
+      { "term": "ROCE = Operating Profit / Capital Employed × 100%", "body": "Kompaniya jalb qilgan jami kapitaldan necha foiz daromad olayotganini ko‘rsatuvchi eng muhim samaradorlik ko‘rsatkichi (Return on Capital Employed)." },
+      { "term": "Acid-Test Ratio (Tezkor likvidlik)", "body": "Joriy aktivlardan ombordagi tovarlarni (Inventory) ayirib hisoblanadigan qat'iy to‘lov qobiliyati ko‘rsatkichi, chunki tovarni darhol naqd pulga aylantirish qiyin." },
+      { "term": "O‘zbekiston BHMS bog‘liqligi", "body": "O‘zbekiston Milliy Buxgalteriya Standartlariga ko‘ra 1-shakl (Buxgalteriya balansi) va 2-shakl (Moliyaviy natijalar to‘g‘risida hisobot) har bir MChJ va AJ uchun asosiy moliyaviy hisobotlardir." }
+    ]
+  }
+}

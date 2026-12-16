@@ -1,0 +1,35 @@
+{
+  "lessonId": "5.2",
+  "hook": [
+    "O‘zbekistonda bitta kafe zo‘r ishlab ketsa, 3 oydan keyin o‘sha ko‘chada xuddi shunaqa 5 ta kafe ochiladi. Yangi o‘quv markazi ochilsa, ertasi kuni yonida nusxasi paydo bo‘ladi. Nega? Chunki bu bizneslarda himoya devori (Competitive Moat) yo‘q!",
+    "Uorren Baffet biznesni o‘rta asr qal'asiga o‘xshatadi: qal'a qanchalik boy bo‘lsa, unga hujum qiluvchilar shunchalik ko‘p bo‘ladi. Qal'ani saqlab qolish uchun uning atrofida timsohlar suzib yuradigan chuqur suvli xandaq (Moat) bo‘lishi kerak.",
+    "Strategiya mutaxassisi Hamilton Helmer (7 Powers kitobi muallifi) va Acquired podkasti dunyodagi eng kuchli kompaniyalar (Apple, Netflix, Uzum) raqobatchilardan o‘zini qanday himoya qilishini 7 ta qudratli ustunlik orqali isbotlab bergan."
+  ],
+  "sections": [
+    {
+      "heading": "Eng Kuchli 4 Ta \"Himoya Xandagi\" Qanday Ishlaydi?",
+      "table": {
+        "headers": ["Ustunlik (Power)", "Real Hayotdagi Mexanizmi", "O‘zbekiston va Jahon Misoli"],
+        "rows": [
+          ["O‘tish xarajati (Switching Costs)", "Mijoz boshqa kompaniyaga o‘tishi uchun vaqt, ma'lumot yoki pul yo‘qotadi.", "Apple ekotizimi (iPhone + AirPods + MacBook — Androidga o‘tish noqulay) yoki 1C buxgalteriya dasturi."],
+          ["Qarshi pozitsiya (Counter-Positioning)", "Yangi kompaniya shunday model tanlaydiki, eski gigant undan nusxa ko‘chirsa o‘z foydasini o‘ldiradi.", "Netflix (obuna) vs. Blockbuster (kechikkan kassetalar jarimasidan milliardlab pul topardi — jarimani bekor qila olmadi)."],
+          ["Miqyos tejamkorligi (Economies of Scale)", "Ishlab chiqarish hajmi oshgani sari bitta mahsulotning tannarxi pasayadi.", "Artel yiliga millionlab texnika chiqargani uchun butlovchi qismlarni kichik sexlardan 30% arzon sotib oladi."],
+          ["Tarmoq effekti (Network Effects)", "Har bir yangi sotuvchi va xaridor platformani barcha uchun foydaliroq qiladi.", "Uzum Market — eng ko‘p xaridor shu yerda bo‘lgani uchun barcha sotuvchilar shu yerga keladi."]
+        ]
+      }
+    }
+  ],
+  "sandbox": { "type": "moat-checklist" },
+  "takeaways": [
+    "Innovatsiya yetarli emas — himoya (Moat) kerak: yaxshi g‘oyani hamma ko‘chirib oladi; g‘olib — ko‘chirib bo‘lmaydigan tizim qurgan kompaniya.",
+    "Mijozni qulaylik bilan bog‘lang (Switching Costs): mijozga shunchalik qulay xizmat va tarix yaratingki, boshqa joyga o‘tish unga og‘irlik qilsin.",
+    "Miqyos — kuch (Economies of Scale): katta hajmda xarid qilish va ishlab chiqarish tannarxni tushirib, kichik raqobatchilar uchun yopiq devor yaratadi."
+  ],
+  "proBox": {
+    "heading": "Xalqaro Imtihon Terminologiyasi (Cambridge 9609 Topic 4.1, 6.2 & IB 1.5 Economies of Scale)",
+    "bullets": [
+      { "term": "Internal Economies of Scale", "body": "Kompaniya kattalashgani sari o‘rtacha birlik xarajatining (Average Cost) pasayishi turlari: Purchasing Economies (ulgurji chegirmalar), Technical Economies (zamonaviy qimmat stanoklardan to‘liq foydalanish) va Marketing Economies." },
+      { "term": "Diseconomies of Scale", "body": "Kompaniya haddan tashqari kattalashib ketganda byurokratiya va nazorat sustlashuvi tufayli birlik xarajatining aksincha oshib ketishi." }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "lessonId": "3.3",
+  "hook": [
+    "2022-yilda Uzum Market ishga tushganda O‘zbekistonda onlayn savdo ulushi 2% ga ham yetmasdi — ko‘pchilik internetdan tovar buyurtma berishga ishonmasdi. Uzum faqat internetda reklama berib o‘tirmadi: u mahallalarda yuzlab buyurtma topshirish punktlari (PVZ) ochdi va o‘sha punktlarning o‘zida odamlarga bepul Uzum Bank kartalarini tarqatdi. Odamlar ko‘chada binafsharang nuqtalarni ko‘rib, avval ishonch hosil qildi, keyin esa ilovadan foydalanishni boshladi.",
+    "Endi yosh tadbirkorlarning eng katta xatosiga qarang: ular mahsulot yaratadi-da, darhol 15 million so‘mga alohida veb-sayt yasaydi, keyin esa saytga hech kim kirmaydi. O‘zbekistonda 27 milliondan ortiq odam har kuni Telegram va Uzum Market ichida o‘tiribdi. Birinchi 100 ta mijozni noldan saytga olib kelish o‘rniga, mijozlar allaqachon turgan joyga borish kerak."
+  ],
+  "sections": [
+    {
+      "heading": "Y Combinator Qoidasi: \"Masshtablanmaydigan Ishlarni Qiling\"",
+      "paragraphs": [
+        "Y Combinator asoschisi Pol Grem shunday deydi: \"Startaplar o‘z-o‘zidan uchib ketmaydi — ularni boshida qo‘lda itarib yurgizish kerak.\"",
+        "1. Qo‘lda shaxsiy sotuv: birinchi 20 ta mijozga shaxsan yozing, qo‘ng‘iroq qiling va mahsulotingizni o‘zingiz yetkazib bering (shunda ularning haqiqiy fikrini eshitasiz).",
+        "2. Tayyor oqimga ulanish: o‘zingiz yangi kanal ochish o‘rniga, maqsadli auditoriyangiz yig‘ilgan Telegram kanallar, Uzum Market yoki mahalliy do‘konlar peshtaxtasiga chiqing.",
+        "3. Bitta kanalga fokus: bir vaqtning o‘zida ham Instagram, ham TikTok, ham YouTube, ham sayt yuritishga urinmang — eng yaxshi ishlayotgan 1 ta kanalni mukammal qiling."
+      ]
+    },
+    {
+      "heading": "O‘zbekistondagi 3 Asosiy Sotuv Kanali",
+      "table": {
+        "headers": ["Kanal", "Qanday Ishlaydi?", "Ustunligi", "Kamchiligi"],
+        "rows": [
+          ["To‘g‘ridan-to‘g‘ri (Direct / Telegram)", "Ishlab chiqaruvchi → Mijoz", "100% foyda sizda qoladi", "Mijozni o‘zingiz topishingiz kerak"],
+          ["Marketpleys (Uzum Market)", "Ishlab chiqaruvchi → Uzum → Mijoz", "Tayyor millionlab xaridorlar", "10%-25% komissiya to‘laysiz"],
+          ["Chakana Do‘konlar (Retail)", "Zavod → Ulgurji → Do‘kon → Mijoz", "Katta hajmda tarqatish", "Pul kechikib qaytadi (Nasiya)"]
+        ]
+      }
+    }
+  ],
+  "sandbox": { "type": "channel-margin" },
+  "takeaways": [
+    "Mijoz bor joyga boring: O‘zbekiston bozorida birinchi 100 ta sotuv uchun alohida veb-saytdan ko‘ra Telegram va Uzum Market 10 barobar tezroq ishlaydi.",
+    "Birinchi 100 mijozni qo‘lda toping: avtomatlashtirishdan oldin mijozlar bilan yuzma-yuz gaplashib, mahsulotni mukammallashtiring.",
+    "Kanal xarajatini (CAC va komissiya) oldindan hisoblang: marketpleys tayyor mijoz beradi, lekin 15-25% komissiya oladi — buni narx belgilashda hisobga oling."
+  ],
+  "proBox": {
+    "heading": "Xalqaro Imtihon Terminologiyasi (Cambridge 9609 Topic 3.3 & IB 4.5 Place)",
+    "bullets": [
+      { "term": "Zero-Level Channel (Direct)", "body": "Ishlab chiqaruvchidan to‘g‘ridan-to‘g‘ri iste'molchiga sotish (vositachilarsiz — yuqori nazorat va to‘liq marja)." },
+      { "term": "One-Level & Two-Level Channels", "body": "Chakana sotuvchilar (Retailers) va ulgurji distribyutorlar (Wholesalers) orqali keng hududga tarqatish." },
+      { "term": "Omnichannel Distribution", "body": "Mijozga ham oflayn do‘kon, ham mobil ilova, ham Telegram bot orqali uzluksiz yagona xarid tajribasini taqdim etish (masalan, Korzinka va Uzum)." }
+    ]
+  }
+}

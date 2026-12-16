@@ -1,0 +1,43 @@
+{
+  "lessonId": "2.1",
+  "hook": [
+    "Tasavvur qiling, Toshkent markazida bir kafe ochdingiz. Ishlar juda zo‘r: birinchi oyda 100 million so‘mlik buyurtma oldingiz, hamma xarajatlaringiz esa 70 million so‘m bo‘ldi. Qog‘ozda siz 30 million so‘m sof foyda qildingiz!",
+    "Lekin oy oxirida kassa bo‘m-bo‘sh — hatto oshpazlarga oylik to‘lashga ham pul yo‘q. Nega? Chunki buyurtmalarning yarmini yirik korporativ mijozlar shartnoma asosida olgan va ular pulni 45 kundan keyin o‘tkazib berishadi. Siz esa un, go‘sht va ijarani bugun naqd to‘lashingiz kerak.",
+    "Endi teskarisini ko‘ring: Korzinka supermarketlari xaridorlardan pulni shu zahoti kassada naqd yoki karta orqali oladi, lekin yetkazib beruvchi zavodlarga pulni 30–60 kundan keyin to‘laydi. Shu oraliqda Korzinka kassasida milliardlab erkin naqd pul aylanib turadi."
+  ],
+  "sections": [
+    {
+      "heading": "Biznesning Eng Shafqatsiz Qonuni",
+      "note": "Kompaniyalar foyda yo‘qligidan emas, balki kassada naqd pul tugab qolganidan bankrot bo‘ladi."
+    },
+    {
+      "heading": "Aylanma Mablag‘ Sikli (Working Capital Cycle)",
+      "paragraphs": [
+        "Biznesda pul doim bir doira ichida aylanadi: Naqd pul → Xomashyo / Tovar → Nasiyaga sotuv → Qaytib kelgan naqd pul.",
+        "Agar bu doira juda sekin aylansa, biznes bo‘g‘ilib qoladi. Aylanma mablag‘ni tezlashtirishning 3 ta asosiy richagi bor:"
+      ],
+      "table": {
+        "headers": ["Richag", "Yomon Holat (Pul muzlaydi)", "Yaxshi Holat (Kassa to‘ladi)"],
+        "rows": [
+          ["Mijozlardan pul yig‘ish (Debtor Days)", "Mijozlarga tovar berib, pulini 60 kun kutish.", "Oldindan to‘lov olish yoki kichik chegirma berib naqd undirish."],
+          ["Ombordagi tovar (Inventory Days)", "Sotilmaydigan tovarlarni 6 oy omborda ushlab turish.", "Faqat tez sotiladigan tovarlarni kichik partiyalarda olib kelish."],
+          ["Hamkorlarga to‘lov (Creditor Days)", "Yetkazib beruvchiga hamma pulni oldindan to‘lab qo‘yish.", "Ishonchli hamkorlar bilan 30 kunlik kechiktirilgan to‘lovga kelishish (Trade Credit)."]
+        ]
+      }
+    }
+  ],
+  "sandbox": { "type": "cash-survival" },
+  "takeaways": [
+    "Foyda — bu fikr, naqd pul — bu fakt: hisob-kitob daftaridagi foyda bilan oylik va ijara to‘lab bo‘lmaydi, kassadagi real pulni alohida kuzating.",
+    "Tez o‘sish ham bankrot qilishi mumkin (Overtrading): buyurtmalar keskin ko‘payganda xomashyoga oldindan ko‘p pul tikib, mijozlardan pul qaytishini kutish jarayonida kassa bo‘shab qolishi mumkin.",
+    "O‘zingiz ertaroq oling, kechroq to‘lang: mijozlardan pulni tezroq yig‘ing, yetkazib beruvchilar bilan esa qonuniy to‘lov muddatini uzaytirishga kelishing."
+  ],
+  "proBox": {
+    "heading": "Xalqaro imtihon terminologiyasi (Cambridge 9609 AS Topic 5 & IB Business Management 3.7)",
+    "bullets": [
+      { "term": "Working Capital = Current Assets − Current Liabilities", "body": "Kundalik xarajatlarni qoplash uchun zarur bo‘lgan mablag‘ (Aylanma kapital)." },
+      { "term": "Net Cash Flow (Sof pul oqimi)", "body": "Ma'lum bir davrda kassaga kirgan jami pul (Cash Inflows) va chiqib ketgan jami pul (Cash Outflows) o‘rtasidagi farq." },
+      { "term": "Imtihon tuzog‘i", "body": "Cash Flow Forecast (pul oqimi prognozi) da amortizatsiya (Depreciation) kiritilmaydi, chunki unda real naqd pul harakati bo‘lmaydi." }
+    ]
+  }
+}

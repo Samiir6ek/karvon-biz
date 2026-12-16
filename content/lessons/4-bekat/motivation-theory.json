@@ -1,0 +1,41 @@
+{
+  "lessonId": "4.5",
+  "hook": [
+    "Tasavvur qiling, bir kompaniya eng yaxshi dasturchisi yoki sotuvchisining oyligini 8 million so‘mdan 11 million so‘mga oshirdi. Birinchi oyda xodim juda xursand bo‘lib, g‘ayrat bilan ishlaydi. Ikkinchi oyda bu summa uning yangi odatiy xarajatlariga (kredit, ijara, telefon) singib ketadi. 60 kundan keyin esa xodim yana eski kayfiyatiga qaytadi!",
+    "Psixolog Frederik Gersberg (Herzberg's Two-Factor Theory) minglab ishchilarni o‘rganib, kutilmagan xulosaga kelgan: yaxshi oylik va toza ofis xodimning noroziligini yo‘qotadi, lekin uzoq muddatli ichki yonish (Motivation) bermaydi. Haqiqiy motivatsiyani e'tirof, o‘sish imkoniyati va mas'uliyat beradi."
+  ],
+  "sections": [
+    {
+      "heading": "Xodimlarni Ruhlantirishning Moliyaviy va Nomoliyaviy Usullari",
+      "paragraphs": ["Yirik korxonalar (masalan, Artel minglab muhandis va ishchilarni boshqarishda yoki IT-kompaniyalar dasturchilarni ushlab qolishda) ikkala usulni birgalikda qo‘llaydi:"],
+      "table": {
+        "headers": ["Toifa", "Usullar", "Qachon Eng Yaxshi Ishlaydi?"],
+        "rows": [
+          ["Moliyaviy rag‘bat", "KPI / Bonus, Komissiya, Profit Sharing.", "Sotuv bo‘limi va natijani aniq raqamda o‘lchash mumkin bo‘lgan ishlarda."],
+          ["Nomoliyaviy rag‘bat", "Job Enrichment, Empowerment, Ommaviy e'tirof.", "Ijodiy, IT va boshqaruv lavozimlarida — ayniqsa xodim asosiy moddiy ehtiyojlarini qoplab bo‘lganda (Maslow piramidasi)."]
+        ]
+      }
+    },
+    {
+      "heading": "Rahbarlikning 3 Asosiy Uslubi",
+      "paragraphs": [
+        "Avtokratik (Autocratic): rahbar hamma qarorni yolg‘iz o‘zi qabul qiladi (favqulodda vaziyatlarda yoki yangi, tajribasiz ishchilar bilan foydali).",
+        "Demokratik (Democratic): rahbar qaror qabul qilishdan oldin jamoa fikrini tinglaydi (IT va ijodiy jamoalarda eng yuqori motivatsiya beradi).",
+        "Erkin (Laissez-Faire): rahbar maqsadni aytadi va jamoaga to‘liq erkinlik beradi (faqat o‘ta tajribali va o‘zini-o‘zi boshqara oladigan mutaxassislar bilan ishlaydi)."
+      ]
+    }
+  ],
+  "sandbox": { "type": "motivation-diagnosis" },
+  "takeaways": [
+    "Pul — poydevor, tom emas (Herzberg): adolatli oylik xodimni ishda ushlab turadi, lekin uni chin dildan yonib ishlashga e'tirof, hurmat va o‘sish undaydi.",
+    "Shablonli ishdan qoching (Job Enrichment): xodimga faqat buyruqni bajaruvchi robotdek emas, balki fikri qadrlanadigan hamkor sifatida qarang.",
+    "Vaziyatga qarab rahbarlik qiling: inqiroz paytida qat'iy (Autocratic), yangi mahsulot yaratayotganda esa maslahatlashuvchi (Democratic) rahbar bo‘ling."
+  ],
+  "proBox": {
+    "heading": "Xalqaro Imtihon Terminologiyasi (Cambridge 9609 Topics 2.3-2.4 & IB 2.3-2.4)",
+    "bullets": [
+      { "term": "Maslow's Hierarchy of Needs", "body": "Inson ehtiyojlari 5 pog‘onada rivojlanadi: 1) Fiziologik (oylik) → 2) Xavfsizlik (barqaror shartnoma) → 3) Ijtimoiy (jamoa) → 4) Hurmat va e'tirof (Esteem) → 5) O‘z salohiyatini to‘liq ro‘yobga chiqarish (Self-Actualisation). Bir pog‘ona qondirilmaguncha keyingi pog‘ona motivatsiya bermaydi." },
+      { "term": "Labour Turnover", "body": "Bir yil ichida kompaniyani tark etgan xodimlar ulushi (Number of Staff Leaving / Total Number of Staff × 100). Yuqori qo‘nimsizlik yangi xodimlarni o‘qitish xarajatlarini oshiradi." }
+    ]
+  }
+}

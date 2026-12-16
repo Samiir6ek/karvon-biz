@@ -1,0 +1,36 @@
+{
+  "lessonId": "4.2",
+  "hook": [
+    "1970-yillarda Toyota zavodi gigant General Motors bilan raqobatlashar ekan, ularda ulkan omborlar qurishga joy ham, pul ham yo‘q edi. Shunda Toyota muhandislari inqilobiy tizim yaratdi: Ayni Vaqtida (Just-in-Time — JIT). Detallar zavod omborida haftalab chang bosib yotmaydi — ular konveyerga o‘rnatilishidan atigi bir necha soat oldin yetkazib beruvchi mashinasidan to‘g‘ri sexga tushiriladi.",
+    "Endi O‘zbekistondagi Uzum Market'ga qarang: u yerda sotilayotgan yuz minglab tovarlarning hammasini Uzum o‘z puliga sotib olib omborga tiqmagan. Minglab mustaqil sotuvchilar o‘z tovarini olib keladi, Uzum esa faqat logistika va saqlash infratuzilmasini (FBS / FBO) boshqaradi.",
+    "Har bir tadbirkor oldida doim ikki savol turadi: 1) Omborda qancha tovar saqlash kerak? va 2) Hamma ishni o‘zimiz qilaylikmi yoki tashqi hamkorga topshiraylikmi (Outsourcing)?"
+  ],
+  "sections": [
+    {
+      "heading": "O‘zimiz Qilaylikmi Yoki Tashqariga Beraylikmi?",
+      "paragraphs": ["Kompaniya o‘sgan sari ba'zi ishlarni (masalan, kuryerlik, buxgalteriya, SMM yoki qadoqlashni) boshqa ixtisoslashgan kompaniyaga berishi (Outsourcing) yoki aksincha, o‘sha zanjirni o‘zi sotib olishi (Vertical Integration) mumkin:"],
+      "table": {
+        "headers": ["Strategiya", "Qanday Ishlaydi?", "Real Misol", "Qachon Foydali?"],
+        "rows": [
+          ["Autsorsing (Outsourcing)", "Asosiy bo‘lmagan ishlarni tashqi pudratchiga topshirish.", "Kichik kiyim brendi Yandex Delivery yoki Uzum logistikasidan foydalanadi.", "Doimiy oylik va mashina sotib olish xarajatidan qochish uchun."],
+          ["Orqaga Integratsiya (Backward Vertical Integration)", "Xomashyo yetkazib beruvchini o‘zingiz tashkil qilishingiz.", "Oqtepa Lavash o‘zining non va go‘sht qayta ishlash sexlarini ochishi.", "Sifatni 100% nazorat qilish va vositachilarga ketadigan foydani o‘zida qoldirish uchun."],
+          ["Oldinga Integratsiya (Forward Vertical Integration)", "Ishlab chiqaruvchining o‘z chakana do‘konlar tarmog‘ini ochishi.", "Artel zavodlarining o‘z rasmiy Artel Brand Shop do‘konlarini ochishi.", "Mijoz bilan to‘g‘ridan-to‘g‘ri aloqa o‘rnatish uchun."]
+        ]
+      }
+    }
+  ],
+  "sandbox": { "type": "inventory-cash" },
+  "takeaways": [
+    "Ombordagi tovar — bu muzlatilgan naqd pul: sotilmay yotgan har bir quti tovar sizning aylanma mablag‘ingizni yeb qo‘yadi.",
+    "JIT uchun ishonchli hamkor shart: Just-in-Time tizimi pulni tejaydi, lekin yetkazib beruvchi 1 kun kechiksa, savdo to‘xtaydi — shuning uchun O‘zbekistonda kamida 2 ta zaxira yetkazib beruvchi ushlab turing.",
+    "Asosiy ustunlikni autsorsing qilmang: buxgalteriya yoki yetkazib berishni tashqariga berish mumkin, lekin kompaniyangizning asosiy siri va sifat nazoratini hech qachon birovga topshirmang."
+  ],
+  "proBox": {
+    "heading": "Xalqaro Imtihon Terminologiyasi (Cambridge 9609 Topics 4.2-4.3 & IB 5.3 Lean Production)",
+    "bullets": [
+      { "term": "Buffer Inventory", "body": "Yetkazib berish kechikishi yoki talab kutilmaganda oshib ketishidan himoyalanish uchun omborda saqlanadigan minimal xavfsizlik zaxirasi." },
+      { "term": "Lead Time", "body": "Buyurtma berilgan paytdan boshlab tovar omborga yetib kelguniga qadar o‘tadigan vaqt." },
+      { "term": "Lean Production", "body": "Mahsulot sifatini pasaytirmasdan barcha turdagi isrofgarchiliklarni (Waste — ortiqcha zaxira, kutish vaqti, nuqsonli mahsulot) yo‘qotishga qaratilgan yapon boshqaruv falsafasi." }
+    ]
+  }
+}

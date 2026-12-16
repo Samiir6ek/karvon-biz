@@ -1,0 +1,37 @@
+{
+  "lessonId": "5.5",
+  "hook": [
+    "Tabriklaymiz — siz Karvon'ning barcha 5 ta bekatidan o‘tdingiz! Endi nazariyani bir chetga surib, haqiqiy Bosh Direktor (CEO) kreslosiga o‘tiring.",
+    "Sizga Toshkentdagi o‘rtacha kattalikdagi kiyim-kechak ishlab chiqaruvchi va sotuvchi \"SilkRoad Wear\" MChJ kompaniyasini qutqarish vazifasi topshirildi. Oxirgi 6 oyda kompaniyada 4 ta jiddiy muammo bir vaqtning o‘zida portladi: 1) Moliya: qog‘ozda yillik foyda bor, lekin omborda 350 million so‘mlik sotilmagan qishki kiyim yotibdi, kassada esa xodimlarga oylik to‘lashga pul yetishmayapti. 2) Marketing: Instagram reklamasiga oyiga 20 mln so‘m sarflanmoqda, lekin xaridorlarning 90% i faqat bir marta xarid qilib, qaytib kelmayapti (LTV < CAC). 3) Operatsiyalar: tikuv sexida 30 ta tikuvchi tez ishlayapti, lekin mahsulotni qadoqlash va tekshirish bo‘limida atigi 2 kishi o‘tirgani uchun buyurtmalar 5 kunga kechikyapti (Bottleneck). 4) Strategiya: Uzum Market va xorijiy arzon brendlar bozorga kirib, oddiy futbolkalar narxini tushirib yubordi."
+  ],
+  "sections": [
+    {
+      "heading": "CEO Sifatida 90 Kunlik Qutqaruv Rejasi",
+      "paragraphs": ["Agar siz Cambridge A-Level (AO4 Evaluation) yoki IB Business Management imtihonida mana shunday murakkab keysga duch kelsangiz, eng yuqori ball oladigan javob tartib va ustuvorlikka asoslanadi:"],
+      "table": {
+        "headers": ["Bosqich", "Qaysi Muammo Hal Qilinadi?", "Aniq Harakat"],
+        "rows": [
+          ["1-15-kunlar: Kassa va Omon Qolish", "Pul oqimi (Cash Flow)", "Ombordagi 350 mln so‘mlik eski tovarni 30% chegirma bilan zudlik bilan naqd pulga aylantirish + samarasiz Instagram reklamasini vaqtincha to‘xtatish."],
+          ["16-30-kunlar: Tiqinni Ochish", "Operatsion (Bottleneck)", "Tikuv sexidagi 3 nafar xodimni qadoqlash va sifat nazoratiga (QA) o‘tkazib, buyurtma yetkazib berish vaqtini 5 kundan 1 kunga tushirish."],
+          ["31-60-kunlar: Bozorni Qayta Tanlash", "Strategiya (Porter Focus)", "Arzon futbolkalar bozoridagi narx urushidan chiqib, tor va yuqori marjali yo‘nalishga (Niche — masalan, maktab va korporativ sport formalari) o‘tish."],
+          ["61-90-kunlar: Barqaror O‘sish", "Mijoz Sodiqligi (LTV)", "Korporativ mijozlar bilan yillik shartnomalar (Switching Costs) tuzib, takroriy buyurtmalar dvigatelini yoqish."]
+        ]
+      }
+    }
+  ],
+  "sandbox": { "type": "ceo-turnaround" },
+  "takeaways": [
+    "Avval naqd pulni qutqaring, keyin kengaying: kassasi bo‘sh kompaniya uchun uzoq muddatli strategiya ishlamaydi — birinchi navbatda Cash Flow va Break-Even ni tiklang.",
+    "Muammolarni ketma-ket yeching: tizimda Bottleneck va past Retention turganda reklamaga pul tikish zararni tezlashtiradi.",
+    "Biznes — yaxlit tizim: moliya, marketing, operatsiyalar va strategiya bir-biriga zanjirdek bog‘langan — bitta bo‘g‘inni o‘zgartirsangiz, qolgan uchtasiga ham ta'sir qiladi."
+  ],
+  "proBox": {
+    "heading": "Xalqaro Imtihon Baholash Standarti (Cambridge 9609 AO1-AO4 & IB Paper 3)",
+    "bullets": [
+      { "term": "AO1 (Knowledge)", "body": "Asosiy biznes atamalari va formulalarini aniq bilish." },
+      { "term": "AO2 (Application)", "body": "Nazariyani aynan berilgan kompaniya (masalan, Korzinka, Uzum, Artel) kontekstiga bog‘lash." },
+      { "term": "AO3 (Analysis)", "body": "Sabab-oqibat zanjirini (\"Agar X qilinsa → Y o‘zgaradi → natijada Z sodir bo‘ladi\") mantiqiy ko‘rsatish." },
+      { "term": "AO4 (Evaluation)", "body": "Qarorning ijobiy va salbiy tomonlarini taroziga solib, \"Qaysi sharoitda bu qaror ishlaydi va eng katta xavf nimada?\" degan yakuniy hukm chiqarish." }
+    ]
+  }
+}

@@ -1,0 +1,209 @@
+[
+  {
+    "id": "added-value",
+    "term": "Added Value",
+    "category": "Moliya",
+    "uzbekPlain": "Mahsulotni sotish narxi bilan uni tayyorlash uchun sarflangan xomashyo narxi orasidagi farq — siz \"qo‘shgan\" qiymat.",
+    "officialDef": "The difference between the selling price of a product and the cost of purchased materials and components used in making it.",
+    "accountingEquivalent": "Qo‘shilgan qiymat (rus.: добавленная стоимость)",
+    "lessonIds": ["1.1"]
+  },
+  {
+    "id": "revenue",
+    "term": "Revenue",
+    "category": "Moliya",
+    "uzbekPlain": "Kompaniya mahsulot yoki xizmat sotishdan ishlab topgan umumiy pul miqdori (xarajatlar chiqarilmasdan oldin).",
+    "officialDef": "The income generated from the sale of goods or services, calculated as selling price multiplied by quantity sold.",
+    "accountingEquivalent": "Daromad / Tushum (rus.: доход, выручка)",
+    "lessonIds": ["1.1"]
+  },
+  {
+    "id": "cost-of-sales",
+    "term": "Cost of Sales",
+    "category": "Moliya",
+    "uzbekPlain": "Sotilgan mahsulotni tayyorlash uchun to‘g‘ridan-to‘g‘ri sarflangan xomashyo va materiallar narxi.",
+    "officialDef": "The direct costs attributable to the production of the goods sold by a business, including raw materials and direct labour.",
+    "accountingEquivalent": "Sotilgan mahsulot tannarxi (rus.: себестоимость продаж)",
+    "lessonIds": ["1.1"]
+  },
+  {
+    "id": "gross-profit",
+    "term": "Gross Profit",
+    "category": "Moliya",
+    "uzbekPlain": "Daromaddan faqat xomashyo xarajatlarini ayirgandan keyin qolgan foyda — ijara, maosh kabi umumiy xarajatlar hali chiqarilmagan.",
+    "officialDef": "Revenue minus the cost of sales, before deducting overheads and other operating expenses.",
+    "accountingEquivalent": "Yalpi foyda (rus.: валовая прибыль)",
+    "lessonIds": ["1.1"]
+  },
+  {
+    "id": "overheads",
+    "term": "Overheads",
+    "category": "Moliya",
+    "uzbekPlain": "Ijara, oylik maosh, kommunal xizmatlar kabi biznesni yuritish uchun doimiy ketadigan, mahsulotga to‘g‘ridan-to‘g‘ri bog‘liq bo‘lmagan xarajatlar.",
+    "officialDef": "Indirect business costs not directly tied to producing a specific unit of output, such as rent, salaries, and utilities.",
+    "accountingEquivalent": "Umumiy xarajatlar (rus.: накладные расходы)",
+    "lessonIds": ["1.1"]
+  },
+  {
+    "id": "net-profit",
+    "term": "Net Profit",
+    "category": "Moliya",
+    "uzbekPlain": "Yalpi foydadan barcha umumiy xarajatlar (overheads) ayirilgandan keyin qolgan sof foyda.",
+    "officialDef": "Gross profit minus overheads and all other operating expenses, taxes, and interest.",
+    "accountingEquivalent": "Sof foyda (rus.: чистая прибыль)",
+    "lessonIds": []
+  },
+  {
+    "id": "break-even-point",
+    "term": "Break-Even Point",
+    "category": "Moliya",
+    "uzbekPlain": "Kompaniya na foyda, na zarar ko‘rmaydigan savdo hajmi — barcha xarajatlar daromad bilan teng bo‘lgan nuqta.",
+    "officialDef": "The level of output at which total revenue equals total costs, resulting in neither profit nor loss.",
+    "accountingEquivalent": "Zararsizlik nuqtasi (rus.: точка безубыточности)",
+    "lessonIds": ["2.2"]
+  },
+  {
+    "id": "opportunity-cost",
+    "term": "Opportunity Cost",
+    "category": "Moliya",
+    "uzbekPlain": "Bir qarorni tanlaganingizda, siz tanlamagan eng yaxshi muqobil variantdan qo‘lga kiritmay qolgan foyda.",
+    "officialDef": "The value of the next best alternative that is forgone when a particular decision is made.",
+    "accountingEquivalent": "Muqobil (yo‘qotilgan) imkoniyat qiymati (rus.: альтернативная стоимость)",
+    "lessonIds": ["2.5"]
+  },
+  {
+    "id": "business-model",
+    "term": "Business Model",
+    "category": "Strategiya",
+    "uzbekPlain": "Kompaniyaning mijozga qanday qiymat berishi va shu orqali qanday pul topish mexanizmi — masalan, tovar sotish, xizmat ko‘rsatish, obuna yoki platforma komissiyasi.",
+    "officialDef": "The plan implemented by a company to generate revenue and make a profit from its operations.",
+    "accountingEquivalent": "Biznes model (rus.: бизнес-модель)",
+    "lessonIds": ["1.2"]
+  },
+  {
+    "id": "network-effects",
+    "term": "Network Effects",
+    "category": "Strategiya",
+    "uzbekPlain": "Platformadan foydalanuvchilar ko‘paygani sari, xizmat har bir foydalanuvchi uchun yanada qimmatli va sifatli bo‘lib boradigan hodisa.",
+    "officialDef": "A phenomenon whereby increased numbers of users of a platform improve the value of that platform for all users.",
+    "accountingEquivalent": "Tarmoq effekti (rus.: сетевой эффект)",
+    "lessonIds": ["1.2"]
+  },
+  {
+    "id": "mvp",
+    "term": "Minimum Viable Product (MVP)",
+    "category": "Startap",
+    "uzbekPlain": "G‘oyani eng kam xarajat va vaqt bilan sinash uchun tayyorlangan, lekin asosiy gipotezani tekshira oladigan eng sodda mahsulot versiyasi.",
+    "officialDef": "The version of a new product that allows a team to collect the maximum amount of validated learning about customers with the least effort.",
+    "accountingEquivalent": "Minimal ishlaydigan mahsulot",
+    "lessonIds": ["1.3"]
+  },
+  {
+    "id": "stakeholders",
+    "term": "Stakeholders",
+    "category": "Boshqaruv",
+    "uzbekPlain": "Kompaniya faoliyatidan manfaatdor yoki ta'sirlanadigan har qanday shaxs yoki guruh — xodimlar, mijozlar, yetkazib beruvchilar, davlat va jamiyat.",
+    "officialDef": "Any individual or group who has an interest in, or is affected by, the activities of a business.",
+    "accountingEquivalent": "Manfaatdor tomonlar (rus.: заинтересованные стороны)",
+    "lessonIds": ["1.4"]
+  },
+  {
+    "id": "smart-objectives",
+    "term": "SMART Objectives",
+    "category": "Boshqaruv",
+    "uzbekPlain": "Aniq, o‘lchanadigan, erishish mumkin, mos va vaqt bilan chegaralangan maqsadlar qo‘yish tizimi.",
+    "officialDef": "Objectives that are Specific, Measurable, Achievable, Relevant and Time-bound.",
+    "accountingEquivalent": "SMART maqsadlar",
+    "lessonIds": ["1.4"]
+  },
+  {
+    "id": "limited-liability",
+    "term": "Limited Liability",
+    "category": "Huquq",
+    "uzbekPlain": "Biznes kasodga uchraganda, egasi faqat kompaniyaga tikkan pulini yo‘qotadi — shaxsiy mulki (uy, mashina) xavf ostida qolmaydi.",
+    "officialDef": "A legal structure in which an owner's financial liability is limited to the amount they have invested in the company.",
+    "accountingEquivalent": "Cheklangan javobgarlik (rus.: ограниченная ответственность)",
+    "lessonIds": ["1.5"]
+  },
+  {
+    "id": "working-capital",
+    "term": "Working Capital",
+    "category": "Moliya",
+    "uzbekPlain": "Kundalik xarajatlarni (xomashyo, oylik) qoplash uchun zarur bo‘lgan, qisqa muddatli aktivlar bilan qarzlar orasidagi farqdagi mablag‘.",
+    "officialDef": "Working Capital = Current Assets − Current Liabilities; the capital needed to fund day-to-day business operations.",
+    "accountingEquivalent": "Aylanma kapital (rus.: оборотный капитал)",
+    "lessonIds": ["2.1"]
+  },
+  {
+    "id": "cash-flow",
+    "term": "Cash Flow",
+    "category": "Moliya",
+    "uzbekPlain": "Ma'lum bir davrda kompaniya kassasiga haqiqatan kirgan va undan chiqib ketgan real naqd pul harakati — qog‘ozdagi foydadan farqli o‘laroq.",
+    "officialDef": "The movement of cash into and out of a business over a period of time.",
+    "accountingEquivalent": "Pul oqimi (rus.: денежный поток)",
+    "lessonIds": ["2.1"]
+  },
+  {
+    "id": "income-statement",
+    "term": "Income Statement",
+    "category": "Moliya",
+    "uzbekPlain": "Kompaniyaning bir yil davomida qancha pul topgani, qanchasi xarajatga ketgani va qancha sof foyda qolganini ko‘rsatuvchi yillik hisobot.",
+    "officialDef": "A financial statement showing a business's revenue, costs and profit over a given trading period.",
+    "accountingEquivalent": "Moliyaviy natijalar to‘g‘risida hisobot / 2-shakl (rus.: отчёт о финансовых результатах)",
+    "lessonIds": ["2.3"]
+  },
+  {
+    "id": "balance-sheet",
+    "term": "Balance Sheet",
+    "category": "Moliya",
+    "uzbekPlain": "Kompaniyaning bitta kundagi moliyaviy fotosurati — qancha mulki, qancha qarzi va egalarining sof ulushi borligini ko‘rsatadi.",
+    "officialDef": "A financial statement showing a business's assets, liabilities and equity at a single point in time.",
+    "accountingEquivalent": "Buxgalteriya balansi / 1-shakl (rus.: бухгалтерский баланс)",
+    "lessonIds": ["2.3"]
+  },
+  {
+    "id": "roce",
+    "term": "ROCE (Return on Capital Employed)",
+    "category": "Moliya",
+    "uzbekPlain": "Kompaniya jalb qilgan jami kapitaldan necha foiz daromad olayotganini ko‘rsatuvchi samaradorlik ko‘rsatkichi.",
+    "officialDef": "ROCE = Operating Profit / Capital Employed × 100%; measures how efficiently a company generates profit from its capital.",
+    "accountingEquivalent": "Band qilingan kapital rentabelligi",
+    "lessonIds": ["2.3"]
+  },
+  {
+    "id": "vanity-metrics",
+    "term": "Vanity Metrics",
+    "category": "Startap",
+    "uzbekPlain": "Chiroyli ko‘rinadigan, lekin biznes haqiqatan o‘sayotganini yoki yo‘qligini ko‘rsatmaydigan ko‘rsatkichlar (masalan, jami yuklanishlar soni).",
+    "officialDef": "Metrics that look impressive but do not provide actionable insight into business performance, such as total downloads or page views.",
+    "accountingEquivalent": "Mag‘rurlik ko‘rsatkichlari",
+    "lessonIds": ["2.4"]
+  },
+  {
+    "id": "churn-rate",
+    "term": "Churn Rate",
+    "category": "Startap",
+    "uzbekPlain": "Ma'lum davr ichida mahsulotdan foydalanishni to‘xtatgan mijozlarning foizi.",
+    "officialDef": "The percentage of customers who stop using a product or service during a given time period.",
+    "accountingEquivalent": "Mijozlarni yo‘qotish darajasi",
+    "lessonIds": ["2.4"]
+  },
+  {
+    "id": "sources-of-finance",
+    "term": "Sources of Finance",
+    "category": "Moliya",
+    "uzbekPlain": "Biznesga pul jalb qilishning asosiy yo‘llari — ichki mablag‘lar, tijorat nasiyasi/lizing yoki sherikchilik/investor orqali.",
+    "officialDef": "The various methods a business can use to raise capital, including internal funds, debt (loans, trade credit) and equity (investors).",
+    "accountingEquivalent": "Moliyalashtirish manbalari",
+    "lessonIds": ["2.5"]
+  },
+  {
+    "id": "payback-period",
+    "term": "Payback Period",
+    "category": "Moliya",
+    "uzbekPlain": "Investitsiya qilingan pul necha oy yoki yilda to‘liq qaytarib olinishini ko‘rsatuvchi muddat.",
+    "officialDef": "The length of time required for an investment to generate enough cash flow to recover its initial cost.",
+    "accountingEquivalent": "Qoplash muddati (rus.: срок окупаемости)",
+    "lessonIds": ["2.5"]
+  }
+]

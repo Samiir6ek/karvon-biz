@@ -1,0 +1,452 @@
+export type Lesson = {
+  id: string;
+  trackId: number;
+  slug: string;
+  title: string;
+  companies: string[];
+  concepts: string[];
+  syllabus: string;
+  published: boolean;
+  readingTime?: string;
+  youtubeId?: string;
+};
+
+export type Track = {
+  id: number;
+  titleUz: string;
+  subtitleEn: string;
+  lessons: Lesson[];
+};
+
+export const tracks: Track[] = [
+  {
+    id: 1,
+    titleUz: "Biznes va uning muhiti",
+    subtitleEn: "Biznes va uning muhiti",
+    lessons: [
+      {
+        id: "1.1",
+        trackId: 1,
+        slug: "added-value",
+        title:
+          "Oddiy qandolatxona 5 000 so‘mlik unni qanday qilib 25 000 so‘mlik tortga aylantiradi?",
+        companies: ["Local Bakery", "Apple", "Oqtepa Lavash", "Safia", "Tezbor"],
+        concepts: ["Added Value", "Revenue", "Cost of Sales", "Gross Profit"],
+        syllabus: "Cambridge 9609 1.1.3 / IB 1.1",
+        published: true,
+        readingTime: "4 daqiqa",
+      },
+      {
+        id: "1.2",
+        trackId: 1,
+        slug: "business-models",
+        title:
+          "4 Pul Dvigateli: Korzinka, Netflix va Yandex Go aslida qanday pul topadi?",
+        companies: ["Korzinka", "Netflix", "Yandex Go", "Uzum", "Express24", "MyTaxi", "Amazon", "YouTube"],
+        concepts: [
+          "Business Models",
+          "Subscription",
+          "Marketplace Platform",
+          "Network Effects",
+        ],
+        syllabus: "Cambridge 1.1 / IB 1.1",
+        published: true,
+        readingTime: "4 daqiqa",
+      },
+      {
+        id: "1.3",
+        trackId: 1,
+        slug: "customer-discovery",
+        title: "Jamg‘armangizni yo‘qotmasdan g‘oyani qanday sinash mumkin?",
+        companies: ["Oqtepa Lavash", "Zappos"],
+        concepts: [
+          "Customer Discovery",
+          "Mom Test",
+          "Minimum Viable Product (MVP)",
+          "Build-Measure-Learn",
+        ],
+        syllabus: "Lean Startup / YC",
+        published: true,
+        readingTime: "4 daqiqa",
+      },
+      {
+        id: "1.4",
+        trackId: 1,
+        slug: "stakeholders-objectives",
+        title: "Biznes yashab qolishi uchun kimlar yutishi kerak?",
+        companies: ["Korzinka"],
+        concepts: [
+          "SMART Objectives",
+          "Mission & Vision",
+          "Stakeholder Conflict",
+        ],
+        syllabus: "Cambridge 1.4-1.5 / IB 1.3-1.4",
+        published: true,
+        readingTime: "4 daqiqa",
+      },
+      {
+        id: "1.5",
+        trackId: 1,
+        slug: "legal-structures",
+        title: "Rasmiylashtirish: Qachon YaTT va qachon MChJ ochish kerak?",
+        companies: ["Artel", "Payme"],
+        concepts: [
+          "Legal Structures (YaTT, MChJ, AJ)",
+          "Limited Liability",
+          "Social Enterprise",
+        ],
+        syllabus: "Cambridge 1.2 / IB 1.2",
+        published: true,
+        readingTime: "4 daqiqa",
+      },
+    ],
+  },
+  {
+    id: 2,
+    titleUz: "Pul va Omon Qolish Matematikasi",
+    subtitleEn: "Omon qolish matematikasi",
+    lessons: [
+      {
+        id: "2.1",
+        trackId: 2,
+        slug: "cash-flow-vs-profit",
+        title: "Nega gavjum Toshkent kafesi ham bankrot bo‘lishi mumkin?",
+        companies: ["Korzinka"],
+        concepts: [
+          "Cash Flow vs. Profit",
+          "Working Capital Cycle",
+          "Overtrading",
+        ],
+        syllabus: "Cambridge AS Topic 5 / IB 3.7",
+        published: true,
+        readingTime: "4 daqiqa",
+      },
+      {
+        id: "2.2",
+        trackId: 2,
+        slug: "break-even-point",
+        title:
+          "Har bir sotuvchi birinchi navbatda bilishi shart bo‘lgan sehrli raqam",
+        companies: ["Uzum Tezkor", "Uzum", "Express24", "Tezbor"],
+        concepts: [
+          "Fixed vs. Variable Costs",
+          "Contribution per Unit",
+          "Break-Even Point",
+          "Margin of Safety",
+        ],
+        syllabus: "Cambridge Topic 5 / IB 3.3",
+        published: true,
+        readingTime: "4 daqiqa",
+      },
+      {
+        id: "2.3",
+        trackId: 2,
+        slug: "reading-financial-statements",
+        title:
+          "Istalgan kompaniyaning 2 ta maxfiy hisobotini 3 daqiqada o‘qish",
+        companies: ["Payme", "Click", "Uzum"],
+        concepts: [
+          "Income Statement (2-shakl)",
+          "Balance Sheet (1-shakl)",
+          "Profit Margins",
+          "Liquidity & ROCE",
+        ],
+        syllabus: "Cambridge 10.1-10.2 / IB 3.4-3.6",
+        published: true,
+        readingTime: "4 daqiqa",
+      },
+      {
+        id: "2.4",
+        trackId: 2,
+        slug: "vanity-vs-actionable-metrics",
+        title: "Nega ilova yuklanishlar soni aldaydi?",
+        companies: ["Uzum Market", "Telegram", "YouTube"],
+        concepts: [
+          "Vanity vs. Actionable Metrics",
+          "Paid/Viral/Sticky Growth Engines",
+          "Pivoting",
+        ],
+        syllabus: "Lean Startup",
+        published: true,
+        readingTime: "4 daqiqa",
+      },
+      {
+        id: "2.5",
+        trackId: 2,
+        slug: "sources-of-finance",
+        title:
+          "Yangi filial ochishmi yoki pulni muqobil loyiha / ko‘chmas mulkka tikishmi?",
+        companies: ["Uzum Nasiya", "Korzinka", "Murad Buildings"],
+        concepts: [
+          "Sources of Finance",
+          "Opportunity Cost",
+          "Payback Period",
+          "ARR & NPV",
+        ],
+        syllabus: "Cambridge 1.1.2, 5.2, 10.3 / IB 3.2, 3.8",
+        published: true,
+        readingTime: "4 daqiqa",
+      },
+    ],
+  },
+  {
+    id: 3,
+    titleUz: "Mijoz Topish va Narx Sirlari",
+    subtitleEn: "Mijozlar va narx siyosati",
+    lessons: [
+      {
+        id: "3.1",
+        trackId: 3,
+        slug: "market-research-ped",
+        title:
+          "Nega mijozlar so‘rovnomada boshqa gap aytib, kassada boshqa ish qiladi?",
+        companies: ["Korzinka"],
+        concepts: [
+          "Market Research",
+          "Sampling Bias",
+          "Price Elasticity of Demand (PED)",
+        ],
+        syllabus: "Cambridge 3.1-3.2 / IB 4.3-4.4",
+        published: true,
+      },
+      {
+        id: "3.2",
+        trackId: 3,
+        slug: "pricing-strategy",
+        title: "Kompaniyalar narxni taxmin qilish o‘rniga qanday belgilaydi?",
+        companies: ["Payme", "Yandex Go", "Uzum", "Apple", "MyTaxi", "Murad Buildings"],
+        concepts: [
+          "STP & Positioning",
+          "Perceptual Maps",
+          "Value-Based Pricing",
+          "Dynamic Pricing",
+        ],
+        syllabus: "Cambridge Topic 3, 8.2 / IB 4.5",
+        published: true,
+      },
+      {
+        id: "3.3",
+        trackId: 3,
+        slug: "distribution-channels",
+        title: "Birinchi 100 ta to‘lovchi mijoz qayerdan keladi?",
+        companies: ["Uzum", "Korzinka", "Express24", "Telegram", "Tezbor"],
+        concepts: [
+          "Distribution Channels",
+          "Omnichannel",
+          "Unscalable Early Sales",
+        ],
+        syllabus: "YC / Cambridge 3.3",
+        published: true,
+      },
+      {
+        id: "3.4",
+        trackId: 3,
+        slug: "product-market-fit",
+        title: "Nega kuchsiz mahsulotga reklama sotib olish kompaniyani o‘ldiradi?",
+        companies: ["Payme", "Oqtepa Lavash", "Bellissimo"],
+        concepts: [
+          "Product-Market Fit",
+          "Retention Cohorts",
+          "CAC vs. LTV",
+          "North Star Metric",
+        ],
+        syllabus: "YC Growth",
+        published: true,
+      },
+      {
+        id: "3.5",
+        trackId: 3,
+        slug: "product-life-cycle",
+        title: "Mahsulot eskirganda brendlar qanday tirik qoladi?",
+        companies: ["Telegram", "Artel", "Korzinka", "McDonald's", "Nokia"],
+        concepts: [
+          "Product Life Cycle (PLC)",
+          "BCG Matrix",
+          "Glocalisation",
+        ],
+        syllabus: "Cambridge Topic 3, 8.2 / IB 4.2, 4.5",
+        published: true,
+      },
+    ],
+  },
+  {
+    id: 4,
+    titleUz: "Tizim va Masshtab",
+    subtitleEn: "Tizim va masshtab",
+    lessons: [
+      {
+        id: "4.1",
+        trackId: 4,
+        slug: "operations-bottlenecks",
+        title: "Nega bitta sekin kassir 20 daqiqalik navbat paydo qiladi?",
+        companies: ["Oqtepa Lavash", "Evos", "Safia", "Bellissimo", "McDonald's", "Murad Buildings"],
+        concepts: [
+          "Production Methods",
+          "Capacity Utilisation",
+          "Operations Bottlenecks",
+          "Critical Path Analysis",
+        ],
+        syllabus: "Wharton Ops / Cambridge 4.1, Topic 9 / IB 5.2, 5.6",
+        published: true,
+      },
+      {
+        id: "4.2",
+        trackId: 4,
+        slug: "inventory-jit",
+        title: "Tovarni omborda ushlash kerakmi yoki hamkorlar yetkazib bersinmi?",
+        companies: ["Uzum Market", "Toyota", "Oqtepa Lavash", "Express24"],
+        concepts: [
+          "Inventory Management",
+          "Just-in-Time (JIT)",
+          "Outsourcing",
+          "Vertical Integration",
+        ],
+        syllabus: "Cambridge 4.2-4.3 / IB 5.3",
+        published: true,
+      },
+      {
+        id: "4.3",
+        trackId: 4,
+        slug: "quality-management",
+        title: "100 ta filialda sifatni qanday bir xil ushlab turish mumkin?",
+        companies: ["Artel", "Oqtepa Lavash", "Evos", "Safia", "Bellissimo", "Toyota", "McDonald's"],
+        concepts: [
+          "Quality Control (QC) vs. Quality Assurance (QA)",
+          "TQM",
+          "Kaizen",
+          "R&D",
+        ],
+        syllabus: "Cambridge Topic 9 / IB 5.3, 5.8",
+        published: true,
+      },
+      {
+        id: "4.4",
+        trackId: 4,
+        slug: "organisational-structure",
+        title: "Qachon ko‘proq odam yollash kompaniyani sekinlashtiradi?",
+        companies: ["Artel", "Korzinka", "Amazon"],
+        concepts: [
+          "Organisational Structure (Tall vs. Flat)",
+          "Span of Control",
+          "Delegation",
+          "Delayering",
+        ],
+        syllabus: "Cambridge Topic 2, 7 / IB 2.1-2.2",
+        published: true,
+      },
+      {
+        id: "4.5",
+        trackId: 4,
+        slug: "motivation-theory",
+        title: "Nega oylik oshishi 60 kundan keyin motivatsiya bermay qo‘yadi?",
+        companies: ["Artel"],
+        concepts: [
+          "Maslow",
+          "Herzberg Two-Factor Theory",
+          "Financial vs. Non-Financial Incentives",
+          "Leadership Styles",
+        ],
+        syllabus: "Cambridge Topic 2, 7 / IB 2.3-2.5",
+        published: true,
+      },
+    ],
+  },
+  {
+    id: 5,
+    titleUz: "Raqobat va Katta Strategiya",
+    subtitleEn: "Raqobat va strategiya",
+    lessons: [
+      {
+        id: "5.1",
+        trackId: 5,
+        slug: "five-forces-swot",
+        title: "Nega supermarketlar qiynaladi, tor yo‘nalishlar (niche) esa gullaydi?",
+        companies: ["Korzinka Mahalla", "Evos", "Havas", "MyTaxi"],
+        concepts: [
+          "Porter's Five Forces",
+          "Porter's Generic Strategies",
+          "SWOT Analysis",
+        ],
+        syllabus: "Cambridge 6.1-6.2 / IB Toolkit",
+        published: true,
+      },
+      {
+        id: "5.2",
+        trackId: 5,
+        slug: "competitive-moats",
+        title: "Raqobatchilar sizdan nusxa ko‘chirishini to‘xtatadigan 7 ta ustunlik",
+        companies: ["Uzum", "Netflix", "Apple", "Korzinka", "Telegram", "Toyota", "Amazon", "YouTube"],
+        concepts: ["Competitive Moats (7 Powers)"],
+        syllabus: "Acquired / Helmer",
+        published: true,
+      },
+      {
+        id: "5.3",
+        trackId: 5,
+        slug: "ansoff-matrix",
+        title:
+          "Qoidalar bir kechada o‘zgarganda qurish, sotib olish yoki yo‘nalishni o‘zgartirish",
+        companies: ["Click", "Payme", "Uzum"],
+        concepts: [
+          "Ansoff Matrix",
+          "Mergers & Joint Ventures",
+          "Force Field Analysis",
+          "Decision Trees",
+        ],
+        syllabus: "Cambridge 1.3.3, 6.2 / IB 1.5, Toolkit",
+        published: true,
+      },
+      {
+        id: "5.4",
+        trackId: 5,
+        slug: "pestle-analysis",
+        title: "Dollar kursi va inflyatsiya kompaniya foydasini qanday qayta yozadi?",
+        companies: ["Artel"],
+        concepts: [
+          "PESTLE Analysis",
+          "Exchange Rate Appreciation/Depreciation",
+          "Inflation",
+          "Crisis Management",
+        ],
+        syllabus: "Cambridge 6.1-6.2 / IB 1.6, 5.7",
+        published: true,
+      },
+      {
+        id: "5.5",
+        trackId: 5,
+        slug: "ceo-capstone",
+        title: "Yakuniy CEO Sinovi: Muammoli biznesni qutqaring",
+        companies: ["Integrated Capstone"],
+        concepts: ["Full Synthesis across Finance, Marketing, Operations & Strategy"],
+        syllabus: "Cambridge AO1-AO4 / IB Paper 3",
+        published: true,
+      },
+    ],
+  },
+];
+
+export const allLessons: Lesson[] = tracks.flatMap((t) => t.lessons);
+
+export function getLessonBySlug(trackId: number, slug: string): Lesson | undefined {
+  return allLessons.find((l) => l.trackId === trackId && l.slug === slug);
+}
+
+export function getTrack(trackId: number): Track | undefined {
+  return tracks.find((t) => t.id === trackId);
+}
+
+export function getNextLesson(lesson: Lesson): Lesson | undefined {
+  const idx = allLessons.findIndex((l) => l.id === lesson.id);
+  return allLessons[idx + 1];
+}
+
+export function totalLessons(): number {
+  return allLessons.length;
+}
+
+export function getTrackQuizHref(trackId: number): string {
+  const track = getTrack(trackId);
+  if (!track || track.lessons.length === 0) return "/library";
+  const lastLesson = track.lessons[track.lessons.length - 1];
+  return `/bekat-${trackId}/${lastLesson.slug}`;
+}

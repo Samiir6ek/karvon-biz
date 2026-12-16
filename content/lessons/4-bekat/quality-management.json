@@ -1,0 +1,35 @@
+{
+  "lessonId": "4.3",
+  "hook": [
+    "Toshkentda bitta kichik oshxona yoki tikuv sexi ochsangiz, egasi har kuni o‘zi tepada turib har bir taom yoki ko‘ylakni ko‘zdan kechiradi. Sifat zo‘r bo‘ladi. Lekin filiallar soni 10 ta yoki 100 taga yetganda egasi hamma joyda bo‘la olmaydi — va birdan bir filialda taom mazali, ikkinchisida sho‘r, uchinchisida esa sovuq chiqa boshlaydi.",
+    "Artel zavodlari kuniga minglab kir yuvish mashinalari va televizorlar chiqaradi, Oqtepa Lavash esa o‘nlab filiallarda bir xil ta'mni ushlab turadi. Buning siri — sifatni oxirida tekshirishda emas (Quality Control), balki xato umuman sodir bo‘lmaydigan tizim qurishda (Quality Assurance)."
+  ],
+  "sections": [
+    {
+      "heading": "QC va QA O‘rtasidagi Farq Nima?",
+      "paragraphs": ["Ko‘pchilik bu ikki atamani bir xil deb o‘ylaydi, lekin biznesda ularning narxi mutlaqo boshqacha:"],
+      "table": {
+        "headers": ["Tushuncha", "Qanday Ishlaydi?", "Kamchiligi / Ustunligi"],
+        "rows": [
+          ["Sifat Nazorati (Quality Control — QC)", "Mahsulot tayyor bo‘lgandan keyin maxsus nazoratchi (OTK) uni tekshiradi va yaroqsizini tashlab yuboradi.", "Muammo: xomashyo va ish vaqti allaqachon sarflanib bo‘lgan! Brak mahsulot — sof zarar."],
+          ["Sifat Kafolati (Quality Assurance — QA)", "Ishlab chiqarishning har bir qadamiga qat'iy standart qo‘yiladi (masalan, ISO 9001 sertifikati, aniq grammaj va harorat).", "Ustunlik: xato jarayonning o‘zidayoq to‘xtatiladi, chiqindi (Scrap) keskin kamayadi."],
+          ["Kaizen (Doimiy yaxshilanish)", "Toyota kompaniyasida tug‘ilgan tamoyil: rahbarlardan katta inqilob kutmasdan, oddiy ishchilarning har kungi mayda takliflari bilan jarayonni yaxshilash.", "Xodimlar o‘zini tizim egasidek his qiladi va xarajatlar sekin-asta pasayib boradi."]
+        ]
+      }
+    }
+  ],
+  "sandbox": { "type": "defect-cost" },
+  "takeaways": [
+    "Sifatni oxirida tekshirish kech (QC vs. QA): tayyor bo‘lgan yaroqsiz mahsulotni ajratib olish pulni qutqarmaydi — xato chiqmaydigan standart (chek-list) yarating.",
+    "Sifat — har bir xodimning ishi (TQM): agar xodim \"Mening ishim — shunchaki tikish, sifatni tekshiruvchi ko‘radi\" desa, kompaniya yutqazadi.",
+    "Mayda qadamlar katta natija beradi (Kaizen): har hafta jarayonni atigi 1% yaxshilash 1 yilda kompaniyani tanib bo‘lmas darajada kuchaytiradi."
+  ],
+  "proBox": {
+    "heading": "Xalqaro Imtihon Terminologiyasi (Cambridge 9609 Topic 9 & IB 5.3, 5.8 R&D)",
+    "bullets": [
+      { "term": "Total Quality Management (TQM)", "body": "Kompaniyadagi barcha bo‘limlar va xodimlarni (Internal Customers zanjiri sifatida) sifatni ta'minlashga jalb qiluvchi boshqaruv madaniyati." },
+      { "term": "Benchmarking", "body": "O‘z kompaniyangiz ko‘rsatkichlarini sohadagi eng kuchli yetakchi kompaniya standartlari bilan solishtirib, kamchiliklarni bartaraf etish usuli." },
+      { "term": "R&D (Research & Development)", "body": "Bozor talablaridan oldinda yurish uchun yangi texnologiyalar va mahsulot prototiplarini yaratishga qaratilgan ilmiy-tadqiqot investitsiyalari." }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "lessonId": "5.3",
+  "hook": [
+    "O‘zbekiston fintex bozoriga qarang: bir paytlar Click va Payme faqat kommunal to‘lovlar va kartadan kartaga pul o‘tkazish bilan shug‘ullanardi. Lekin bozorga Uzum ekotizimi kirib kelib, bir ilova ichida ham marketpleys, ham bank, ham nasiya xizmatini birlashtirgach, o‘yin qoidalari bir kechada o‘zgardi!",
+    "Endi bitta xizmatning o‘zi yetarli emas edi. Kompaniya o‘sishi uchun 4 ta yo‘ldan birini tanlashi kerak bo‘ldi (strategiya professori Igor Ansoffning mashhur Ansoff Matrix jadvali): 1) Eski mijozlarga ko‘proq sotish (Market Penetration), 2) Yangi hudud yoki davlatga chiqish (Market Development), 3) Yangi mahsulot yaratish (Product Development), 4) Butunlay yangi sohaga kirish (Diversification).",
+    "Va eng muhim savol: buni o‘zimiz noldan quramizmi (Organic Growth) yoki tayyor kompaniyani sotib olamizmi (Acquisition / Joint Venture)?"
+  ],
+  "sections": [
+    {
+      "heading": "O‘zimiz Quraylikmi (Organic) Yoki Sotib Olaylikmi (Inorganic)?",
+      "table": {
+        "headers": ["O‘sish Usuli", "Qanday Ishlaydi?", "Ustunligi va Xavfi"],
+        "rows": [
+          ["Ichki / Organik o‘sish (Organic Growth)", "Kompaniya o‘z foydasi hisobidan yangi filial ochadi yoki noldan yangi dastur yozadi.", "+ Xavfsiz va to‘liq nazorat. - Sekin: bozor tez o‘zgarayotganda ulgurmay qolish mumkin."],
+          ["Sotib olish / Qo‘shilish (Mergers & Acquisitions — M&A)", "Raqobatchini yoki tayyor texnologiyaga ega startapni sotib olish (masalan, Uzum va Apelsin bankining birlashuvi).", "+ Juda tez: tayyor mijozlar bazasi va litsenziyani 1 kunda olasiz. - Qimmat va ikki jamoa madaniyati chiqishmay qolishi mumkin."],
+          ["Qo‘shma korxona (Joint Venture)", "Ikkita kompaniya yangi loyiha uchun kuch va pulni birlashtiradi, lekin har biri mustaqil qoladi.", "Katta va xavfli loyihalarda xarajat va xavfni 50/50 bo‘lishish imkonini beradi."]
+        ]
+      }
+    }
+  ],
+  "sandbox": { "type": "decision-tree" },
+  "takeaways": [
+    "Avval bor bozoringizni siqib oling (Market Penetration): yangi sohaga sakrashdan oldin hozirgi mijozlaringizga ko‘proq xizmat soting — bu eng kam xavfli o‘sishdir.",
+    "Vaqt puldan qimmat bo‘lganda sotib oling (M&A): noldan litsenziya olish va jamoa yig‘ish 2 yil vaqt olsa, tayyor kichik kompaniyani sotib olish bozorni yutib olishning eng tez yo‘li.",
+    "Katta qarorlarni hissiyot bilan emas, ehtimollik bilan qabul qiling (Decision Trees): har bir variantning muvaffaqiyat foizi va xarajatini oldindan hisoblang."
+  ],
+  "proBox": {
+    "heading": "Xalqaro Imtihon Terminologiyasi (Cambridge 9609 Topics 1.3.3, 6.2 & IB 1.5, Toolkit)",
+    "bullets": [
+      { "term": "Horizontal Integration", "body": "Bir xil soha va bosqichdagi raqobatchini sotib olish (masalan, ikkita supermarket tarmog‘ining birlashuvi)." },
+      { "term": "Conglomerate Integration", "body": "Bir-biriga umuman aloqasi bo‘lmagan sohadagi kompaniyani sotib olish (Diversification)." },
+      { "term": "Force Field Analysis (Kurt Lewin)", "body": "Kompaniyadagi o‘zgarishlarni qo‘llab-quvvatlovchi kuchlar (Driving Forces) va unga qarshilik qiluvchi kuchlar (Restraining Forces) ni 1 dan 5 gacha ball bilan baholash vositasi." }
+    ]
+  }
+}

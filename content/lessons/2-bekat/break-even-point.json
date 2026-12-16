@@ -1,0 +1,41 @@
+{
+  "lessonId": "2.2",
+  "hook": [
+    "Tasavvur qiling, Chilonzorda kichik kiyim-kechak do‘koni ochdingiz. Do‘kon ijarasi va sotuvchi oyligi oyiga 15 000 000 so‘m. Siz bitta hudini ulgurji bozordan 120 000 so‘mga olib, do‘konda 220 000 so‘mga sotasiz.",
+    "Har bir sotilgan hudidan qo‘lingizda 100 000 so‘m qoladi (220 000 − 120 000). Savol: ijarani qoplash va nolga chiqish (na foyda, na zarar) uchun oyiga nechta hudi sotishingiz shart? 15 000 000 / 100 000 = 150 ta hudi.",
+    "149-hudigacha siz zarardasiz. 150-hudida nolga chiqasiz. 151-hudidan boshlab esa har bir sotuv sizga sof foyda olib keladi! Endi Uzum Tezkor yoki DoorDash kabi yetkazib berish ilovalariga qarang: agar buyurtma narxi kuryer maoshi va chegirmalarni qoplamasa, kompaniya qancha ko‘p buyurtma olsa, shuncha ko‘p zarar ko‘radi. Shuning uchun har bir tadbirkor birinchi navbatda Zararsizlik Nuqtasi (Break-Even Point) ni hisoblashi shart."
+  ],
+  "sections": [
+    {
+      "heading": "Uchta Oddiy Qadamda Sehrli Raqamni Topish",
+      "paragraphs": [
+        "1. Birlik hissasi (Contribution per Unit): bitta mahsulot sotilganda uning o‘z tannarxidan ortib, doimiy xarajatlarni (ijarani) qoplashga qo‘shadigan hissasi. Contribution = Sotuv narxi − O‘zgaruvchan xarajat.",
+        "2. Zararsizlik nuqtasi (Break-Even Output): barcha doimiy xarajatlarni qoplash uchun kerakli minimal sotuv soni. Break-Even = Jami doimiy xarajatlar / Contribution per Unit.",
+        "3. Xavfsizlik zaxirasi (Margin of Safety): hozirgi real sotuvlaringiz zararsizlik nuqtasidan nechta mahsulotga yuqori turgani (savdo qanchaga tushsa ham zarar ko‘rmasligingiz chegarasi)."
+      ]
+    },
+    {
+      "heading": "Doimiy va O‘zgaruvchan Xarajatlar",
+      "table": {
+        "headers": ["Doimiy Xarajatlar (Fixed Costs)", "O‘zgaruvchan Xarajatlar (Variable Costs)"],
+        "rows": [
+          ["Savdo 0 bo‘lsa ham to‘lanadi: do‘kon ijarasi, doimiy xodimlar oyligi", "Faqat mahsulot sotilganda ketadi: xomashyo/tovar tannarxi, qadoq va yetkazib berish"]
+        ]
+      }
+    }
+  ],
+  "sandbox": { "type": "break-even-point" },
+  "takeaways": [
+    "Avval ijarani yoping: sotilgan dastlabki o‘nlab mahsulotlar sizning foydangiz emas — ular doimiy xarajatlarni (ijara va oylikni) yopishga ketadi.",
+    "Chegirma berishdan oldin Contribution ni tekshiring: agar bitta mahsulotdan 100 000 so‘m qolayotgan bo‘lsa va siz 50 000 so‘m chegirma bersangiz, endi foydaga chiqish uchun 2 barobar ko‘p mahsulot sotishingizga to‘g‘ri keladi!",
+    "Zararsizlik nuqtasini tushirishning 3 yo‘li bor: narxni oshirish, xomashyoni arzonroq topish yoki doimiy xarajatlarni (ijarani) kamaytirish."
+  ],
+  "proBox": {
+    "heading": "Xalqaro imtihon terminologiyasi (Cambridge 9609 Topic 5 & IB Business Management 3.3)",
+    "bullets": [
+      { "term": "Break-Even Point", "body": "Jami tushum jami xarajatlarga teng bo‘lgan ishlab chiqarish/sotuv hajmi (Total Revenue = Total Costs)." },
+      { "term": "Margin of Safety = Actual Output − Break-Even Output", "body": "Hozirgi sotuv hajmining zararsizlik nuqtasidan qanchalik yuqori turganini ko‘rsatadi." },
+      { "term": "Imtihon tanqidi (Evaluation)", "body": "Break-Even tahlili barcha ishlab chiqarilgan mahsulotlar bir xil narxda sotiladi deb faraz qiladi va omborda qolib ketadigan tovarlarni hisobga olmaydi." }
+    ]
+  }
+}

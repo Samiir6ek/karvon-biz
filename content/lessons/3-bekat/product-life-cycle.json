@@ -1,0 +1,45 @@
+{
+  "lessonId": "3.5",
+  "hook": [
+    "2010-yillarning boshida Nokia dunyodagi eng kuchli telefon brendi edi. Lekin kompaniya o‘zining tugmali telefonlari abadiy sotiladi deb o‘yladi va sensorli ekranlarga o‘z vaqtida o‘tmadi — natijada bir necha yil ichida bozordan yo‘qolib ketdi.",
+    "Endi Telegram'ga qarang: u oddiy bepul messenjer sifatida boshlandi. Foydalanuvchilar soni yuz millionlarga yetib, bozor to‘yingach (Maturity), Telegram to‘xtab qolmadi — u Telegram Stories, Telegram Premium, Telegram Stars va mini-ilovalarni ishga tushirib, o‘z hayot sikliga yangi nafas berdi.",
+    "Xuddi shunday, O‘zbekistonning Artel Electronics kompaniyasi ham bitta mahsulotga bog‘lanib qolmasdan, 33 xil toifadagi maishiy texnika (Shivaki, Avalon, Royal brendlari) ishlab chiqarib, mahsulotlarni Qozog‘iston va qo‘shni mamlakatlar bozorlariga mahalliy sharoitga moslashtirib eksport qilmoqda."
+  ],
+  "sections": [
+    {
+      "heading": "Mahsulotlar Portfelini Boshqarish: BCG Matrix",
+      "paragraphs": [
+        "Katta kompaniyalar o‘z mahsulotlarini Boston Konsalting Guruhi (BCG Matrix) bo‘yicha 4 katakka ajratadi:"
+      ],
+      "table": {
+        "headers": ["Katak Nomi", "Bozor O‘sishi / Ulushi", "Strategiya va Misol"],
+        "rows": [
+          ["Yulduzlar (Stars)", "Yuqori o‘sish / Yuqori ulush", "Katta investitsiya talab qiladi, lekin kelajak yetakchisi (masalan, Uzum Nasiya yoki yangi flagman smartfonlar)."],
+          ["Sog‘in Sigirlar (Cash Cows)", "Past o‘sish / Yuqori ulush", "Bozori allaqachon shakllangan, barqaror va katta naqd pul keltiradi — bu pulga Yulduzlar moliyalashtiriladi (masalan, Korzinka'ning asosiy supermarketlari)."],
+          ["Muammoli Bolalar (Question Marks)", "Yuqori o‘sish / Past ulush", "Tez o‘sayotgan bozorda hali ulushi kichik loyihalar — yo kuchaytirib Yulduz qilinadi, yo yopiladi."],
+          ["Itlar (Dogs)", "Past o‘sish / Past ulush", "Na o‘sish bor, na foyda — ortiqcha xarajat bo‘lmasligi uchun ishlab chiqarishdan olinadi."]
+        ]
+      }
+    },
+    {
+      "heading": "Yangi Davlatlarga Chiqish: Standartlashtirish vs. Glokallashuv",
+      "paragraphs": [
+        "Standartlashtirish (Standardisation): hamma davlatda bir xil mahsulot sotish (masalan, iPhone Toshkentda ham, Tokioda ham bir xil) — zavod xarajatlari arzon bo‘ladi.",
+        "Glokallashuv (Glocalisation — Global + Local): global brend kuchini saqlagan holda mahsulotni mahalliy madaniyat va talabga moslashtirish (masalan, McDonald's Hindistonda mol go‘shtisiz menyu chiqarishi yoki Artel'ning eksport bozorlariga mos iqlim va kuchlanish standartlarida texnika ishlab chiqarishi)."
+      ]
+    }
+  ],
+  "sandbox": { "type": "bcg-matrix" },
+  "takeaways": [
+    "Hech bir mahsulot abadiy emas (PLC): eng muvaffaqiyatli tovar ham oxir-oqibat eskiradi — pasayish (Decline) boshlanishidan oldin yangi funksiya yoki yangi bozor qo‘shing (Extension Strategy).",
+    "Bugungi foydani ertangi yulduzlarga tiking (BCG): barqaror mahsulotlardan (Cash Cows) kelgan pulni yeb tugatmang, uni yangi o‘sayotgan loyihalarga (Stars) investitsiya qiling.",
+    "Global o‘ylang, mahalliy moslashing (Glocalisation): yangi bozorga chiqayotganda mahalliy xaridorning tili, odati va to‘lov qobiliyatini hurmat qiling."
+  ],
+  "proBox": {
+    "heading": "Xalqaro Imtihon Terminologiyasi (Cambridge 9609 Topics 3.3, 8.2 & IB 4.2, 4.5)",
+    "bullets": [
+      { "term": "Extension Strategies", "body": "Mahsulot Maturity (yetuklik) bosqichida pasayishga o‘tmasligi uchun qo‘llaniladigan choralar — yangi bozorlarga kirish, mahsulot dizaynini/qadog‘ini yangilash, yangi qo‘llanish usulini taklif qilish yoki narxni o‘zgartirish." },
+      { "term": "Balanced Portfolio", "body": "Yaxshi boshqariladigan kompaniyada bir vaqtning o‘zida ham bugun naqd pul beradigan Cash Cows, ham kelajakda o‘sadigan Stars bo‘lishi shart." }
+    ]
+  }
+}

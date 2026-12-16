@@ -1,0 +1,34 @@
+{
+  "lessonId": "4.4",
+  "hook": [
+    "Kompaniya 5 kishidan iborat bo‘lganda hammasi bir xonada o‘tiradi va qarorlar 5 daqiqada qabul qilinadi. Lekin kompaniya o‘sib, xodimlar soni 500 yoki 5 000 kishiga yetganda (masalan, Artel yoki yirik banklar), bitta oddiy qaror uchun 6 ta bo‘lim boshlig‘ining imzosi kerak bo‘lib qoladi va oddiy ish 3 haftaga cho‘ziladi!",
+    "Amazon asoschisi Jeff Bezos bu muammoni hal qilish uchun mashhur \"Ikki Pitsa Qoidasi\" (Two-Pizza Rule) ni joriy qilgan: \"Agar bitta jamoani kechki ovqatda ikkita katta pitsa bilan to‘ydirib bo‘lmasa — demak, u jamoa haddan tashqari kattalashib ketgan!\" Jamoa kattalashgani sari muloqot sekinlashadi va mas'uliyat yo‘qoladi."
+  ],
+  "sections": [
+    {
+      "heading": "Tashkiliy Tuzilmaning 4 Ta Asosiy Tushunchasi",
+      "table": {
+        "headers": ["Tushuncha", "Oddiy Ma'nosi", "Amaliy Ta'siri"],
+        "rows": [
+          ["Buyruq zanjiri (Chain of Command)", "Yuqoridan pastga buyruq va hisobot o‘tadigan pog‘onalar soni.", "Pog‘onalar qancha ko‘p bo‘lsa, axborot shuncha buzilib (\"buzilgan telefon\") yetib boradi."],
+          ["Nazorat doirasi (Span of Control)", "Bitta rahbarga to‘g‘ridan-to‘g‘ri bo‘ysunadigan xodimlar soni.", "Tor (Narrow): 3-5 kishi (qat'iy nazorat). Keng (Wide): 10-15 kishi (ko‘proq mustaqillik)."],
+          ["Vakolat berish (Delegation)", "Menejerning muayyan vazifa va qaror qabul qilish huquqini xodimga topshirishi.", "Muhim: rahbar vazifani topshirishi mumkin, lekin yakuniy javobgarlik (Accountability) baribir rahbarda qoladi!"],
+          ["Markazlashgan vs. Markazlashmagan", "Qarorlarni faqat bosh ofis qabul qiladimi (Centralised) yoki hududiy filiallar ham mustaqilmi (Decentralised)?", "Masalan, Korzinka filiallarida narxlar markazdan belgilanadi, lekin mahalliy sotuv joylashuvi filial menejeriga berilishi mumkin."]
+        ]
+      }
+    }
+  ],
+  "sandbox": { "type": "hierarchy-speed" },
+  "takeaways": [
+    "Ko‘p xodim = ko‘p natija degani emas: aniq vazifa va mas'uliyat (Organisational Chart) bo‘lmasa, yangi odamlar bir-biriga xalaqit bera boshlaydi.",
+    "Hamma ishni o‘zingiz qilmang (Delegation): asoschi har bir mayda detalni o‘zi hal qilaversa, kompaniya asoschining 24 soatlik vaqtidan kattaroq o‘sa olmaydi.",
+    "Zanjirni qisqa tuting: mijoz bilan gaplashayotgan xodimdan rahbargacha bo‘lgan masofa qancha qisqa bo‘lsa, kompaniya bozor o‘zgarishlariga shuncha tez moslashadi."
+  ],
+  "proBox": {
+    "heading": "Xalqaro Imtihon Terminologiyasi (Cambridge 9609 Topics 2.2, 7.1 & IB 2.2)",
+    "bullets": [
+      { "term": "Delayering", "body": "Xarajatlarni kamaytirish va muloqotni tezlashtirish maqsadida o‘rta bo‘g‘in menejerlari qatlamini olib tashlash jarayoni." },
+      { "term": "Matrix Structure", "body": "Yirik loyihalarda (masalan, IT yoki muhandislik kompaniyalarida) turli bo‘lim mutaxassislarini (dasturchi, dizayner, marketolog) bitta vaqtinchalik loyiha guruhiga birlashtirish tuzilmasi." }
+    ]
+  }
+}

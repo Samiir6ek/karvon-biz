@@ -1,0 +1,45 @@
+{
+  "lessonId": "1.3",
+  "hook": [
+    "1999-yilda Nik Svinmern ismli yigit internet orqali oyoq kiyim sotmoqchi bo‘ldi. O‘sha paytda hamma unga: \"Odamlar tuflini kiymasdan turib internetdan sotib olmaydi, ahmoq bo‘lma!\" dedi.",
+    "Agar u odatiy yo‘ldan borganda, millionlab dollar qarz olib, ulkan ombor qurib, minglab oyoq kiyim sotib olgan bo‘lardi. Buning o‘rniga u $0 sarfladi: mahalliy do‘konga kirdi, poyabzallarni rasmga oldi va oddiy saytga joyladi. Saytda kimdir buyurtma berganda, u do‘konga yugurib borib oyoq kiyimni sotib oldi va pochta orqali jo‘natdi. Shu tariqa Zappos tug‘ildi (keyinchalik Amazon uni $1.2 milliardga sotib oldi).",
+    "O‘zbekistonda ham Oqtepa Lavash va o‘nlab mahalliy brendlar qimmat mobil ilova yasashdan oldin buyurtmalarni oddiy Telegram bot orqali qabul qilib, odamlar rostdan ham onlayn lavash buyurtma berish-bermasligini tekshirgan."
+  ],
+  "sections": [
+    {
+      "heading": "\"Mom Test\" Qoidasi: Nega Do‘stlaringiz Sizni Aldaydi?",
+      "paragraphs": [
+        "Ko‘pchilik g‘oyasini tekshirish uchun do‘sti yoki onasidan so‘raydi: \"Men shunaqa ilova qilsam, ishlatarmiding?\" Ular sizni xafa qilmaslik uchun: \"Ha, zo‘r g‘oya, albatta!\" deyishadi. Lekin mahsulot tayyor bo‘lganda hech kim pul to‘lamaydi.",
+        "Y Combinator asoschilarining mashhur Mom Test qoidasi shunday deydi: 1) Kelajak haqida so‘ramang (\"Sotib olarmidingiz?\" — yolg‘on javob berishadi). 2) O‘tmishdagi real harakat haqida so‘rang (\"Oxirgi marta shu muammoni qanday hal qildingiz? Bunga qancha pul yoki vaqt sarfladingiz?\"). 3) O‘z g‘oyangizni maqtamang — faqat mijozning muammosini tinglang."
+      ]
+    },
+    {
+      "heading": "MVP (Minimum Viable Product) — Eng Kichik Sinov Turlari",
+      "paragraphs": [
+        "MVP — bu chala yoki sifatsiz mahsulot emas. Bu eng kam xarajat va vaqt bilan asosiy gipotezani tekshiradigan eng sodda versiya."
+      ],
+      "table": {
+        "headers": ["MVP Turi", "Qanday Ishlaydi?", "O‘zbekiston Sharoitida Misol"],
+        "rows": [
+          ["Landing Page / Telegram Kanal", "Mahsulotni hali yasamasdan, uning tavsifi va narxini e'lon qilib, nechta odam \"Buyurtma berish\" tugmasini bosishini sanash.", "Yangi o‘quv kursi uchun darslik yozishdan oldin Telegram kanalda oldindan ro‘yxatga olish ochish."],
+          ["Concierge MVP", "Avtomatlashtirilgan dastur o‘rniga hamma ishni boshida o‘zingiz qo‘lda bajarib berish.", "Yetkazib berish ilovasi yasashdan oldin mijozlar bilan Telegram chat orqali gaplashib, buyurtmani o‘zingiz olib borish."],
+          ["Wizard of Oz", "Mijozga hamma narsa avtomatik ishlayotgandek ko‘rinadi, lekin \"parda ortida\" inson ishlaydi.", "Zappos misoli: sayt bor, lekin ombor yo‘q — buyurtma tushgach do‘kondan olib jo‘natish."]
+        ]
+      }
+    }
+  ],
+  "sandbox": { "type": "mvp-risk" },
+  "takeaways": [
+    "Taxmin qilmang — tekshiring: mijoz pul to‘lamaguncha sizning g‘oyangiz shunchaki faraz (Hypothesis).",
+    "\"Sotib olarmidingiz?\" deb so‘ramang: odamlarning og‘zaki va'dasiga emas, hamyonidan pul chiqarishiga ishoning.",
+    "Avval qo‘lda bajaring, keyin avtomatlashtiring: 10 ta mijozga Telegram orqali xizmat ko‘rsata olmasangiz, 10 million so‘mlik sayt sizni qutqarmaydi."
+  ],
+  "proBox": {
+    "heading": "Xalqaro imtihon va startup terminologiyasi (Lean Startup & Cambridge 9609 Topic 1.1)",
+    "bullets": [
+      { "term": "Minimum Viable Product (MVP)", "body": "Yangi mahsulotning eng kam resurs sarflab yaratilgan versiyasi bo‘lib, u birinchi mijozlardan maksimal darajada tasdiqlangan bilim (Validated Learning) olishga xizmat qiladi." },
+      { "term": "Build–Measure–Learn Loop", "body": "G‘oyani tezkor mahsulotga aylantirish (Build) → mijozlar xatti-harakatini o‘lchash (Measure) → natijaga qarab g‘oyani davom ettirish yoki o‘zgartirish (Pivot or Persevere)." },
+      { "term": "Cambridge 9609 bog‘liqligi", "body": "Yangi tadbirkorlar uchun asosiy muvaffaqiyatsizlik sababi — bozor tadqiqotining yo‘qligi va boshlang‘ich kapitalni noto‘g‘ri sarflash (Poor market research & over-capitalization before demand validation)." }
+    ]
+  }
+}

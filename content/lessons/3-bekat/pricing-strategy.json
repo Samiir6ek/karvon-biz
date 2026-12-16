@@ -1,0 +1,45 @@
+{
+  "lessonId": "3.2",
+  "hook": [
+    "Yomg‘ir yog‘ayotgan kechqurun soat 19:00 da Yandex Go ilovasini oching: ertalab 15 000 so‘m bo‘lgan yo‘l haqi birdan 32 000 so‘m bo‘lib qolgan. Mashina o‘sha-o‘sha, benzin narxi o‘zgarmagan, lekin narx 2 barobar oshgan.",
+    "Endi Payme'ga qarang: oddiy foydalanuvchi uchun ko‘p funksiyalar bepul, lekin oyiga ko‘p pul o‘tkazadigan faol mijozlar uchun pullik Payme Plus obunasi bor — va odamlar komissiyadan tejash uchun unga o‘z xohishi bilan pul to‘laydi.",
+    "Yangi tadbirkorlar narxni \"Tannarxim 10 000 so‘m, ustiga 20% qo‘yib 12 000 so‘m qilaman\" (Cost-Plus Pricing) deb eng sodda usulda qo‘yadi. Kuchli kompaniyalar esa mijozning miyasidagi qiymatga qarab narx belgilaydi."
+  ],
+  "sections": [
+    {
+      "heading": "STP Strategiyasi: Bozorni Zabt Etishning 3 Qadami",
+      "paragraphs": [
+        "1. Segmentation (Bo‘lish): bozorning hammasini emas, yosh, daromad va odatga qarab guruhlarga ajratish.",
+        "2. Targeting (Tanlash): eng foydali 1-2 guruhni asosiy nishon qilib olish.",
+        "3. Positioning (O‘rin egallash): mijoz ongida aniq qiyofa yaratish — \"Eng arzon\" yoki \"Eng tezkor/premium\"."
+      ]
+    },
+    {
+      "heading": "Biznesdagi 5 Ta Kuchli Narx Strategiyasi",
+      "table": {
+        "headers": ["Narx Strategiyasi", "Qanday Ishlaydi?", "Real Misol", "Qachon Qo‘llanadi?"],
+        "rows": [
+          ["Qiymatga asoslangan narx (Value-Based Pricing)", "Tannarxga emas, mijozga keltiradigan foyda va qulaylikka qarab narx qo‘yish.", "Payme Plus, Apple", "Mahsulotingiz raqobatchilardan aniq ustunlikka (USP) ega bo‘lganda."],
+          ["Bozorga kirish narxi (Penetration Pricing)", "Yangi bozorga tez kirish va mijoz yig‘ish uchun boshida juda arzon narx qo‘yish.", "Uzum Market", "Raqobatchilar kuchli bo‘lgan bozorda tezda katta ulush egallash uchun."],
+          ["Qaymog‘ini olish (Price Skimming)", "Yangi texnologiya chiqqanda boshida eng yuqori narx qo‘yib, keyinchalik arzonlashtirish.", "iPhone", "Bozorda hali o‘xshashi yo‘q innovatsion mahsulot chiqarganda."],
+          ["Dinamik narx (Dynamic Pricing)", "Talab va taklifga qarab narxni real vaqt rejimida o‘zgartirish.", "Yandex Go, Uzbekistan Airways", "Talab kun davomida keskin o‘zgarib turadigan xizmatlarda."],
+          ["Tannarx + Ustama (Cost-Plus Pricing)", "Tannarxga ma'lum foiz ustama qo‘shish.", "Qurilish materiallari, oddiy oziq-ovqat do‘konlari", "Hisoblash oson, lekin mijoz ko‘proq to‘lashga tayyor bo‘lsa pul yo‘qotiladi."]
+        ]
+      }
+    }
+  ],
+  "sandbox": { "type": "pricing-strategy" },
+  "takeaways": [
+    "Hamma uchun sotishga urinmang (STP): avval bozorni segmentlarga bo‘ling, eng to‘lovga qodir guruhni tanlang va ularning ongida aniq o‘rin egallang.",
+    "Tannarx mijozni qiziqtirmaydi: xaridor sizning xarajatingizga emas, o‘zi oladigan foyda va maqomga qarab pul to‘laydi.",
+    "Narx — dinamik qurol: vaziyatga qarab Penetration (tez o‘sish) yoki Value-Based (yuqori marja) strategiyalarini almashtirib turing."
+  ],
+  "proBox": {
+    "heading": "Xalqaro Imtihon Terminologiyasi (Cambridge 9609 Topics 3.3, 8.2 & IB 4.5)",
+    "bullets": [
+      { "term": "Perceptual Map", "body": "Raqobatchilarni ikki o‘q (masalan, Narx va Sifat) bo‘yicha joylashtirib, bozordagi bo‘sh o‘rinni (Market Gap) topish vositasi." },
+      { "term": "Price Discrimination", "body": "Bir xil mahsulot yoki xizmatni turli mijoz guruhlariga har xil narxda sotish (masalan, talabalar uchun chegirmali chipta yoki biznes-klass vs. ekonom-klass)." },
+      { "term": "Loss Leader Pricing", "body": "Xaridorlarni do‘konga jalb qilish uchun bitta ommabop tovarni zarariga arzon sotib, yonidagi qimmatroq tovarlardan foyda olish strategiyasi (supermarketlarda keng qo‘llanadi)." }
+    ]
+  }
+}

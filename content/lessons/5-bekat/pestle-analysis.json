@@ -1,0 +1,44 @@
+{
+  "lessonId": "5.4",
+  "hook": [
+    "Tasavvur qiling, Toshkentdagi bir kompaniya chet eldan (Xitoy yoki Yevropadan) xomashyo olib keladi, uni O‘zbekistonda qayta ishlab, mahalliy bozorda so‘mda sotadi. Hamma narsa zo‘r ketayotgan edi — lekin yil davomida dollar kursi o‘sdi va inflyatsiya tezlashdi.",
+    "Kompaniya birorta ham xato qilmadi, mijozlari kamaymadi, lekin import xomashyo narxi so‘mda qimmatlashgani sababli uning sof foydasi 2 barobar qisqarib ketdi!",
+    "Endi teskarisini ko‘ring: Artel yoki mahalliy tekstil fabrikasi mahsulotining katta qismini eksportga (dollarda) sotadi. So‘m qadrsizlanganda (Depreciation), uning eksportdan keladigan dollar tushumi so‘mga aylantirilganda yanada ko‘payadi va chet el xaridorlari uchun o‘zbek tovari arzonroq ko‘rinadi! Tashqi dunyo omillarini boshqara olmaysiz, lekin ularni oldindan ko‘ra bilishingiz mumkin — buning uchun PESTLE Analysis ishlatiladi."
+  ],
+  "sections": [
+    {
+      "heading": "Valyuta Kursi O‘zgarishi Kimga Foyda va Kimga Zarar? (SPICED Qoidasi)",
+      "paragraphs": [
+        "Xalqaro biznes imtihonlarida valyuta kursi ta'sirini eslab qolish uchun mashhur SPICED qoidasi qo‘llanadi: Strong currency (milliy valyuta kuchaysa) — Imports Cheaper (import arzonlashadi — importyorlar yutadi), Exports Dearer (eksport qimmatlashadi — eksportyorlar qiynaladi).",
+        "Milliy valyuta qadrsizlansa (Depreciation): chet eldan tovar olib keluvchilar (Importyorlar) uchun xarajat oshadi; chet elga tovar sotuvchilar (Eksportyorlar va IT-autsorsing kompaniyalari) uchun esa daromad oshadi!"
+      ]
+    },
+    {
+      "heading": "Tashqi Muhitni Skanerlash (PESTLE Analysis)",
+      "table": {
+        "headers": ["Omil", "Misollar"],
+        "rows": [
+          ["Political (Siyosiy)", "Soliq imtiyozlari, bojxona bojlari, davlat subsidiyalari"],
+          ["Economic (Iqtisodiy)", "Inflyatsiya, dollar kursi, aholi daromadi"],
+          ["Social (Ijtimoiy)", "Yoshlar ulushi (O‘zbekistonda aholi yosh!), iste'mol odatlari"],
+          ["Technological (Texnologik)", "Sun'iy intellekt (AI), Uzum / Payme raqamli to‘lovlar o‘sishi"],
+          ["Legal (Huquqiy)", "Mehnat kodeksi, iste'molchilar huquqi, sertifikatlash"],
+          ["Environmental (Ekologik)", "Yashil energiya, chiqindisiz qadoqlash talablari"]
+        ]
+      }
+    }
+  ],
+  "sandbox": { "type": "fx-stress-test" },
+  "takeaways": [
+    "Tashqi bo‘ronlarni oldindan kuting (PESTLE): soliq, bojxona yoki valyuta qonunlaridagi o‘zgarishlarni 6 oy oldin kuzatgan kompaniya inqirozga tayyor turadi.",
+    "Xarajat va daromad valyutasini moslang: agar daromadingiz so‘mda bo‘lsa, xomashyoni iloji boricha mahalliy bozordan (so‘mda) topishga harakat qiling — shunda valyuta tebranishi sizni yiqita olmaydi.",
+    "Inqiroz rejasi (Contingency Plan) tuzing: eng yaxshi rahbarlar \"Eng yomon ssenariy yuz bersa, ertaga qaysi 3 ta qadamni tashlaymiz?\" degan rejani oldindan yozib qo‘yadi."
+  ],
+  "proBox": {
+    "heading": "Xalqaro Imtihon Terminologiyasi (Cambridge 9609 Topics 6.1-6.2 & IB 1.6, 5.7 Crisis Management)",
+    "bullets": [
+      { "term": "Inflation", "body": "Iqtisodiyotda narxlar umumiy darajasining barqaror o‘sishi va pul xarid qobiliyatining pasayishi. Inflyatsiya davrida kompaniyalar xomashyo narxi oshishini (Cost-Push Inflation) narxni ko‘tarish yoki samaradorlikni oshirish orqali qoplashi kerak." },
+      { "term": "Contingency Planning vs. Crisis Management", "body": "Contingency Planning — favqulodda vaziyat yuz berishidan oldin tayyorlab qo‘yiladigan zaxira harakatlar rejasi. Crisis Management — kutilmagan inqiroz sodir bo‘lgan paytda zararni kamaytirish va obro‘ni saqlab qolish uchun ko‘riladigan tezkor choralar." }
+    ]
+  }
+}

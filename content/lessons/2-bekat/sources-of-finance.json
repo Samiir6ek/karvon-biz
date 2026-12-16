@@ -1,0 +1,49 @@
+{
+  "lessonId": "2.5",
+  "hook": [
+    "Tasavvur qiling, qo‘lingizda 200 million so‘m naqd sarmoya bor. Sizga bir tanishingiz kelib: \"Keling, yangi kichik kafe ochamiz, 1 yilda sizga 20 million so‘m (10%) sof foyda beradi\" dedi.",
+    "Ko‘pchilik \"20 million so‘m foyda — zo‘r-ku!\" deb darhol rozi bo‘ladi. Lekin tajribali tadbirkor avval boshqa savol beradi: \"Shu 200 million so‘mni eng yaxshi muqobil variantga (masalan, kichik tijorat xonasi olib ijaraga berishga yoki tayyor ulgurji savdo aylanmasiga) tiksam, qancha daromad olaman?\"",
+    "Agar Toshkentda tijorat mulki ijarasi yoki sinalgan savdo hamkorligi (Mudoraba / foydaga sherikchilik) sizga yiliga 15% (30 million so‘m) daromad keltira olsa, u holda 10% beradigan yangi kafega pul tikish orqali siz aslida yiliga 10 million so‘m yutqazgan bo‘lasiz. Iqtisodiyotda eng yaxshi muqobil imkoniyatdan voz kechish qiymati Muqobil Xarajat (Opportunity Cost) deyiladi."
+  ],
+  "sections": [
+    {
+      "heading": "Biznesga Pul Jalb Qilishning 3 Asosiy Manbasi",
+      "table": {
+        "headers": ["Manba", "Qanday Ishlaydi?", "Ustunligi", "Kamchiligi"],
+        "rows": [
+          ["Ichki Mablag‘lar (Internal)", "Shaxsiy jamg‘arma va kompaniya foydasi.", "Ulush 100% o‘zingizda qoladi.", "Summa cheklangan."],
+          ["Tijorat Nasiyasi / Lizing", "Tovar yoki uskunani bo‘lib to‘lash.", "Naqd pulni tejab qolasiz.", "Muddatida to‘lash shart (Nasiya)."],
+          ["Sherikchilik / Investor (Equity)", "Foyda va xavfni bo‘lishuvchi investor.", "Qarz yuki (foiz) bo‘lmaydi.", "Foyda va qarorlarni bo‘lishasiz."]
+        ]
+      }
+    },
+    {
+      "heading": "Loyiha O‘zini Oqlaydimi? (3 Ta Oddiy Sinov)",
+      "paragraphs": [
+        "Yirik kompaniyalar (masalan, Uzum yangi ombor qurishdan yoki Korzinka yangi do‘kon ochishdan oldin) har bir investitsiya loyihasini 3 ta filtrdan o‘tkazadi:"
+      ],
+      "table": {
+        "headers": ["Sinov Usuli", "Qanday Hisoblanadi?", "Amaliy Qoida"],
+        "rows": [
+          ["Qoplash Muddati (Payback Period)", "Tikilgan pul necha oy yoki yilda o‘zini to‘liq qaytarib oladi?", "Qancha tez qaytsa, shuncha xavfsiz (kichik biznes uchun ideal muddat: 12–24 oy)."],
+          ["O‘rtacha Yillik Daromad (ARR)", "Loyiha yiliga tikilgan pulga nisbatan necha foiz sof foyda beradi?", "Agar ARR sizning eng ishonchli muqobil sarmoyangizdan (masalan, 15% ijara/savdodan) past bo‘lsa, loyihani rad eting!"],
+          ["Bugungi Qiymat (NPV)", "Inflyatsiya va muqobil daromad sababli kelajakdagi 100 mln so‘m bugungi 100 mln so‘mdan arzonroq.", "Kelajakdagi barcha kutilayotgan foydalarni bugungi qiymatga keltirganda natija 0 dan katta (NPV > 0) chiqishi shart."]
+        ]
+      }
+    }
+  ],
+  "sandbox": { "type": "opportunity-cost" },
+  "takeaways": [
+    "Har bir sumning o‘z muqobil narxi bor (Opportunity Cost): yangi biznesingiz boshqa sinalgan, kam xavfli sarmoyadan (ijara yoki mavjud savdodan) ko‘proq daromad bermasa, unga pul tikish mantiqsiz.",
+    "Bugungi 100 mln kelajakdagi 100 mlndan qimmat: inflyatsiya va vaqt omili (Time Value of Money) tufayli uzoq yillardan keyin qaytadigan foyda bugun pastroq baholanadi.",
+    "Nasiya va Sherikchilikni to‘g‘ri tanlang: aylanma tovar uchun yetkazib beruvchilardan muddatli to‘lov (Trade Credit / Nasiya), katta kengayish uchun esa foydaga sherik bo‘ladigan investor (Equity / Venture Capital) jalb qilish xavfni kamaytiradi."
+  ],
+  "proBox": {
+    "heading": "Xalqaro imtihon terminologiyasi (Cambridge 9609 Topics 1.1.2, 5.2, 10.3 & IB 3.2, 3.8)",
+    "bullets": [
+      { "term": "Opportunity Cost (Muqobil xarajat)", "body": "Bir qarorni tanlash natijasida voz kechilgan eng yaxshi keyingi muqobil variantning qiymati." },
+      { "term": "NPV = Σ CFt / (1+r)^t − C0", "body": "Kelajakdagi barcha kutilayotgan sof pul oqimlarining diskontlangan (bugungi qiymatga keltirilgan) yig‘indisidan boshlang‘ich investitsiya xarajatini ayirganda qoladigan qiymat (r — talab qilinadigan minimal daromadlilik chegarasi / Hurdle Rate, masalan 0.15)." },
+      { "term": "Ethical & Islamic Finance (IB Business Management 3.2)", "body": "Foizga (Riba) asoslanmagan moliyalashtirish vositalari — foyda va zararni bo‘lishish (Mudoraba / Musharaka), savdo ustamasi asosida bo‘lib to‘lash (Murobaha / Nasiya, masalan Uzum Nasiya) va uskuna ijarasi (Ijara / Lizing)." }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "lessonId": "4.1",
+  "hook": [
+    "Tushlik soat 13:00 da Oqtepa Lavash filialiga kirdingiz. Oshxonada 4 ta tajribali oshpaz tinimsiz lavash o‘rayapti — ular daqiqasiga 4 ta lavash tayyorlay oladi. Gril apparati ham daqiqasiga 4 ta lavashni qizdirib beryapti.",
+    "Lekin kassada atigi bitta yangi xodim o‘tiribdi va u har bir mijozning buyurtmasini qabul qilish va to‘lovni olishga 1 daqiqa vaqt sarflayapti (soatiga maksimal 60 ta buyurtma). Natijada oshpazlar bekor o‘tiribdi, tashqarida esa 20 kishilik navbat turibdi!",
+    "Operatsion menejmentda (Wharton Operations va Cambridge 9609) butun tizimning tezligini cheklab turgan mana shu eng sekin bo‘g‘in \"Tor joy\" (Bottleneck) deyiladi. Zanjirning mustahkamligi uning eng kuchsiz halqasi bilan o‘lchanadi."
+  ],
+  "sections": [
+    {
+      "heading": "Biznesda Ishlab Chiqarishning 4 Usuli",
+      "paragraphs": ["Mahsulot turiga qarab kompaniyalar ishlab chiqarishni 4 xil usulda tashkil qiladi:"],
+      "table": {
+        "headers": ["Usul Nomi", "Qanday Ishlaydi?", "Real Misol", "Ustunligi va Kamchiligi"],
+        "rows": [
+          ["Yakka tartibda (Job Production)", "Har bir mijoz uchun alohida, maxsus buyurtma asosida tayyorlash.", "Maxsus to‘y torti, individual tikilgan kostyum", "Narxi qimmat va sifati noyob, lekin juda sekin va tannarxi baland."],
+          ["Partiyali (Batch Production)", "Bir xil mahsulotdan bir guruh tayyorlab, keyin boshqa turga o‘tish.", "Qandolatxona (avval 200 ta patir, keyin 100 ta bulochka)", "Uskunalarni qayta sozlashga biroz vaqt ketadi, lekin moslashuvchan."],
+          ["Oqimli / Konveyer (Flow / Mass Production)", "Bitta standart mahsulotni to‘xtovsiz konveyerda minglab nusxada chiqarish.", "Artel muzlatgich zavodi, Coca-Cola", "Bitta mahsulot tannarxi juda arzon (Economies of Scale), lekin dizaynni o‘zgartirish qiyin."],
+          ["Ommaviy moslashtirish (Mass Customisation)", "Konveyer tezligi + mijozning shaxsiy tanlovi.", "Oqtepa Lavash (tayyor asos + \"achchiq soussiz, pishloq qo‘shib\")", "Ham tez, ham har bir mijozning xohishiga mos."]
+        ]
+      }
+    }
+  ],
+  "sandbox": { "type": "bottleneck" },
+  "takeaways": [
+    "Eng sekin nuqtani toping (Bottleneck): Bottleneck bo‘lmagan joyni tezlashtirish (masalan, kassa sekin paytda ko‘proq oshpaz yollash) pulni havoga sovurishdir.",
+    "Bo‘sh turgan uskuna ham pul yeydi (Capacity Utilisation): zavod yoki restoran quvvatining kamida 80-85% i ishlashi kerak — aks holda doimiy xarajatlar foydani yeb qo‘yadi.",
+    "Vazifalarni parallel bajaring (Critical Path): loyihani tezlashtirish uchun bir-biriga bog‘liq bo‘lmagan ishlarni navbatma-navbat emas, bir vaqtning o‘zida bajaring."
+  ],
+  "proBox": {
+    "heading": "Xalqaro Imtihon Terminologiyasi (Cambridge 9609 Topic 4.1, Topic 9 & IB 5.2, 5.6)",
+    "bullets": [
+      { "term": "Capacity Utilisation Formula", "body": "Capacity Utilisation (%) = Current Output / Maximum Possible Output × 100." },
+      { "term": "Critical Path Analysis (CPA)", "body": "Murakkab loyihani eng qisqa muddatda tugatish uchun vazifalar ketma-ketligini rejalashtirish usuli. Critical Path (kritik yo‘l) dagi istalgan vazifaning 1 kunga kechikishi butun loyihaning 1 kunga kechikishiga olib keladi (Zero Float)." }
+    ]
+  }
+}

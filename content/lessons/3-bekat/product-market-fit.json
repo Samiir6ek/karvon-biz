@@ -1,0 +1,33 @@
+{
+  "lessonId": "3.4",
+  "hook": [
+    "Tasavvur qiling, bir startap Instagram va Telegram blogerlariga 100 million so‘m to‘lab katta reklama berdi. Reklama zo‘r ishladi: saytga 10 000 kishi kirdi va birinchi oyda 2 000 kishi mahsulotni sotib oldi.",
+    "Lekin mahsulot noqulay va sifatsiz edi. O‘sha 2 000 kishining birortasi ham ikkinchi marta qaytib kelmadi. Natijada kompaniya har bir mijozni olib kelish uchun 50 000 so‘m (CAC) sarfladi, lekin o‘sha mijozdan umri davomida atigi 30 000 so‘m (LTV) foyda ko‘rdi. Reklama qanchalik ko‘paygani sari, kompaniya shunchalik tez bankrot bo‘ldi!",
+    "Endi Payme yoki Oqtepa Lavash'ga qarang: ular bitta mijozni jalb qilish uchun reklama beradi, lekin mijoz o‘sha yilning o‘zida 15-20 marta qaytib buyurtma beradi. Shuning uchun mijozning umrboqiy qiymati (LTV) reklama xarajatidan (CAC) 4-5 barobar katta bo‘ladi."
+  ],
+  "sections": [
+    {
+      "heading": "Reklama Yoqishdan Oldingi 2 Ta Majburiy Belgisi (Product-Market Fit)",
+      "paragraphs": [
+        "Y Combinator mutaxassislari Product-Market Fit (PMF) — ya'ni bozor sizning mahsulotingizni chinakamiga xohlashini ikkita belgi orqali aniqlaydi:",
+        "1. Mijozlarni saqlab qolish chizig‘i tekislanadi (Retention Curve): birinchi oy kelgan 100 ta mijozdan 3-oyda ham kamida 30-40 nafari faol foydalanishda davom etadi (nolga tushib ketmaydi).",
+        "2. Shon Ellis testi (The 40% Rule): mijozlardan \"Agar ertaga bizning mahsulotimiz yo‘qolib qolsa, o‘zingizni qanday his qilasiz?\" deb so‘ralganda, kamida 40% i \"Juda xafa bo‘laman\" deb javob beradi."
+      ],
+      "note": "Oltin qoida: avval Retention (mijozning qaytib kelishi), keyin Marketing (reklama). Hali PMF topmagan mahsulotga reklama berish — teshik paqirga qimmat suv quyish bilan barobar."
+    }
+  ],
+  "sandbox": { "type": "ltv-cac" },
+  "takeaways": [
+    "Birinchi sotuvda emas, takroriy sotuvda foyda bor: ko‘p bizneslar birinchi buyurtmada reklama xarajatini zo‘rg‘a qoplaydi, haqiqiy foyda esa mijoz 2-, 3- va 5-marta qaytib kelganda boshlanadi.",
+    "LTV kamida 3 × CAC bo‘lishi kerak: bu xalqaro startap va marketing standartidagi eng muhim sog‘lomlik ko‘rsatkichidir.",
+    "Mahsulotning o‘zi eng yaxshi reklama (PMF): agar mijozlar mahsulotingizni do‘stlariga tavsiya qilmayotgan bo‘lsa, muammo reklamada emas, mahsulotning o‘zida."
+  ],
+  "proBox": {
+    "heading": "Xalqaro Marketing va Growth Terminologiyasi (YC Growth & IB 4.2 Marketing Planning)",
+    "bullets": [
+      { "term": "Customer Acquisition Cost (CAC)", "body": "CAC = Jami marketing va sotuv xarajati / Jalb qilingan yangi mijozlar soni." },
+      { "term": "Customer Lifetime Value (LTV)", "body": "Bitta mijoz kompaniya bilan hamkorlik davomida keltiradigan jami sof yalpi foyda (O‘rtacha xariddan foyda × Takroriy xaridlar soni)." },
+      { "term": "North Star Metric", "body": "Kompaniyaning mijozga berayotgan haqiqiy qiymatini bitta raqamda ifodalovchi asosiy ko‘rsatkich (masalan, Airbnb uchun — band qilingan kechalar soni, Payme uchun — oylik faol tranzaksiyalar soni)." }
+    ]
+  }
+}

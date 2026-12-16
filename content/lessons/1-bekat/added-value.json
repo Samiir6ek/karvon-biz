@@ -1,0 +1,55 @@
+{
+  "lessonId": "1.1",
+  "hook": [
+    "Toshkent bozorida un, tuxum, shakar va krem sotib olsangiz, bu 5 000–7 000 so‘mga tushadi. Xuddi shu xomashyodan Chilonzor yoki Yunusobod noxobidagi kichik qandolatxona pishirgan tort esa 30 000 so‘mga sotiladi. Farqni ko‘ryapsizmi?",
+    "Xuddi shunday hodisa Apple'da ham sodir bo‘ladi: iPhone ichidagi jami qismlar (chip, ekran, korpus) atigi $450–500 turadi, ammo Apple uni $1 199 ga sotadi. Ikkisida ham kompaniya xomashyoni \"qiymatga\" aylantirgan — buning nomi Added Value (Qo‘shilgan qiymat)."
+  ],
+  "sections": [
+    {
+      "heading": "To‘rtta Richag: Qo‘shilgan Qiymatni Nima Oshiradi?",
+      "table": {
+        "headers": ["Richag (Lever)", "Misol", "Tushuntirish"],
+        "rows": [
+          ["Qulaylik (Convenience)", "Korzinka Go / Uzum Tezkor", "Mijoz do‘konga borish o‘rniga, mahsulotni 15 daqiqada uyiga oldirtiradi — bu vaqtga pul to‘laydi."],
+          ["Qadoqlash va Brending", "Chiroyli quti, logotip", "Bir xil tort chiroyli quti va brend bilan taqdim etilsa, uni sovg‘a sifatida qimmatroq sotish mumkin."],
+          ["Tezlik va Ishonch", "Oqtepa Lavash", "Mijoz navbatda kutmasligi va mahsulot sifatiga ishonch hosil qilishi uchun pul to‘laydi."],
+          ["Mijoz Tajribasi", "Barbershop", "Oddiy soch olish o‘rniga, qulay kreslo, choy va muzika bilan yaxshi tajriba taqdim etilsa, narx oshadi."]
+        ]
+      }
+    },
+    {
+      "heading": "Konsept",
+      "paragraphs": [
+        "Qo‘shilgan qiymat (Added Value) — bu mahsulotni sotish narxi bilan uni tayyorlash uchun sotib olingan xomashyo narxi orasidagi farq. Kompaniya bu farqni qanchalik katta qilsa, shunchalik ko‘proq \"qiymat\" yaratgan bo‘ladi.",
+        "Har bir ajratilgan atamani bosing yoki ustiga sichqonchani olib boring — Uzbek tushuntirish, rasmiy Cambridge/IB ta'rifi va rus/o‘zbek buxgalteriya ekvivalenti ko‘rinadi."
+      ]
+    }
+  ],
+  "sandbox": {
+    "type": "added-value",
+    "defaults": {
+      "inputCost": 8000,
+      "packaging": 2000,
+      "sellingPrice": 30000
+    },
+    "ranges": {
+      "inputCost": { "min": 5000, "max": 20000, "step": 500 },
+      "packaging": { "min": 0, "max": 10000, "step": 500 },
+      "sellingPrice": { "min": 10000, "max": 60000, "step": 500 }
+    }
+  },
+  "takeaways": [
+    "Added Value — sotish narxi bilan xomashyo narxi orasidagi farq, u mahsulotga \"qo‘shilgan\" qiymatni ko‘rsatadi.",
+    "Qulaylik, brending, tezlik va mijoz tajribasi — qo‘shilgan qiymatni oshiradigan to‘rtta asosiy \"richag\" (lever) hisoblanadi.",
+    "Qo‘shilgan qiymat Profit (foyda) bilan bir xil emas — undan hali ijaraga, maoshlarga va boshqa umumiy xarajatlarga (overheads) pul chiqarilishi kerak."
+  ],
+  "proBox": {
+    "heading": "Xalqaro imtihon formulalari (Cambridge 9609 Topic 1.1.3 / IB Business Management 1.1)",
+    "bullets": [
+      {
+        "term": "Added Value = Selling Price − Cost of Bought-in Materials",
+        "body": "Standart formula. Added Value Profit (foyda) bilan tenglashtirilmasligi kerak — chunki bu formuladan overheads (ijara, maosh, kommunal xizmatlar) hali ayirilmagan."
+      }
+    ]
+  }
+}
