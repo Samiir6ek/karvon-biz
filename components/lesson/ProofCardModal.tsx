@@ -412,7 +412,7 @@ async function drawProofCard(
 
   ctx.fillStyle = GOLD;
   ctx.font = `700 28px ${BODY_FONT}`;
-  drawTrackedText(ctx, "KARVON.UZ", rightColCx, medallionBottom + 40 + 14 + 108, 6, "center");
+  drawTrackedText(ctx, "KARVON-BIZ.UZ", rightColCx, medallionBottom + 40 + 14 + 108, 6, "center");
 
   ctx.restore();
 }
@@ -762,7 +762,7 @@ export function ProofCardModal({
                     color: GOLD,
                   }}
                 >
-                  KARVON.UZ
+                  KARVON-BIZ.UZ
                 </div>
               </div>
           </div>
