@@ -2,15 +2,60 @@
   "lessonId": "2.4",
   "hook": [
     "Tasavvur qiling, ikkita yosh jamoa yangi mobil ilova chiqardi va investor oldiga keldi: 1-jamoa: \"Bizning ilovani 200 000 kishi yuklab oldi, Instagram sahifamizda 80 000 obunachi bor!\" Lekin tekshirilsa, yuklab olganlarning 95 foizi ilovani 1 marta ochib, ertasi kuni o‘chirib tashlagan.",
-    "2-jamoa: \"Bizda atigi 5 000 foydalanuvchi bor, lekin ularning 60 foizi har hafta kamida 3 marta buyurtma bermoqda va har oy mijozlar soni do‘stlari tavsiyasi bilan 15% ga o‘smoqda.\"",
-    "Erik Ris (The Lean Startup muallifi) 1-jamoaning raqamlarini \"Mag‘rurlik ko‘rsatkichlari\" (Vanity Metrics) deb ataydi — ular chiroyli eshitiladi, lekin biznes tirikmi yoki o‘likmi, aytmaydi. Uzum Market ham bozorga kirganda shunchaki ilova yuklanishlarini emas, balki takroriy buyurtmalar soni va GMV (umumiy tovar aylanmasi) orqali haqiqiy o‘sishni o‘lchab, zararli modeldan foydali modelga o‘tgan."
+    "2-jamoa: \"Bizda atigi 5 000 foydalanuvchi bor, lekin ularning 60 foizi har hafta kamida 3 marta buyurtma bermoqda va har oy mijozlar soni do‘stlari tavsiyasi bilan 15% ga o‘smoqda.\" Qaysi jamoa haqiqatan yaxshi biznes qurgan?"
   ],
   "sections": [
     {
+      "heading": "Muammo va Kontekst",
+      "paragraphs": [
+        "Ijtimoiy tarmoq davrida kompaniyalar ko‘pincha katta, \"chiroyli\" raqamlarni ko‘z-ko‘z qilishga o‘rganib qolgan: yuklab olishlar soni, obunachilar soni, \"layk\"lar soni. Bu raqamlar hissiy jihatdan yoqimli, lekin ular biznes haqiqatan yashayaptimi yoki o‘layaptimi — bu haqida hech narsa demaydi.",
+        "Erik Ris (The Lean Startup muallifi) bunday raqamlarni \"Mag‘rurlik ko‘rsatkichlari\" (Vanity Metrics) deb ataydi. Uzum Market ham bozorga kirganda shunchaki ilova yuklanishlarini emas, balki takroriy buyurtmalar soni va GMV (umumiy tovar aylanmasi) orqali haqiqiy o‘sishni o‘lchab, zararli modeldan foydali modelga o‘tgan. Bugun biz aynan shu farqni — va bu raqamlarni qanday to‘g‘ri o‘qishni — o‘rganamiz."
+      ]
+    },
+    {
+      "heading": "Vanity Metrics — Mag‘rurlik Ko‘rsatkichlari",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Vanity Metrics — bu tashqaridan chiroyli va taassurot qoldiruvchi ko‘rinadigan, lekin kompaniyaning real moliyaviy sog‘lig‘i yoki kelajagi haqida hech narsa demaydigan raqamlar. Yuklab olishlar soni, Instagram obunachilari, bir martalik sayt tashriflari — barchasi shu toifaga kiradi.",
+        "Qanday ishlaydi? Bu raqamlar odatda vaqt o‘tishi bilan faqat o‘sib boradi (chunki ular kumulyativ — jami to‘planib boradi) va deyarli hech qachon pasaymaydi, shuning uchun ular har doim \"yaxshi yangilik\" bo‘lib ko‘rinadi — hatto biznes aslida yomonlashayotgan bo‘lsa ham.",
+        "Hayotiy misol: Ilovani 200 000 kishi yuklab olgani — chiroyli raqam, lekin agar ulardan 190 000 nafari (95%) uni bir marta ochib, keyin hech qachon ishlatmasa, bu raqam investor yoki asoschining o‘ziga ham noto‘g‘ri xavfsizlik hissi beradi.",
+        "Nega muhim? Eng ko‘p adashiladigan joy — bu raqamlarni strategik qarorlar uchun asos qilib olish. \"Bizda 200 000 yuklab olish bor, demak reklamani yana ko‘paytiraylik\" degan qaror — agar mahsulotning o‘zi mijozni ushlab tura olmasa — faqat ko‘proq pulni behuda sarflashga olib keladi."
+      ]
+    },
+    {
+      "heading": "Actionable Metrics — Harakatga Undovchi Ko‘rsatkichlar",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Actionable Metrics — bu kompaniyaga aniq, to‘g‘ri qaror qabul qilishga yordam beradigan raqamlar: takroriy xaridlar foizi, mijozlarning qolish darajasi (Retention), o‘rtacha haftalik faollik.",
+        "Qanday ishlaydi / 3 A's Qoidasi: Har bir yaxshi ko‘rsatkich uchta shartga javob berishi kerak: Actionable (harakatga undaydigan — agar raqam o‘zgarsa, siz aniq nima qilishni bilasiz), Accessible (hamma jamoa a'zosi tushunadigan, murakkab emas) va Auditable (tekshirish mumkin — manipulyatsiya qilib bo‘lmaydigan, haqiqiy manbadan olingan).",
+        "Hayotiy misol: \"Foydalanuvchilarimizning 60 foizi har hafta kamida 3 marta buyurtma beradi\" — bu Actionable Metric, chunki agar bu raqam pasaysa, jamoa darhol \"nega mijozlar kamroq qaytmoqda\" deb tekshirishni boshlaydi va aniq harakat qiladi.",
+        "Nega muhim? Layk va yuklanishlar bilan ijara to‘lanmaydi — faqat real, takroriy xarid qiluvchi mijozlar kompaniyaga barqaror daromad keltiradi. Har doim Actionable Metrics’ga e'tibor qarating."
+      ]
+    },
+    {
       "heading": "Startap O‘sishining 3 Ta Dvigateli",
       "paragraphs": [
-        "The Lean Startup metodologiyasiga ko‘ra, har bir muvaffaqiyatli biznes uchta o‘sish dvigatelidan bittasiga asosiy urg‘u beradi:"
-      ],
+        "Oddiy tilda nima bu? The Lean Startup metodologiyasiga ko‘ra, har bir muvaffaqiyatli biznes uchta o‘sish dvigatelidan bittasiga asosiy urg‘u beradi — bular kompaniyaning yangi mijozlarni qanday jalb qilishining asosiy mexanizmlari.",
+        "Qanday ishlaydi? Yopishqoq Dvigatel (Sticky Engine) — mijoz mahsulotga shu qadar o‘rganib qoladiki, uni tashlab keta olmaydi (masalan, Payme yoki Telegram). Virusli Dvigatel (Viral Engine) — har bir foydalanuvchi o‘z-o‘zidan do‘stlarini taklif qiladi (masalan, Telegram yoki promokodli referral dasturlar). Pullik Dvigatel (Paid Engine) — reklama orqali mijoz olib kelasiz va undan reklama xarajatidan ko‘proq foyda olasiz (masalan, onlayn do‘konlar).",
+        "Hayotiy misol: Masalan, tasavvur qiling, yangi yetkazib berish xizmati har bir yangi mijoz uchun 50 000 so‘m reklama xarajati sarflaydi (Paid Engine), lekin mijozdan umrbod olinadigan foyda (LTV) 150 000 so‘m bo‘lsa, bu model barqaror: LTV (150 000) > CAC (50 000).",
+        "Nega muhim? Har bir dvigatel uchun o‘lchanadigan o‘ziga xos Actionable Metric bor: Sticky uchun — Churn Rate (ketib qolayotgan mijozlar foizi, yangi kelganlar ketganlardan ko‘p bo‘lishi shart); Viral uchun — Viral Coefficient (1 ta mijoz o‘rtacha nechta yangi mijoz olib kelmoqda); Paid uchun — LTV va CAC nisbati."
+      ]
+    },
+    {
+      "heading": "Pivoting — Yo‘nalishni Jasorat Bilan O‘zgartirish",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Pivot — kompaniya mahsulotni to‘g‘ri o‘lchayotgan, yaxshilayotgan, lekin raqamlar baribir o‘smayotganini ko‘rganda, strategik yo‘nalishni keskin o‘zgartirish qarori. Bu — mag‘lubiyat emas, aqlli tadbirkorning eng kuchli qurollaridan biri.",
+        "Qanday ishlaydi? Pivot — Build-Measure-Learn (1.3-darsda o‘rgangan) aylanishining tabiiy natijasi: agar \"Learn\" bosqichida ma'lumotlar joriy g‘oya ishlamayotganini ko‘rsatsa, jamoa butun mahsulotni tashlab yubormasdan, uning asosiy qismini saqlab qolib, yo‘nalishni o‘zgartiradi.",
+        "Hayotiy misol: YouTube dastlab video-tanishuv sayti sifatida boshlangan, lekin odamlar undan har xil videolarni ulashish uchun foydalanayotganini ko‘rgach, to‘liq video platformaga Pivot qilgan. Instagram esa Burbn nomli murakkab ilovadan faqat rasm va filtrlar qismini qoldirib Pivot qilgan.",
+        "Nega muhim? Pivot qilish qarorini faqat Actionable Metrics asosida qabul qilish kerak, Vanity Metrics asosida emas — aks holda jamoa \"ko‘p yuklab olinyapti\" degan yolg‘on tasalli bilan muammoli yo‘nalishda davom etib ketaveradi."
+      ]
+    },
+    {
+      "heading": "Real Kompaniya Tahlili: Uzum Market’ning O‘sish Mantig‘i",
+      "paragraphs": [
+        "Masalan, tasavvur qiling, Uzum Market bozorga kirgan dastlabki oylarda shunchaki ilova yuklab olishlar soniga emas, balki takroriy buyurtmalar foizi va GMV (Gross Merchandise Value — platforma orqali sotilgan umumiy tovar aylanmasi) ko‘rsatkichlariga alohida e'tibor qaratgan deb taxmin qilish mumkin. Chunki bitta foydalanuvchi ilovani yuklab olib, faqat bir marta kichik xarid qilib, keyin hech qachon qaytmasa — bu yuzaki o‘sish ko‘rsatadi, lekin uzoq muddatli marketplace biznes-modelini (1.2-darsda o‘rganilgan) qo‘llab-quvvatlay olmaydi. Haqiqiy, barqaror o‘sish faqat mijozlar qaytib kelib, muntazam xarid qilganda yuzaga keladi."
+      ]
+    },
+    {
+      "heading": "Qisqacha Taqqoslash",
       "table": {
         "headers": ["O‘sish Dvigateli", "Qanday Ishlaydi?", "Real Misol", "Nimani O‘lchash Kerak?"],
         "rows": [
@@ -19,13 +64,6 @@
           ["Pullik Dvigatel (Paid Engine)", "Reklama orqali mijoz olib kelasiz va undan reklama xarajatidan ko‘proq foyda olasiz.", "Onlayn do‘konlar, o‘quv markazlari", "LTV > CAC (mijozdan keladigan foyda uni jalb qilish narxidan katta bo‘lishi)."]
         ]
       }
-    },
-    {
-      "heading": "Qachon \"Pivot\" Qilish Kerak?",
-      "paragraphs": [
-        "Agar siz barcha ko‘rsatkichlarni to‘g‘ri o‘lchayapsiz, mahsulotni yaxshilayapsiz, lekin raqamlar baribir o‘smayapti — demak, yo‘nalishni keskin o‘zgartirish (Pivot) vaqti keldi.",
-        "Masalan: YouTube dastlab video-tanishuv sayti sifatida boshlangan, lekin odamlar undan har xil videolarni ulashish uchun foydalanayotganini ko‘rgach, to‘liq video platformaga Pivot qilgan. Instagram esa Burbn nomli murakkab ilovadan faqat rasm va filtrlar qismini qoldirib Pivot qilgan."
-      ]
     }
   ],
   "sandbox": { "type": "growth-engine" },

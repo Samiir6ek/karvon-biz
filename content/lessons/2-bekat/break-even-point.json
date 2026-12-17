@@ -2,24 +2,68 @@
   "lessonId": "2.2",
   "hook": [
     "Tasavvur qiling, Chilonzorda kichik kiyim-kechak do‘koni ochdingiz. Do‘kon ijarasi va sotuvchi oyligi oyiga 15 000 000 so‘m. Siz bitta hudini ulgurji bozordan 120 000 so‘mga olib, do‘konda 220 000 so‘mga sotasiz.",
-    "Har bir sotilgan hudidan qo‘lingizda 100 000 so‘m qoladi (220 000 − 120 000). Savol: ijarani qoplash va nolga chiqish (na foyda, na zarar) uchun oyiga nechta hudi sotishingiz shart? 15 000 000 / 100 000 = 150 ta hudi.",
-    "149-hudigacha siz zarardasiz. 150-hudida nolga chiqasiz. 151-hudidan boshlab esa har bir sotuv sizga sof foyda olib keladi! Endi Uzum Tezkor yoki DoorDash kabi yetkazib berish ilovalariga qarang: agar buyurtma narxi kuryer maoshi va chegirmalarni qoplamasa, kompaniya qancha ko‘p buyurtma olsa, shuncha ko‘p zarar ko‘radi. Shuning uchun har bir tadbirkor birinchi navbatda Zararsizlik Nuqtasi (Break-Even Point) ni hisoblashi shart."
+    "Har bir sotilgan hudidan qo‘lingizda 100 000 so‘m qoladi (220 000 − 120 000). Savol: ijarani qoplash va nolga chiqish (na foyda, na zarar) uchun oyiga nechta hudi sotishingiz shart? 15 000 000 / 100 000 = 150 ta hudi. 149-hudigacha siz zarardasiz, 150-hudida nolga chiqasiz, 151-hudidan boshlab esa har bir sotuv sizga sof foyda olib keladi!"
   ],
   "sections": [
     {
-      "heading": "Uchta Oddiy Qadamda Sehrli Raqamni Topish",
+      "heading": "Muammo va Kontekst",
       "paragraphs": [
-        "1. Birlik hissasi (Contribution per Unit): bitta mahsulot sotilganda uning o‘z tannarxidan ortib, doimiy xarajatlarni (ijarani) qoplashga qo‘shadigan hissasi. Contribution = Sotuv narxi − O‘zgaruvchan xarajat.",
-        "2. Zararsizlik nuqtasi (Break-Even Output): barcha doimiy xarajatlarni qoplash uchun kerakli minimal sotuv soni. Break-Even = Jami doimiy xarajatlar / Contribution per Unit.",
-        "3. Xavfsizlik zaxirasi (Margin of Safety): hozirgi real sotuvlaringiz zararsizlik nuqtasidan nechta mahsulotga yuqori turgani (savdo qanchaga tushsa ham zarar ko‘rmasligingiz chegarasi)."
+        "Ko‘pchilik yangi tadbirkor \"nechta sotsam, foyda ko‘raman?\" degan savolga aniq javob bermasdan ishni boshlaydi — faqat \"ko‘proq sotsam, yaxshi\" deb o‘ylaydi. Bu xavfli, chunki har bir mahsulot sotilganda uning foydasi avtomatik ravishda sizning cho‘ntagingizga tushmaydi — avval ijara va boshqa doimiy xarajatlar \"yopilishi\" kerak.",
+        "Uzum Tezkor yoki DoorDash kabi yetkazib berish ilovalariga qarang: agar buyurtma narxi kuryer maoshi va chegirmalarni qoplamasa, kompaniya qancha ko‘p buyurtma olsa, shuncha ko‘p zarar ko‘radi. Shuning uchun har bir tadbirkor birinchi navbatda Zararsizlik Nuqtasi (Break-Even Point) ni hisoblashi shart — bu sehrli raqam sizga \"qachondan boshlab men haqiqatan foyda qila boshlayman\" degan savolga aniq javob beradi."
       ]
     },
     {
-      "heading": "Doimiy va O‘zgaruvchan Xarajatlar",
+      "heading": "Fixed Costs va Variable Costs — Ikki Xil Xarajat",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Har bir biznesning xarajatlari ikki katta toifaga bo‘linadi. Fixed Costs (Doimiy xarajatlar) — savdo hajmidan qat'i nazar har oy bir xil miqdorda to‘lanadigan xarajatlar: do‘kon ijarasi, doimiy xodimlar oyligi. Variable Costs (O‘zgaruvchan xarajatlar) — faqat mahsulot sotilganda yoki ishlab chiqarilganda paydo bo‘ladigan xarajatlar: xomashyo yoki tovar tannarxi, qadoqlash.",
+        "Qanday ishlaydi? Fixed Costs — hatto do‘konda bitta ham mahsulot sotilmagan oyda ham to‘lanishi shart (masalan, ijara). Variable Costs esa — agar hech narsa sotilmasa, umuman sarflanmaydi (hudi sotib olinmasa, uning xarajati ham yo‘q).",
+        "Hayotiy misol (UZS raqamlari bilan): Kiyim-kechak do‘koni uchun ijara va sotuvchi oyligi — 15 000 000 so‘m (Fixed Cost, savdo 0 bo‘lsa ham to‘lanadi). Bitta hudi uchun 120 000 so‘m — bu Variable Cost (faqat sotib olingan hudi sonicha ko‘payadi).",
+        "Nega muhim? Eng ko‘p adashiladigan joy — barcha xarajatlarni bitta \"umumiy xarajat\" sifatida ko‘rish. Agar siz qaysi xarajat doimiy, qaysisi o‘zgaruvchan ekanini ajrata olmasangiz, Break-Even Point’ni hech qachon to‘g‘ri hisoblay olmaysiz."
+      ]
+    },
+    {
+      "heading": "Contribution per Unit — Bitta Mahsulotning \"Hissasi\"",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Contribution per Unit — bitta mahsulot sotilganda, uning o‘z tannarxidan (Variable Cost) ortib, Fixed Costs’ni (masalan, ijarani) qoplashga \"qo‘shadigan hissasi\". Bu — Added Value (1.1-darsda o‘rgangan tushuncha) ga juda o‘xshash, lekin bu yerda faqat Variable Cost ayiriladi, boshqa barcha xarajatlar emas.",
+        "Qanday ishlaydi / Formula: Contribution per Unit = Sotuv Narxi (Selling Price) − O‘zgaruvchan Xarajat (Variable Cost per Unit). Har bir sotilgan mahsulot shuncha pulni \"umumiy qozonga\" qo‘shadi — bu qozondan avval Fixed Costs to‘lanadi, qolgani esa sof foyda bo‘ladi.",
+        "Hayotiy misol (UZS raqamlari bilan): Bitta hudi 220 000 so‘mga sotiladi, uning Variable Cost’i (ulgurji narxi) 120 000 so‘m. Contribution per Unit = 220 000 − 120 000 = 100 000 so‘m. Demak, har bir sotilgan hudi \"umumiy qozonga\" 100 000 so‘m qo‘shadi.",
+        "Nega muhim? Agar bitta mahsulotning Contribution’i past bo‘lsa (masalan, atigi 5 000 so‘m), Fixed Costs’ni yopish uchun juda ko‘p miqdorda sotish kerak bo‘ladi — bu amalda qiyin bo‘lishi mumkin."
+      ]
+    },
+    {
+      "heading": "Break-Even Point — Sehrli Raqamning O‘zi",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Break-Even Point (Zararsizlik Nuqtasi) — bu kompaniya na foyda, na zarar ko‘radigan, Jami Tushum Jami Xarajatlarga teng bo‘lgan sotuv hajmi. Bu nuqtagacha kompaniya zararda, bu nuqtadan keyin esa har bir qo‘shimcha sotuv sof foyda keltira boshlaydi.",
+        "Qanday ishlaydi / Formula: Break-Even Point (birlikda) = Jami Doimiy Xarajatlar (Fixed Costs) / Contribution per Unit. Bu formula javob beradi: \"Fixed Costs’ni to‘liq yopish uchun nechta mahsulot sotishim kerak?\"",
+        "Hayotiy misol (UZS raqamlari bilan): Break-Even = 15 000 000 / 100 000 = 150 ta hudi. 149-hudigacha do‘kon zararda, 150-hudida aniq nolga chiqadi, 151-hudidan boshlab esa har bir qo‘shimcha hudi to‘g‘ridan-to‘g‘ri sof foydaga qo‘shiladi.",
+        "Nega muhim? Eng ko‘p adashiladigan joy — \"men hozir ko‘p sotyapman, demak foydadaman\" deb o‘ylash. Agar sotuvlar Break-Even’dan past bo‘lsa, sotuv qancha \"ko‘p\" ko‘rinmasin, kompaniya haligacha zararda."
+      ]
+    },
+    {
+      "heading": "Margin of Safety — Xavfsizlik Zaxirasi",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Margin of Safety (Xavfsizlik Zaxirasi) — hozirgi real sotuvlaringiz Break-Even Point’dan nechta mahsulotga yuqori turganini ko‘rsatadi. Bu — savdo qanchaga tushsa ham, zararga o‘tib ketmaydigan \"yostiqcha\".",
+        "Qanday ishlaydi / Formula: Margin of Safety = Actual Output (Haqiqiy Sotuv Hajmi) − Break-Even Output. Bu raqam qancha katta bo‘lsa, kompaniya bozor pasayishiga shuncha chidamli.",
+        "Hayotiy misol (UZS raqamlari bilan): Agar do‘kon oyiga haqiqatda 180 ta hudi sotayotgan bo‘lsa, Margin of Safety = 180 − 150 = 30 ta hudi. Bu shuni anglatadiki, savdo 30 ta hudiga kamaysa ham (ya'ni 150 tagacha tushsa ham), do‘kon haligacha zararga tushmaydi.",
+        "Nega muhim? Past Margin of Safety — xavf belgisi: agar do‘kon oyiga atigi 152 ta hudi sotayotgan bo‘lsa (Margin of Safety = atigi 2 ta), bozordagi kichik pasayish (masalan, mavsumiy sustlashish) darhol kompaniyani zararga olib kirishi mumkin."
+      ]
+    },
+    {
+      "heading": "Real Kompaniya Tahlili: Yetkazib Berish Xizmatlari",
+      "paragraphs": [
+        "Uzum Tezkor kabi tez yetkazib berish xizmatlari Break-Even mantig‘ini har bir buyurtma darajasida qo‘llaydi. Masalan, tasavvur qiling, bitta buyurtmani yetkazib berish uchun kuryer maoshi va yoqilg‘i (Variable Cost) 25 000 so‘mni tashkil qiladi, mijozdan olinadigan yetkazib berish to‘lovi esa (ayniqsa aksiya davrida) atigi 10 000 so‘m bo‘lsa — bu holatda Contribution per Unit manfiy bo‘ladi (10 000 − 25 000 = −15 000 so‘m)! Bunday vaziyatda kompaniya qancha ko‘p buyurtma qabul qilsa, shuncha ko‘p zarar ko‘radi — chunki har bir \"sotuv\" aslida Fixed Costs’ga hissa qo‘shish o‘rniga, zararni chuqurlashtiradi. Shuning uchun bunday kompaniyalar odatda yetkazib berish narxini mahsulot narxiga qo‘shib hisoblaydi yoki minimal buyurtma summasini belgilaydi."
+      ]
+    },
+    {
+      "heading": "Qisqacha Taqqoslash",
       "table": {
-        "headers": ["Doimiy Xarajatlar (Fixed Costs)", "O‘zgaruvchan Xarajatlar (Variable Costs)"],
+        "headers": ["Atama", "Formula", "Do‘kon misolida"],
         "rows": [
-          ["Savdo 0 bo‘lsa ham to‘lanadi: do‘kon ijarasi, doimiy xodimlar oyligi", "Faqat mahsulot sotilganda ketadi: xomashyo/tovar tannarxi, qadoq va yetkazib berish"]
+          ["Fixed Costs (Doimiy xarajat)", "Savdodan qat'i nazar bir xil", "15 000 000 so‘m/oy (ijara + oylik)"],
+          ["Variable Cost per Unit (O‘zgaruvchan xarajat)", "Faqat sotilgan birlik uchun", "120 000 so‘m (1 hudi uchun)"],
+          ["Contribution per Unit", "Sotuv narxi − O‘zgaruvchan xarajat", "220 000 − 120 000 = 100 000 so‘m"],
+          ["Break-Even Point", "Fixed Costs / Contribution per Unit", "15 000 000 / 100 000 = 150 ta hudi"],
+          ["Margin of Safety", "Haqiqiy sotuv − Break-Even sotuv", "180 − 150 = 30 ta hudi (haqiqiy sotuv 180 bo‘lsa)"]
         ]
       }
     }

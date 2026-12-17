@@ -2,20 +2,71 @@
   "lessonId": "2.1",
   "hook": [
     "Tasavvur qiling, Toshkent markazida bir kafe ochdingiz. Ishlar juda zo‘r: birinchi oyda 100 million so‘mlik buyurtma oldingiz, hamma xarajatlaringiz esa 70 million so‘m bo‘ldi. Qog‘ozda siz 30 million so‘m sof foyda qildingiz!",
-    "Lekin oy oxirida kassa bo‘m-bo‘sh — hatto oshpazlarga oylik to‘lashga ham pul yo‘q. Nega? Chunki buyurtmalarning yarmini yirik korporativ mijozlar shartnoma asosida olgan va ular pulni 45 kundan keyin o‘tkazib berishadi. Siz esa un, go‘sht va ijarani bugun naqd to‘lashingiz kerak.",
-    "Endi teskarisini ko‘ring: Korzinka supermarketlari xaridorlardan pulni shu zahoti kassada naqd yoki karta orqali oladi, lekin yetkazib beruvchi zavodlarga pulni 30–60 kundan keyin to‘laydi. Shu oraliqda Korzinka kassasida milliardlab erkin naqd pul aylanib turadi."
+    "Lekin oy oxirida kassa bo‘m-bo‘sh — hatto oshpazlarga oylik to‘lashga ham pul yo‘q. Nega? Chunki buyurtmalarning yarmini yirik korporativ mijozlar shartnoma asosida olgan va ular pulni 45 kundan keyin o‘tkazib berishadi. Siz esa un, go‘sht va ijarani bugun naqd to‘lashingiz kerak."
   ],
   "sections": [
     {
-      "heading": "Biznesning Eng Shafqatsiz Qonuni",
-      "note": "Kompaniyalar foyda yo‘qligidan emas, balki kassada naqd pul tugab qolganidan bankrot bo‘ladi."
+      "heading": "Muammo va Kontekst",
+      "paragraphs": [
+        "Biznes dunyosida har yili minglab kompaniya — foyda ko‘rsatib turgan holda ham — bankrot bo‘ladi. Bu paradoksga o‘xshab tuyuladi: agar kompaniya foyda qilayotgan bo‘lsa, qanday qilib pul tugab qolishi mumkin? Javob — chunki Profit (Foyda) va Cash Flow (Pul Oqimi) ikkita butunlay boshqa narsa, va ularni farqlay olmaslik O‘zbekistonda ham, dunyoda ham eng ko‘p uchraydigan biznes xatolaridan biri.",
+        "Korzinka supermarketlari bilan kichik kafening farqiga qarang: Korzinka xaridorlardan pulni shu zahoti kassada naqd yoki karta orqali oladi, lekin yetkazib beruvchi zavodlarga pulni 30–60 kundan keyin to‘laydi. Shu oraliqda Korzinka kassasida milliardlab erkin naqd pul aylanib turadi. Bizning kafe esa — aksincha, pulni kech oladi, xarajatni erta to‘laydi. Bugun shu farqning matematikasini ochamiz."
+      ]
     },
     {
-      "heading": "Aylanma Mablag‘ Sikli (Working Capital Cycle)",
+      "heading": "Profit (Foyda) — Hisob-kitob Daftaridagi Raqam",
       "paragraphs": [
-        "Biznesda pul doim bir doira ichida aylanadi: Naqd pul → Xomashyo / Tovar → Nasiyaga sotuv → Qaytib kelgan naqd pul.",
-        "Agar bu doira juda sekin aylansa, biznes bo‘g‘ilib qoladi. Aylanma mablag‘ni tezlashtirishning 3 ta asosiy richagi bor:"
-      ],
+        "Oddiy tilda nima bu? Profit — bu ma'lum bir davr (oy, chorak, yil) uchun jami Revenue (tushum) dan jami xarajatlarni ayirib hisoblangan buxgalteriya ko‘rsatkichi. Bu — qog‘ozdagi, hisob-kitob daftaridagi raqam.",
+        "Qanday ishlaydi? Profit hisoblanganda, savdo naqd yoki nasiya (kreditga) qilinganidan qat'i nazar, u \"sotilgan\" deb hisobga olinadi. Ya'ni mijoz hali pul to‘lamagan bo‘lsa ham, shartnoma imzolangan va mahsulot yetkazilgan kuniyoq bu Revenue sifatida yozib qo‘yiladi.",
+        "Hayotiy misol (UZS raqamlari bilan): Kafe birinchi oyda 100 million so‘mlik buyurtma qabul qildi (shundan 50 million so‘mi korporativ mijozlardan, 45 kunlik nasiyaga), xarajatlar 70 million so‘m bo‘ldi. Hisob-kitobda: Profit = 100 000 000 − 70 000 000 = 30 000 000 so‘m.",
+        "Nega muhim? Eng ko‘p adashiladigan joy — \"30 million so‘m foyda qildim, demak kassamda shuncha pul bor\" deb o‘ylash. Aslida bu 30 million so‘mning 15 millioni hali mijoz hisobida, bank hisobingizda emas — chunki korporativ mijozlarning yarim puli hali kelmagan."
+      ]
+    },
+    {
+      "heading": "Cash Flow (Pul Oqimi) — Kassadagi Real Pul",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Cash Flow — bu ma'lum davrda bank hisobingizga yoki kassangizga real kirib kelgan va undan real chiqib ketgan naqd pul harakati. Bu — hisobot emas, bu — bugun kassangizdagi haqiqiy raqam.",
+        "Qanday ishlaydi / Formula: Net Cash Flow (Sof Pul Oqimi) = Cash Inflows (Kassaga kirgan real pul) − Cash Outflows (Kassadan chiqqan real pul). E'tibor bering: bu yerda \"nasiyaga sotilgan, lekin hali to‘lanmagan\" summalar kiritilmaydi — faqat real harakat qilgan pul hisoblanadi.",
+        "Hayotiy misol (UZS raqamlari bilan): Xuddi shu kafe oyida real ravishda kassaga 50 million so‘m kirdi (naqd mijozlardan), chiqim esa 70 million so‘m bo‘ldi (xomashyo, ijara, oylik — barchasi bugun naqd to‘langan). Net Cash Flow = 50 000 000 − 70 000 000 = −20 000 000 so‘m. Demak, qog‘ozda 30 million so‘m foyda bo‘lsa-da, kassada aslida 20 million so‘m kamomad bor!",
+        "Nega muhim? Oylik maosh, ijara va yetkazib beruvchilarga faqat real naqd pul bilan to‘lanadi — \"kelajakda keladigan foyda\" bilan emas. Shuning uchun Cash Flow — kompaniyaning bugun omon qolish-qolmasligini ko‘rsatadigan eng muhim ko‘rsatkich."
+      ]
+    },
+    {
+      "heading": "Working Capital Cycle (Aylanma Mablag‘ Sikli)",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Biznesda pul doim bir doira ichida aylanadi: Naqd pul → Xomashyo/Tovar sotib olinadi → Mijozga (ko‘pincha nasiyaga) sotiladi → Qaytib naqd pul sifatida keladi. Bu doiraning nomi — Working Capital Cycle, ya'ni pulning biznes ichida \"bir marta aylanib chiqish vaqti\".",
+        "Qanday ishlaydi? Agar bu doira juda sekin aylansa (mijozlar kech to‘laydi, tovar omborda uzoq yotadi), biznes bo‘g‘ilib qoladi — chunki yangi xomashyo sotib olish uchun pul hali \"aylanishda\" bo‘ladi. Siklni tezlashtirishning uchta asosiy richagi bor: mijozlardan tezroq pul yig‘ish (Debtor Days’ni kamaytirish), tovarni omborda kamroq ushlab turish (Inventory Days’ni kamaytirish) va yetkazib beruvchilarga to‘lovni (qonuniy ravishda) biroz kechiktirish (Creditor Days’ni oshirish).",
+        "Hayotiy misol: Korzinka sikli juda qisqa — xaridordan pul darhol keladi (Debtor Days ≈ 0), tovar tez sotiladi, yetkazib beruvchiga esa 30–60 kundan keyin to‘lanadi (Creditor Days katta). Natijada Korzinka’ning sikli deyarli \"manfiy\" — ya'ni u pulni sarflashdan oldin undan foydalanib ulguradi. Bizning kafening sikli esa teskari: xomashyoga bugun naqd to‘laydi, korporativ mijozdan pulni 45 kundan keyin oladi.",
+        "Nega muhim? Eng ko‘p adashiladigan joy — bu siklni e'tiborsiz qoldirish. Ikkita bir xil foydali kompaniyadan biri sikli qisqa bo‘lgani uchun gullab-yashnashi, ikkinchisi esa sikli uzun bo‘lgani uchun bankrot bo‘lishi mumkin."
+      ]
+    },
+    {
+      "heading": "Overtrading — Tez O‘sishning Yashirin Xavfi",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Overtrading — bu kompaniya o‘z moliyaviy imkoniyatidan tezroq o‘sishga urinishi natijasida yuzaga keladigan kassa muammosi. Bu — \"yomon biznes\" emas, aksincha, ko‘pincha juda \"yaxshi\" ko‘rinadigan, buyurtmalar yomg‘irdek yog‘ilayotgan davrda sodir bo‘ladi.",
+        "Qanday ishlaydi? Buyurtmalar keskin ko‘paysa, kompaniya ko‘proq xomashyo sotib olishga majbur bo‘ladi — bu pulni bugun, naqd talab qiladi. Ammo yangi mijozlardan pul (ayniqsa nasiyaga sotilgan bo‘lsa) faqat keyinroq qaytadi. Shu \"oraliq\" davrda kompaniya xomashyoga ko‘proq pul tikkan, lekin hali hech narsa qaytmagan holatda qoladi.",
+        "Hayotiy misol (UZS raqamlari bilan): Masalan, tasavvur qiling, bizning kafega birdan 5 ta yangi korporativ mijoz murojaat qildi, buyurtmalar hajmi 2 barobar oshdi. Xursandchilikdan kafe egasi darhol qo‘shimcha xomashyoga 60 million so‘m sarfladi — ammo yangi mijozlarning puli 45 kundan keyin, ya'ni keyingi oyda keladi. Shu bir oy ichida kafe kassasi butunlay quriydi.",
+        "Nega muhim? Bu — o‘sishdan qo‘rqish kerak degani emas, balki o‘sishni moliyalashtirish rejasi bilan birga rejalashtirish kerak degani. Tez o‘sayotgan kompaniya ko‘pincha bank krediti yoki qisqa muddatli overdraft orqali shu \"oraliq\" davrni yopib turishi kerak bo‘ladi."
+      ]
+    },
+    {
+      "heading": "Real Kompaniya Tahlili: Korzinka Modeli",
+      "paragraphs": [
+        "Korzinka supermarketlar tarmog‘ining moliyaviy kuchi ko‘p jihatdan aynan shu Working Capital Cycle’ni ustalik bilan boshqarishida yotadi. Masalan, tasavvur qiling, Korzinka bir kunda yuz minglab mijozdan naqd/karta orqali pul oladi — bu pul darhol kompaniya hisobiga tushadi. Shu bilan birga, yetkazib beruvchi zavodlarga (non, sut, ichimlik ishlab chiqaruvchilarga) to‘lov odatda 30–60 kunlik muddat bilan amalga oshiriladi. Natijada Korzinka’ning kassasida doimiy ravishda \"erkin\" pul aylanib turadi — bu pulni kompaniya yangi filiallar ochish yoki boshqa investitsiyalar uchun ishlatishi mumkin, hatto bank krediti olmasdan ham. Bizning kichik kafe esa teskari holatda — uning sikli uzun bo‘lgani uchun, o‘sish uchun tashqi moliyalashtirish (masalan, qisqa muddatli kredit liniyasi) ko‘proq zarur bo‘ladi."
+      ]
+    },
+    {
+      "heading": "Qisqacha Taqqoslash",
+      "table": {
+        "headers": ["Atama", "Nimani Ko‘rsatadi?", "Qachon Hisoblanadi?"],
+        "rows": [
+          ["Profit (Foyda)", "Hisob-kitob daftaridagi Revenue − Xarajatlar farqi", "Savdo amalga oshirilganda (naqd yoki nasiya bo‘lishidan qat'i nazar)"],
+          ["Cash Flow (Pul Oqimi)", "Kassadagi real naqd pul harakati", "Pul haqiqatda hisobga kirganda yoki undan chiqqanda"],
+          ["Working Capital Cycle", "Pulning biznes ichida bir marta \"aylanib chiqish\" vaqti", "Xomashyo xaridi → sotuv → pul qaytishi davomida"]
+        ]
+      }
+    },
+    {
+      "heading": "Aylanma Mablag‘ni Boshqarishning 3 Richagi",
       "table": {
         "headers": ["Richag", "Yomon Holat (Pul muzlaydi)", "Yaxshi Holat (Kassa to‘ladi)"],
         "rows": [

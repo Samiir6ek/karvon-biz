@@ -2,32 +2,69 @@
   "lessonId": "2.5",
   "hook": [
     "Tasavvur qiling, qo‘lingizda 200 million so‘m naqd sarmoya bor. Sizga bir tanishingiz kelib: \"Keling, yangi kichik kafe ochamiz, 1 yilda sizga 20 million so‘m (10%) sof foyda beradi\" dedi.",
-    "Ko‘pchilik \"20 million so‘m foyda — zo‘r-ku!\" deb darhol rozi bo‘ladi. Lekin tajribali tadbirkor avval boshqa savol beradi: \"Shu 200 million so‘mni eng yaxshi muqobil variantga (masalan, kichik tijorat xonasi olib ijaraga berishga yoki tayyor ulgurji savdo aylanmasiga) tiksam, qancha daromad olaman?\"",
-    "Agar Toshkentda tijorat mulki ijarasi yoki sinalgan savdo hamkorligi (Mudoraba / foydaga sherikchilik) sizga yiliga 15% (30 million so‘m) daromad keltira olsa, u holda 10% beradigan yangi kafega pul tikish orqali siz aslida yiliga 10 million so‘m yutqazgan bo‘lasiz. Iqtisodiyotda eng yaxshi muqobil imkoniyatdan voz kechish qiymati Muqobil Xarajat (Opportunity Cost) deyiladi."
+    "Ko‘pchilik \"20 million so‘m foyda — zo‘r-ku!\" deb darhol rozi bo‘ladi. Lekin tajribali tadbirkor avval boshqa savol beradi: \"Shu 200 million so‘mni eng yaxshi muqobil variantga tiksam, qancha daromad olaman?\" Agar javob 15% (30 million so‘m) bo‘lsa, kafega pul tikish orqali siz aslida yiliga 10 million so‘m yutqazgan bo‘lasiz!"
   ],
   "sections": [
     {
-      "heading": "Biznesga Pul Jalb Qilishning 3 Asosiy Manbasi",
-      "table": {
-        "headers": ["Manba", "Qanday Ishlaydi?", "Ustunligi", "Kamchiligi"],
-        "rows": [
-          ["Ichki Mablag‘lar (Internal)", "Shaxsiy jamg‘arma va kompaniya foydasi.", "Ulush 100% o‘zingizda qoladi.", "Summa cheklangan."],
-          ["Tijorat Nasiyasi / Lizing", "Tovar yoki uskunani bo‘lib to‘lash.", "Naqd pulni tejab qolasiz.", "Muddatida to‘lash shart (Nasiya)."],
-          ["Sherikchilik / Investor (Equity)", "Foyda va xavfni bo‘lishuvchi investor.", "Qarz yuki (foiz) bo‘lmaydi.", "Foyda va qarorlarni bo‘lishasiz."]
-        ]
-      }
+      "heading": "Muammo va Kontekst",
+      "paragraphs": [
+        "Har bir biznes qaror qabul qilishdan oldin ikkita savolga javob berishi kerak: \"Bu loyiha uchun pulni qayerdan topaman?\" va \"Bu pulni aynan shu loyihaga tikish, boshqa variantlarga qaraganda, haqiqatan to‘g‘ri tanlovmi?\" Ko‘pchilik tadbirkor faqat birinchi savolga e'tibor beradi va ikkinchisini butunlay unutadi.",
+        "Iqtisodiyotda eng yaxshi muqobil imkoniyatdan voz kechish qiymati Opportunity Cost (Muqobil Xarajat) deyiladi — va bu tushunchasiz hech qanday investitsiya qarori to‘liq bo‘lmaydi. Bugun biz pul jalb qilish manbalarini va loyihani baholashning uchta sinovini o‘rganamiz."
+      ]
     },
     {
-      "heading": "Loyiha O‘zini Oqlaydimi? (3 Ta Oddiy Sinov)",
+      "heading": "Opportunity Cost — Eng Yaxshi Rad Etilgan Variant",
       "paragraphs": [
-        "Yirik kompaniyalar (masalan, Uzum yangi ombor qurishdan yoki Korzinka yangi do‘kon ochishdan oldin) har bir investitsiya loyihasini 3 ta filtrdan o‘tkazadi:"
-      ],
+        "Oddiy tilda nima bu? Opportunity Cost — bu bir qarorni tanlash natijasida voz kechilgan eng yaxshi keyingi muqobil variantning qiymati. Bu — \"pulni yo‘qotish\" degani emas, balki \"boshqa joyda ko‘proq daromad olish imkoniyatidan voz kechish\" degani.",
+        "Qanday ishlaydi? Har qanday pulni bir joyga tikkaningizda, siz avtomatik ravishda uni boshqa barcha joylarga tika olmaysiz. Shuning uchun to‘g‘ri qaror qabul qilish uchun tanlangan variantni emas, balki eng yaxshi rad etilgan variantni bilish kerak.",
+        "Hayotiy misol (UZS raqamlari bilan): 200 million so‘mni yangi kafega tiksangiz, yiliga 20 million so‘m (10%) foyda olasiz. Agar shu pulni tijorat mulki ijarasiga tikkaningizda 30 million so‘m (15%) olishingiz mumkin bo‘lsa, kafega pul tikishning Opportunity Cost’i — 30 million so‘m. Demak, kafe loyihasi \"foyda keltiryapti\" ko‘rinsa-da, aslida siz yiliga 10 million so‘m (30 − 20) yutqazyapsiz.",
+        "Nega muhim? Eng ko‘p adashiladigan joy — \"loyiha foyda keltiryaptimi?\" deb so‘rash, \"bu loyiha eng yaxshi muqobil variantdan ko‘proq foyda keltiryaptimi?\" deb emas. Faqat ijobiy foyda ko‘rsatish yetarli emas — u eng yaxshi alternativadan ustun bo‘lishi kerak."
+      ]
+    },
+    {
+      "heading": "Sources of Finance — Pul Jalb Qilishning Uch Manbasi",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Sources of Finance — kompaniya o‘z faoliyati yoki kengayishi uchun pul jalb qilishi mumkin bo‘lgan turli yo‘llar. Ularning har biri o‘ziga xos narx va xavfga ega.",
+        "Qanday ishlaydi? Ichki Mablag‘lar (Internal) — shaxsiy jamg‘arma va kompaniyaning o‘z foydasi, bunda ulush 100% o‘zingizda qoladi, lekin summa cheklangan. Tijorat Nasiyasi / Lizing — tovar yoki uskunani bo‘lib to‘lash, bu naqd pulni tejaydi, lekin muddatida to‘lash shart. Sherikchilik / Investor (Equity) — foyda va xavfni bo‘lishuvchi investor, bunda qarz yuki (foiz) bo‘lmaydi, lekin foyda va qarorlarni bo‘lishishga to‘g‘ri keladi.",
+        "Hayotiy misol: Masalan, tasavvur qiling, yangi uskuna 100 million so‘m tursa, kompaniya buni to‘liq o‘z jamg‘armasidan (Internal) to‘lashi, lizing orqali 24 oyga bo‘lib to‘lashi yoki investor jalb qilib, uning evaziga kompaniya ulushining 10%ini berib, pulni undan olishi mumkin.",
+        "Nega muhim? Har bir manbaning narxi bor: Internal — imkoniyat cheklangan; Qarz (Nasiya/Lizing) — foiz to‘lash majburiyati va muddat bosimi; Equity (Sherikchilik) — kelajakdagi foydaning bir qismidan va nazoratdan voz kechish. To‘g‘ri manbani tanlash — loyiha xavfi va muddatiga bog‘liq."
+      ]
+    },
+    {
+      "heading": "Payback Period — Qoplash Muddati",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Payback Period — tikilgan pulning o‘zini necha oy yoki yilda to‘liq qaytarib olishini ko‘rsatuvchi eng sodda investitsiya sinovi.",
+        "Qanday ishlaydi / Formula: Payback Period = Boshlang‘ich Investitsiya / Yillik (yoki oylik) Kutilayotgan Naqd Pul Oqimi. Qancha tez qaytsa, shuncha xavfsiz hisoblanadi, chunki pul tezroq sizning nazoratingizga qaytadi.",
+        "Hayotiy misol (UZS raqamlari bilan): Agar yangi uskunaga 120 000 000 so‘m sarflansa va u yiliga 40 000 000 so‘m qo‘shimcha naqd pul oqimi keltirsa, Payback Period = 120 000 000 / 40 000 000 = 3 yil. Kichik biznes uchun ideal muddat odatda 12–24 oy hisoblanadi — 3 yil biroz uzoqroq, ko‘proq tahlil talab qiladi.",
+        "Nega muhim? Payback Period juda sodda bo‘lgani uchun u pulning vaqt qiymatini (Time Value of Money) va qoplangandan keyingi davrdagi foydani butunlay e'tiborsiz qoldiradi — shuning uchun u yagona mezon sifatida emas, balki boshqa sinovlar bilan birga ishlatilishi kerak."
+      ]
+    },
+    {
+      "heading": "ARR va NPV — Chuqurroq Tahlil Usullari",
+      "paragraphs": [
+        "Oddiy tilda nima bu? ARR (Average Rate of Return — O‘rtacha Yillik Daromad) — loyiha yiliga tikilgan pulga nisbatan necha foiz sof foyda berishini ko‘rsatadi. NPV (Net Present Value — Bugungi Sof Qiymat) esa — kelajakdagi barcha kutilayotgan foydalarni bugungi qiymatga keltirib, boshlang‘ich investitsiyani ayiradi, chunki inflyatsiya va muqobil daromad sababli kelajakdagi 100 million so‘m bugungi 100 million so‘mdan arzonroq.",
+        "Qanday ishlaydi / Formula: ARR = O‘rtacha Yillik Foyda / Boshlang‘ich Investitsiya × 100%. Agar ARR sizning eng ishonchli muqobil sarmoyangizdan (masalan, 15% ijara/savdodan) past bo‘lsa, loyihani rad eting! NPV = Σ (Yillik Pul Oqimi / (1+r)^yil) − Boshlang‘ich Investitsiya, bu yerda r — talab qilinadigan minimal daromadlilik chegarasi (Hurdle Rate).",
+        "Hayotiy misol: Agar yuqoridagi uskuna loyihasi 3 yil davomida jami 150 000 000 so‘m foyda keltirsa (o‘rtacha yiliga 50 000 000 so‘m), ARR = 50 000 000 / 120 000 000 × 100% ≈ 41.6%. Bu — Opportunity Cost sifatida ko‘rilgan 15% dan ancha yuqori, demak loyiha jozibali.",
+        "Nega muhim? Kelajakdagi barcha kutilayotgan foydalarni bugungi qiymatga keltirganda natija 0 dan katta (NPV > 0) chiqishi shart — aks holda, loyiha aslida pulning vaqt qiymatini hisobga olganda zarar keltiradi, hatto xom raqamlarda \"foyda\" ko‘rsatsa ham."
+      ]
+    },
+    {
+      "heading": "Real Kompaniya Tahlili: Uzum Nasiya va Investitsiya Qarorlari",
+      "paragraphs": [
+        "Masalan, tasavvur qiling, Uzum Nasiya orqali mijozlarga mahsulotni bo‘lib to‘lash imkoniyati berilganda, kompaniyaning o‘zi ham xuddi shunday moliyaviy sinovlardan o‘tishi kerak: har bir yangi nasiya dasturi yoki ombor kengaytirish loyihasi Payback Period, ARR va NPV orqali baholanadi. Agar yangi bir loyiha (masalan, yangi shahar uchun qo‘shimcha ombor qurish) kompaniyaning eng ishonchli muqobil investitsiyasidan (masalan, mavjud shaharlarda marketingni kuchaytirish) past daromad bersa, ratsional kompaniya bu loyihani rad etadi — garchi u \"foyda keltiradi\" deb ko‘rinsa ham."
+      ]
+    },
+    {
+      "heading": "Qisqacha Taqqoslash",
       "table": {
-        "headers": ["Sinov Usuli", "Qanday Hisoblanadi?", "Amaliy Qoida"],
+        "headers": ["Manba / Sinov", "Qanday Ishlaydi?", "Ustunligi / Qoidasi"],
         "rows": [
-          ["Qoplash Muddati (Payback Period)", "Tikilgan pul necha oy yoki yilda o‘zini to‘liq qaytarib oladi?", "Qancha tez qaytsa, shuncha xavfsiz (kichik biznes uchun ideal muddat: 12–24 oy)."],
-          ["O‘rtacha Yillik Daromad (ARR)", "Loyiha yiliga tikilgan pulga nisbatan necha foiz sof foyda beradi?", "Agar ARR sizning eng ishonchli muqobil sarmoyangizdan (masalan, 15% ijara/savdodan) past bo‘lsa, loyihani rad eting!"],
-          ["Bugungi Qiymat (NPV)", "Inflyatsiya va muqobil daromad sababli kelajakdagi 100 mln so‘m bugungi 100 mln so‘mdan arzonroq.", "Kelajakdagi barcha kutilayotgan foydalarni bugungi qiymatga keltirganda natija 0 dan katta (NPV > 0) chiqishi shart."]
+          ["Ichki Mablag‘lar (Internal)", "Shaxsiy jamg‘arma va kompaniya foydasi.", "Ulush 100% o‘zingizda qoladi, lekin summa cheklangan."],
+          ["Tijorat Nasiyasi / Lizing", "Tovar yoki uskunani bo‘lib to‘lash.", "Naqd pulni tejab qolasiz, lekin muddatida to‘lash shart."],
+          ["Sherikchilik / Investor (Equity)", "Foyda va xavfni bo‘lishuvchi investor.", "Qarz yuki (foiz) bo‘lmaydi, lekin foyda va qarorlarni bo‘lishasiz."],
+          ["Payback Period", "Boshlang‘ich investitsiya / Yillik pul oqimi", "Qancha tez qaytsa, shuncha xavfsiz (ideal: 12–24 oy)."],
+          ["ARR", "O‘rtacha yillik foyda / Boshlang‘ich investitsiya", "Eng ishonchli muqobil sarmoyadan yuqori bo‘lishi shart."],
+          ["NPV", "Kelajakdagi pul oqimlarini bugungi qiymatga keltirish", "Natija 0 dan katta (NPV > 0) bo‘lishi shart."]
         ]
       }
     }
