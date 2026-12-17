@@ -2,12 +2,60 @@
   "lessonId": "4.3",
   "hook": [
     "Toshkentda bitta kichik oshxona yoki tikuv sexi ochsangiz, egasi har kuni o‘zi tepada turib har bir taom yoki ko‘ylakni ko‘zdan kechiradi. Sifat zo‘r bo‘ladi. Lekin filiallar soni 10 ta yoki 100 taga yetganda egasi hamma joyda bo‘la olmaydi — va birdan bir filialda taom mazali, ikkinchisida sho‘r, uchinchisida esa sovuq chiqa boshlaydi.",
-    "Artel zavodlari kuniga minglab kir yuvish mashinalari va televizorlar chiqaradi, Oqtepa Lavash esa o‘nlab filiallarda bir xil ta'mni ushlab turadi. Buning siri — sifatni oxirida tekshirishda emas (Quality Control), balki xato umuman sodir bo‘lmaydigan tizim qurishda (Quality Assurance)."
+    "Artel zavodlari kuniga minglab kir yuvish mashinalari va televizorlar chiqaradi, Oqtepa Lavash esa o‘nlab filiallarda bir xil ta'mni ushlab turadi. Buning siri — sifatni oxirida tekshirishda emas, balki xato umuman sodir bo‘lmaydigan tizim qurishda."
   ],
   "sections": [
     {
-      "heading": "QC va QA O‘rtasidagi Farq Nima?",
-      "paragraphs": ["Ko‘pchilik bu ikki atamani bir xil deb o‘ylaydi, lekin biznesda ularning narxi mutlaqo boshqacha:"],
+      "heading": "Muammo va Kontekst",
+      "paragraphs": [
+        "Kompaniya kichik bo‘lganda sifat nazorati oson — egasining o‘zi har bir mahsulotni ko‘rib chiqadi. Lekin miqyos (scale) o‘sgani sari, bu usul ishlamay qoladi: hech kim bir vaqtning o‘zida 100 ta filialda bo‘la olmaydi. Shuning uchun katta kompaniyalar sifatni \"odam ko‘zi\" bilan emas, balki tizim va standartlar bilan ta'minlashga o‘tishi shart.",
+        "Bugun biz sifatni ta'minlashning ikki tubdan farqli yondashuvini — tekshirish (Quality Control) va oldini olish (Quality Assurance) — hamda doimiy yaxshilanish (Kaizen) va innovatsiya (R&D) orqali sifatni qanday uzoq muddatda saqlab turishni o‘rganamiz."
+      ]
+    },
+    {
+      "heading": "Quality Control (QC) — Sifat Nazorati",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Quality Control — mahsulot tayyor bo‘lgandan keyin maxsus nazoratchi (yoki avtomatik qurilma) uni tekshiradi va yaroqsizini tashlab yuboradi yoki qaytaradi.",
+        "Qanday ishlaydi? Bu — \"oxirgi chiziqda\" joylashgan himoya: mahsulot butun ishlab chiqarish jarayonini o‘tib bo‘lgach, faqat shu nuqtada sifat tekshiriladi. Agar nuqson topilsa, mahsulot Brak (yaroqsiz) deb e'lon qilinadi.",
+        "Hayotiy misol: Masalan, tasavvur qiling, kiyim fabrikasida har bir tikilgan ko‘ylak konveyer oxirida bitta nazoratchi tomonidan ko‘rikdan o‘tkaziladi — agar tikuv noto‘g‘ri bo‘lsa, ko‘ylak ajratib olinadi va qayta ishlanadi yoki bekor qilinadi.",
+        "Nega muhim? Eng ko‘p adashiladigan joy — bu usulni yetarli deb o‘ylash. Aslida muammo shundaki, xomashyo va ish vaqti allaqachon sarflanib bo‘lgan — brak mahsulot sof zarar hisoblanadi, chunki uni tuzatish yoki qayta ishlash qo‘shimcha xarajat talab qiladi."
+      ]
+    },
+    {
+      "heading": "Quality Assurance (QA) — Sifat Kafolati",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Quality Assurance — ishlab chiqarishning har bir qadamiga qat'iy standart qo‘yish orqali, xatoni tayyor mahsulotda emas, jarayonning o‘zida oldini olish yondashuvi.",
+        "Qanday ishlaydi? QA’da har bir bosqich uchun aniq me'yor belgilanadi (masalan, ISO 9001 sertifikati, aniq grammaj va harorat ko‘rsatkichlari) va xodimlar shu standartlarga qat'iy rioya qiladi — nazorat oxirida emas, har bir qadamda sodir bo‘ladi.",
+        "Hayotiy misol: Masalan, tasavvur qiling, Oqtepa Lavash’ning har bir filialida go‘shtni pishirish harorati va vaqti aniq belgilangan (masalan, 75°C, 8 daqiqa) — oshpaz bu ko‘rsatkichlarga qat'iy amal qilgani uchun, taom tayyor bo‘lgach qayta tekshirishga ehtiyoj deyarli qolmaydi, chunki xato jarayonning o‘zida oldi olingan.",
+        "Nega muhim? Sifatni oxirida tekshirish kech: xato jarayonning o‘zidayoq to‘xtatilsa, chiqindi (Scrap) va xomashyo isrofi keskin kamayadi. QA — uzoq muddatda QC’ga qaraganda ancha arzon va ishonchli yondashuv."
+      ]
+    },
+    {
+      "heading": "Total Quality Management (TQM) — Sifat Har Birimizning Ishimiz",
+      "paragraphs": [
+        "Oddiy tilda nima bu? TQM — kompaniyadagi barcha bo‘limlar va xodimlarni sifatni ta'minlashga jalb qiluvchi boshqaruv madaniyati, bunda sifat faqat \"nazoratchi bo‘limining\" ishi emas, balki har bir xodimning shaxsiy mas'uliyati hisoblanadi.",
+        "Qanday ishlaydi? TQM’da har bir xodim o‘zini Internal Customer (Ichki Mijoz) zanjirining bir qismi deb hisoblaydi — ya'ni sizning ishingiz natijasi keyingi bosqichdagi hamkasbingiz uchun \"mijoz xizmati\" hisoblanadi, shuning uchun uni sifatli bajarish siz uchun ham, kompaniya uchun ham muhim.",
+        "Hayotiy misol: Agar tikuvchi \"Mening ishim — shunchaki tikish, sifatni tekshiruvchi ko‘radi\" deb o‘ylasa, u o‘z ishiga yetarli e'tibor bermasligi mumkin. TQM madaniyatida esa har bir tikuvchi o‘zini \"keyingi bosqich — qadoqlovchi — mening ishimga tayanadi\" deb his qiladi va shu sababli o‘z ishini puxta bajaradi.",
+        "Nega muhim? Sifat — har bir xodimning ishi: agar faqat bitta bo‘lim (\"Sifat nazorati bo‘limi\") sifat uchun javobgar deb hisoblansa, kompaniya yutqazadi — chunki boshqa hamma \"bu mening ishim emas\" deb o‘ylab qoladi."
+      ]
+    },
+    {
+      "heading": "Kaizen va R&D — Doimiy va Inqilobiy Yaxshilanish",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Kaizen (Doimiy Yaxshilanish) — Toyota kompaniyasida tug‘ilgan tamoyil: rahbarlardan katta inqilob kutmasdan, oddiy ishchilarning har kungi mayda takliflari bilan jarayonni asta-sekin yaxshilash. R&D (Research & Development) esa — bozor talablaridan oldinda yurish uchun yangi texnologiyalar va mahsulot prototiplarini yaratishga qaratilgan ilmiy-tadqiqot investitsiyalari — bu ancha katta, \"sakrab o‘tuvchi\" yaxshilanish.",
+        "Qanday ishlaydi? Kaizen — kichik, arzon, tez-tez takrorlanadigan o‘zgarishlar (masalan, konveyerdagi bitta stolni 20 sm siljitish, vaqtni tejash uchun). R&D — katta, qimmat, uzoq muddatli loyihalar (masalan, butunlay yangi mahsulot texnologiyasini ishlab chiqish).",
+        "Hayotiy misol: Masalan, tasavvur qiling, fabrikada oddiy ishchi \"agar bu ikkita stolni yaqinroq qo‘ysak, yurish vaqti kamayadi\" degan taklif beradi — bu Kaizen. Artel kabi kompaniyaning yangi, energiya tejamkor sovutish texnologiyasini yillab tadqiq qilishi — bu R&D.",
+        "Nega muhim? Mayda qadamlar katta natija beradi: har hafta jarayonni atigi 1% yaxshilash 1 yilda kompaniyani tanib bo‘lmas darajada kuchaytiradi, chunki bu o‘zgarishlar vaqt o‘tishi bilan to‘planib boradi (compound effect). Ammo faqat Kaizen’ga tayanib, R&D’ni e'tiborsiz qoldirgan kompaniya uzoq muddatda texnologik jihatdan ortda qolib ketishi mumkin."
+      ]
+    },
+    {
+      "heading": "Real Kompaniya Tahlili: Benchmarking va Artel",
+      "paragraphs": [
+        "Masalan, tasavvur qiling, Artel o‘z ishlab chiqarish samaradorligini baholash uchun nafaqat ichki Kaizen takliflariga, balki Benchmarking usuliga ham tayanishi mumkin — ya'ni o‘z kompaniya ko‘rsatkichlarini sohadagi eng kuchli xalqaro yetakchi kompaniyalar (masalan, Janubiy Koreya yoki Xitoydagi yirik elektronika ishlab chiqaruvchilari) standartlari bilan solishtirib, qaysi jarayonlarda orqada qolayotganini aniqlashi mumkin. Bu ikki usul — ichki Kaizen va tashqi Benchmarking — birgalikda kompaniyaga nafaqat o‘zini-o‘zi yaxshilash, balki global standartlardan ortda qolmaslik imkonini beradi."
+      ]
+    },
+    {
+      "heading": "Qisqacha Taqqoslash",
       "table": {
         "headers": ["Tushuncha", "Qanday Ishlaydi?", "Kamchiligi / Ustunligi"],
         "rows": [

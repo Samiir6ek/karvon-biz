@@ -2,13 +2,60 @@
   "lessonId": "4.2",
   "hook": [
     "1970-yillarda Toyota zavodi gigant General Motors bilan raqobatlashar ekan, ularda ulkan omborlar qurishga joy ham, pul ham yo‘q edi. Shunda Toyota muhandislari inqilobiy tizim yaratdi: Ayni Vaqtida (Just-in-Time — JIT). Detallar zavod omborida haftalab chang bosib yotmaydi — ular konveyerga o‘rnatilishidan atigi bir necha soat oldin yetkazib beruvchi mashinasidan to‘g‘ri sexga tushiriladi.",
-    "Endi O‘zbekistondagi Uzum Market'ga qarang: u yerda sotilayotgan yuz minglab tovarlarning hammasini Uzum o‘z puliga sotib olib omborga tiqmagan. Minglab mustaqil sotuvchilar o‘z tovarini olib keladi, Uzum esa faqat logistika va saqlash infratuzilmasini (FBS / FBO) boshqaradi.",
-    "Har bir tadbirkor oldida doim ikki savol turadi: 1) Omborda qancha tovar saqlash kerak? va 2) Hamma ishni o‘zimiz qilaylikmi yoki tashqi hamkorga topshiraylikmi (Outsourcing)?"
+    "Endi O‘zbekistondagi Uzum Market'ga qarang: u yerda sotilayotgan yuz minglab tovarlarning hammasini Uzum o‘z puliga sotib olib omborga tiqmagan. Minglab mustaqil sotuvchilar o‘z tovarini olib keladi, Uzum esa faqat logistika va saqlash infratuzilmasini boshqaradi."
   ],
   "sections": [
     {
-      "heading": "O‘zimiz Qilaylikmi Yoki Tashqariga Beraylikmi?",
-      "paragraphs": ["Kompaniya o‘sgan sari ba'zi ishlarni (masalan, kuryerlik, buxgalteriya, SMM yoki qadoqlashni) boshqa ixtisoslashgan kompaniyaga berishi (Outsourcing) yoki aksincha, o‘sha zanjirni o‘zi sotib olishi (Vertical Integration) mumkin:"],
+      "heading": "Muammo va Kontekst",
+      "paragraphs": [
+        "Har bir tadbirkor oldida doim ikki savol turadi: 1) Omborda qancha tovar saqlash kerak? va 2) Hamma ishni o‘zimiz qilaylikmi yoki tashqi hamkorga topshiraylikmi? Bu savollarga noto‘g‘ri javob — yoki pulni ombordagi sotilmaydigan tovarga \"muzlatib qo‘yish\", yoki asosiy biznes sirini begona qo‘lga berib qo‘yish xavfini keltirib chiqaradi.",
+        "Bugun biz Inventory Management (Zaxira Boshqaruvi), Just-in-Time (JIT) tizimi, va kompaniya qaysi ishlarni o‘zi qilib, qaysilarini tashqariga berishi (Outsourcing) yoki hatto zanjirni o‘zi sotib olishi (Vertical Integration) kerakligini chuqur o‘rganamiz."
+      ]
+    },
+    {
+      "heading": "Inventory Management — Zaxirani Boshqarish San'ati",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Inventory Management — kompaniyaning xomashyo, yarim tayyor va tayyor mahsulot zaxiralarini qanday miqdorda va qachon saqlashini boshqarish jarayoni. Bu — \"qancha tovar olib kelish kerak\" degan oddiy savoldek tuyulsa-da, aslida kompaniyaning naqd pulga bevosita ta'sir qiladigan strategik qaror.",
+        "Qanday ishlaydi? Har bir ombordagi tovar birligi — bu allaqachon sarflangan, lekin hali qaytmagan pul. Kompaniya juda ko‘p zaxira saqlasa, pul tovarga \"muzlab\" qoladi (2.1-darsdagi Working Capital Cycle’ni eslang). Juda kam zaxira saqlasa esa, talab kutilganidan oshganda mahsulot tugab, mijozlar boshqa joyga ketib qolishi mumkin.",
+        "Hayotiy misol (UZS raqamlari bilan): Masalan, tasavvur qiling, kichik do‘kon omborida 50 000 000 so‘mlik sotilmagan tovar 3 oydan beri yotibdi. Bu — 50 000 000 so‘m naqd pul, boshqa foydali ishga (masalan, yangi filial yoki marketingga) ishlatilishi mumkin bo‘lgan pul, hozircha \"qotib\" turibdi.",
+        "Nega muhim? Ombordagi tovar — bu muzlatilgan naqd pul: sotilmay yotgan har bir quti tovar sizning aylanma mablag‘ingizni yeydi, hatto u \"mening mulkim\" bo‘lsa ham, uni darhol boshqa xarajatlarga (ijara, oylik) ishlatib bo‘lmaydi."
+      ]
+    },
+    {
+      "heading": "Just-in-Time (JIT) — Ayni Vaqtida Yetkazib Berish",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Just-in-Time (JIT) — xomashyo yoki tovarni kerak bo‘lgan aniq paytga yaqin, minimal zaxira bilan yetkazib olish tizimi, bu Toyota tomonidan ixtiro qilingan.",
+        "Qanday ishlaydi? An'anaviy usulda kompaniya oylar oldindan katta partiyada xomashyo sotib olib, omborda saqlaydi. JIT’da esa yetkazib beruvchi bilan shu qadar yaqin hamkorlik o‘rnatiladiki, xomashyo aynan kerak bo‘lgan kuni yoki hatto soatida yetib keladi — ombor deyarli kerak bo‘lmaydi.",
+        "Hayotiy misol: Toyota zavodida avtomobil detallari konveyerga o‘rnatilishidan bir necha soat oldingina yetkazib beruvchi mashinasidan tushiriladi — zavodda haftalab turadigan katta ombor umuman yo‘q. Bu Toyota’ga ombor ijarasi va \"muzlagan\" pulni tejash imkonini berdi.",
+        "Nega muhim? JIT uchun ishonchli hamkor shart: Just-in-Time tizimi pulni tejaydi, lekin yetkazib beruvchi 1 kun kechiksa, savdo yoki ishlab chiqarish butunlay to‘xtab qoladi — chunki \"zaxira yostig‘i\" yo‘q. Shuning uchun O‘zbekistonda bu tizimni qo‘llamoqchi bo‘lgan kompaniyalar kamida 2 ta zaxira yetkazib beruvchi ushlab turishi tavsiya etiladi."
+      ]
+    },
+    {
+      "heading": "Outsourcing — Asosiy Bo‘lmagan Ishni Tashqariga Berish",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Outsourcing (Autsorsing) — kompaniya o‘zi bajarishi mumkin bo‘lgan, lekin asosiy biznesining markazi bo‘lmagan ishlarni (masalan, kuryerlik, buxgalteriya, SMM yoki qadoqlashni) boshqa ixtisoslashgan tashqi kompaniyaga topshirishi.",
+        "Qanday ishlaydi? Bu kompaniyaga o‘z xodimlarini yollash, uskuna sotib olish va ularni boshqarish xarajatlaridan qochish, va o‘rniga o‘z asosiy kuchiga (Core Competence) e'tibor qaratish imkonini beradi.",
+        "Hayotiy misol: Masalan, tasavvur qiling, kichik kiyim brendi o‘z kuryerlar jamoasini yollash va mashinalarni ta'minlash o‘rniga, Yandex Delivery yoki Uzum logistikasidan foydalanadi — bu doimiy oylik va mashina sotib olish xarajatidan qochish imkonini beradi.",
+        "Nega muhim? Asosiy ustunlikni autsorsing qilmang: buxgalteriya yoki yetkazib berishni tashqariga berish mumkin, lekin kompaniyangizning asosiy siri va sifat nazoratini (masalan, taomning maxsus retseptini) hech qachon birovga topshirmang — bu sizning raqobatdosh ustunligingiz."
+      ]
+    },
+    {
+      "heading": "Vertical Integration — Zanjirni O‘zingiz Sotib Olish",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Vertical Integration (Vertikal Integratsiya) — Outsourcing’ning aksi: kompaniya o‘z yetkazib berish zanjirining boshqa bosqichini (xomashyo manbai yoki chakana savdo) o‘zi sotib olishi yoki tashkil qilishi.",
+        "Qanday ishlaydi? Ikki yo‘nalishi bor: Backward Vertical Integration (Orqaga Integratsiya) — xomashyo yetkazib beruvchini o‘zingiz tashkil qilish; Forward Vertical Integration (Oldinga Integratsiya) — ishlab chiqaruvchining o‘z chakana do‘konlar tarmog‘ini ochishi.",
+        "Hayotiy misol: Oqtepa Lavash o‘zining non va go‘sht qayta ishlash sexlarini ochishi — bu Backward Integration, chunki u xomashyo manbai ustidan nazoratni o‘z qo‘liga oladi, sifatni 100% nazorat qiladi va vositachilarga ketadigan foydani o‘zida qoldiradi. Artel zavodlarining o‘z rasmiy Artel Brand Shop do‘konlarini ochishi — bu Forward Integration, chunki u mijoz bilan to‘g‘ridan-to‘g‘ri aloqa o‘rnatadi, vositachi chakana savdogarga bog‘liq bo‘lib qolmaydi.",
+        "Nega muhim? Vertical Integration ko‘proq nazorat va foyda beradi, lekin katta boshlang‘ich investitsiya va yangi sohada (masalan, ishlab chiqaruvchi kompaniya uchun chakana savdo yuritish) tajriba yetishmasligi xavfini ham olib keladi."
+      ]
+    },
+    {
+      "heading": "Real Kompaniya Tahlili: Uzum Market’ning FBS/FBO Modeli",
+      "paragraphs": [
+        "Uzum Market’ning aqlli yechimi shundaki, u yuz minglab tovarning hammasini o‘z puliga sotib olib, o‘z omborida saqlamaydi — bu amalda imkonsiz bo‘lardi (haddan tashqari katta zaxira xarajati). Buning o‘rniga, minglab mustaqil sotuvchilar o‘z tovarini FBS (Fulfilled by Seller — sotuvchi o‘zi saqlab, o‘zi jo‘natadi) yoki FBO (Fulfilled by Operator — Uzum omborida saqlanadi, Uzum jo‘natadi) modeli orqali taqdim etadi. Bu — Outsourcing mantig‘ining teskari tomoni: Uzum zaxira saqlash xavfini sotuvchilarga (yoki o‘zining ixtisoslashgan ombor infratuzilmasiga) taqsimlab, faqat logistika va platforma texnologiyasiga — o‘zining asosiy kuchiga — e'tibor qaratadi."
+      ]
+    },
+    {
+      "heading": "Qisqacha Taqqoslash",
       "table": {
         "headers": ["Strategiya", "Qanday Ishlaydi?", "Real Misol", "Qachon Foydali?"],
         "rows": [

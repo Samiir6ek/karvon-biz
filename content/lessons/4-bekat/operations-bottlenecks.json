@@ -2,13 +2,60 @@
   "lessonId": "4.1",
   "hook": [
     "Tushlik soat 13:00 da Oqtepa Lavash filialiga kirdingiz. Oshxonada 4 ta tajribali oshpaz tinimsiz lavash o‘rayapti — ular daqiqasiga 4 ta lavash tayyorlay oladi. Gril apparati ham daqiqasiga 4 ta lavashni qizdirib beryapti.",
-    "Lekin kassada atigi bitta yangi xodim o‘tiribdi va u har bir mijozning buyurtmasini qabul qilish va to‘lovni olishga 1 daqiqa vaqt sarflayapti (soatiga maksimal 60 ta buyurtma). Natijada oshpazlar bekor o‘tiribdi, tashqarida esa 20 kishilik navbat turibdi!",
-    "Operatsion menejmentda (Wharton Operations va Cambridge 9609) butun tizimning tezligini cheklab turgan mana shu eng sekin bo‘g‘in \"Tor joy\" (Bottleneck) deyiladi. Zanjirning mustahkamligi uning eng kuchsiz halqasi bilan o‘lchanadi."
+    "Lekin kassada atigi bitta yangi xodim o‘tiribdi va u har bir mijozning buyurtmasini qabul qilish va to‘lovni olishga 1 daqiqa vaqt sarflayapti (soatiga maksimal 60 ta buyurtma). Natijada oshpazlar bekor o‘tiribdi, tashqarida esa 20 kishilik navbat turibdi!"
   ],
   "sections": [
     {
-      "heading": "Biznesda Ishlab Chiqarishning 4 Usuli",
-      "paragraphs": ["Mahsulot turiga qarab kompaniyalar ishlab chiqarishni 4 xil usulda tashkil qiladi:"],
+      "heading": "Muammo va Kontekst",
+      "paragraphs": [
+        "Har bir ishlab chiqarish jarayoni — bu bir-biriga bog‘langan bosqichlar zanjiri: xomashyo kelishi, tayyorlash, pishirish, qadoqlash, mijozga yetkazish. Ko‘pchilik tadbirkor \"nega ko‘proq pul ishlay olmayapman\" deb o‘ylab, eng ko‘rinadigan bosqichni (masalan, oshxonani) yaxshilashga pul sarflaydi, holbuki haqiqiy muammo butunlay boshqa, ko‘rinmasroq bosqichda (masalan, kassada) bo‘lishi mumkin.",
+        "Operatsion menejmentda (Wharton Operations va Cambridge 9609) butun tizimning tezligini cheklab turgan eng sekin bo‘g‘in \"Tor joy\" (Bottleneck) deyiladi. Zanjirning mustahkamligi uning eng kuchsiz halqasi bilan o‘lchanadi. Bugun biz ishlab chiqarish usullarini, Bottleneck’ni topish va yo‘qotishni, hamda murakkab loyihalarni tezlashtirish san'atini o‘rganamiz."
+      ]
+    },
+    {
+      "heading": "Ishlab Chiqarishning To‘rt Usuli",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Mahsulot turiga qarab kompaniyalar ishlab chiqarishni turlicha tashkil qiladi. Job Production (Yakka tartibda) — har bir mijoz uchun alohida, maxsus buyurtma asosida tayyorlash. Batch Production (Partiyali) — bir xil mahsulotdan bir guruh tayyorlab, keyin boshqa turga o‘tish. Flow/Mass Production (Oqimli/Konveyer) — bitta standart mahsulotni to‘xtovsiz konveyerda minglab nusxada chiqarish. Mass Customisation (Ommaviy moslashtirish) — konveyer tezligi bilan mijozning shaxsiy tanlovini birlashtirish.",
+        "Qanday ishlaydi? Har bir usul narx, tezlik va moslashuvchanlik o‘rtasida boshqacha muvozanat taklif qiladi: Job Production eng sekin, lekin eng noyob; Flow Production eng tez va arzon, lekin eng qattiq (o‘zgartirish qiyin).",
+        "Hayotiy misol: Maxsus to‘y torti yoki individual tikilgan kostyum — Job Production (har biri o‘ziga xos, qimmat). Qandolatxona avval 200 ta patir, keyin 100 ta bulochka tayyorlaydi — bu Batch Production. Artel muzlatgich zavodi yoki Coca-Cola ishlab chiqarish liniyasi — Flow Production (bitta standart mahsulot, arzon tannarx). Oqtepa Lavash’da tayyor asos ustiga mijoz xohlagan qo‘shimchalar (\"achchiq soussiz, pishloq qo‘shib\") qo‘shiladi — bu Mass Customisation.",
+        "Nega muhim? Noto‘g‘ri usul tanlash — qimmatga tushadi: agar siz Flow Production kerak bo‘lgan sohada Job Production’ga o‘xshab ishlasangiz (har bir mahsulotni qo‘lda alohida qilsangiz), raqobatchilaringiz sizdan ancha arzon va tez ishlab chiqaradi."
+      ]
+    },
+    {
+      "heading": "Capacity Utilisation — Quvvatdan Foydalanish Darajasi",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Capacity Utilisation — kompaniyaning mavjud maksimal ishlab chiqarish imkoniyatidan (Maximum Possible Output) hozirda qanday foizda foydalanayotganini ko‘rsatuvchi ko‘rsatkich.",
+        "Qanday ishlaydi / Formula: Capacity Utilisation (%) = Current Output (Hozirgi ishlab chiqarish hajmi) / Maximum Possible Output (Maksimal mumkin bo‘lgan hajm) × 100. Bu raqam uskuna, xodim va joy qanchalik samarali ishlatilayotganini ko‘rsatadi.",
+        "Hayotiy misol (raqamlar bilan): Masalan, tasavvur qiling, bir to‘qimachilik sexi kuniga maksimal 1000 dona ko‘ylak tikishga qodir, lekin hozir kuniga atigi 600 dona tikmoqda. Capacity Utilisation = 600 / 1000 × 100 = 60%. Bu shuni anglatadiki, sexning 40% quvvati bekor turibdi.",
+        "Nega muhim? Bo‘sh turgan uskuna ham pul yeydi: zavod yoki restoran quvvatining kamida 80–85% i ishlashi kerak — aks holda ijaralar, uskuna amortizatsiyasi va boshqa doimiy xarajatlar (Fixed Costs, 2.2-darsda o‘rganilgan) foydani yeb qo‘yadi, hatto quvvat bo‘sh tursa ham bu xarajatlar to‘lanishda davom etadi."
+      ]
+    },
+    {
+      "heading": "Operations Bottleneck — Zanjirning Eng Kuchsiz Halqasi",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Bottleneck (Tor joy) — ishlab chiqarish zanjiridagi eng sekin bosqich bo‘lib, u butun tizimning umumiy tezligini cheklab turadi — qolgan barcha bosqichlar qanchalik tez bo‘lmasin, natija Bottleneck tezligidan oshib keta olmaydi.",
+        "Qanday ishlaydi? Bottleneck’ni topish uchun har bir bosqichning soatlik yoki daqiqalik maksimal ishlab chiqarish quvvatini solishtirish kerak — eng past raqamga ega bosqich aynan Bottleneck hisoblanadi.",
+        "Hayotiy misol: Oqtepa Lavash misolida oshpazlar daqiqasiga 4 ta lavash tayyorlay oladi, gril ham daqiqasiga 4 tasini qizdiradi — lekin kassa daqiqasiga atigi 1 ta buyurtmani qabul qiladi. Demak, Bottleneck — kassa, va butun filial soatiga maksimal 60 ta mijozga xizmat ko‘rsata oladi, garchi oshxona 240 tagacha lavash tayyorlay olsa ham (4 × 60 daqiqa).",
+        "Nega muhim? Bottleneck bo‘lmagan joyni tezlashtirish — pulni havoga sovurishdir. Agar Oqtepa Lavash yana 2 ta oshpaz yollasa, bu hech narsani o‘zgartirmaydi — muammo baribir kassada qoladi. Avval aynan Bottleneck’ni (bu holda — qo‘shimcha kassa ochish yoki tezroq to‘lov tizimi joriy qilish) hal qilish kerak."
+      ]
+    },
+    {
+      "heading": "Critical Path Analysis (CPA) — Murakkab Loyihani Tezlashtirish",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Critical Path Analysis — murakkab loyihani (masalan, yangi filial ochish yoki yangi mahsulot ishlab chiqarish) eng qisqa muddatda tugatish uchun vazifalar ketma-ketligini rejalashtirish usuli.",
+        "Qanday ishlaydi? Loyihadagi barcha vazifalar ikki toifaga bo‘linadi: Critical Path (Kritik yo‘l) dagi vazifalar — ular ketma-ket, bir-biriga bog‘liq bo‘lib, ulardan birortasi 1 kunga kechiksa, butun loyiha 1 kunga kechikadi (Zero Float — \"bo‘sh vaqt\" yo‘q). Boshqa vazifalar esa bir-biriga bog‘liq bo‘lmagani uchun parallel (bir vaqtda) bajarilishi mumkin.",
+        "Hayotiy misol: Masalan, tasavvur qiling, yangi filial ochish uchun \"ta'mirlash ishlari\" va \"uskunalarni sotib olish\" ketma-ket emas, balki bir vaqtning o‘zida (parallel) bajarilishi mumkin — bu loyihani ancha tezlashtiradi. Lekin \"ijara shartnomasini imzolash\" dan keyin \"ta'mirlashni boshlash\" kelishi shart — bu ikkisi Critical Path’ning bir qismi.",
+        "Nega muhim? Vazifalarni parallel bajarish: loyihani tezlashtirish uchun bir-biriga bog‘liq bo‘lmagan ishlarni navbatma-navbat emas, bir vaqtning o‘zida bajarish kerak. Critical Path’dagi vazifalarga esa alohida e'tibor va qo‘shimcha resurs ajratish — loyihani muddatidan oldin tugatishning asosiy kaliti."
+      ]
+    },
+    {
+      "heading": "Real Kompaniya Tahlili: Oqtepa Lavash Zanjirini Qayta Qurish",
+      "paragraphs": [
+        "Masalan, tasavvur qiling, Oqtepa Lavash filiali o‘z Bottleneck muammosini (sekin kassa) aniqlagandan so‘ng, uni ikki yo‘l bilan hal qiladi: birinchisi — qo‘shimcha kassa ochib, Capacity Utilisation’ni kassa darajasida oshirish; ikkinchisi — oldindan Telegram bot orqali buyurtma va to‘lovni qabul qilish, shunda mijoz filialga kelganda faqat tayyor buyurtmasini olib ketadi, kassada umuman vaqt yo‘qotmaydi. Ikkinchi yechim ayniqsa samarali, chunki u Bottleneck’ning o‘zini — kassadagi vaqt sarfini — butunlay yo‘q qiladi, shunchaki uni tezlashtirish o‘rniga."
+      ]
+    },
+    {
+      "heading": "Qisqacha Taqqoslash",
       "table": {
         "headers": ["Usul Nomi", "Qanday Ishlaydi?", "Real Misol", "Ustunligi va Kamchiligi"],
         "rows": [
