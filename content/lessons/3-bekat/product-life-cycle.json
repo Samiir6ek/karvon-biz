@@ -2,15 +2,60 @@
   "lessonId": "3.5",
   "hook": [
     "2010-yillarning boshida Nokia dunyodagi eng kuchli telefon brendi edi. Lekin kompaniya o‘zining tugmali telefonlari abadiy sotiladi deb o‘yladi va sensorli ekranlarga o‘z vaqtida o‘tmadi — natijada bir necha yil ichida bozordan yo‘qolib ketdi.",
-    "Endi Telegram'ga qarang: u oddiy bepul messenjer sifatida boshlandi. Foydalanuvchilar soni yuz millionlarga yetib, bozor to‘yingach (Maturity), Telegram to‘xtab qolmadi — u Telegram Stories, Telegram Premium, Telegram Stars va mini-ilovalarni ishga tushirib, o‘z hayot sikliga yangi nafas berdi.",
-    "Xuddi shunday, O‘zbekistonning Artel Electronics kompaniyasi ham bitta mahsulotga bog‘lanib qolmasdan, 33 xil toifadagi maishiy texnika (Shivaki, Avalon, Royal brendlari) ishlab chiqarib, mahsulotlarni Qozog‘iston va qo‘shni mamlakatlar bozorlariga mahalliy sharoitga moslashtirib eksport qilmoqda."
+    "Endi Telegram'ga qarang: u oddiy bepul messenjer sifatida boshlandi. Foydalanuvchilar soni yuz millionlarga yetib, bozor to‘yingach, Telegram to‘xtab qolmadi — u Telegram Stories, Telegram Premium, Telegram Stars va mini-ilovalarni ishga tushirib, o‘z hayot sikliga yangi nafas berdi."
   ],
   "sections": [
     {
-      "heading": "Mahsulotlar Portfelini Boshqarish: BCG Matrix",
+      "heading": "Muammo va Kontekst",
       "paragraphs": [
-        "Katta kompaniyalar o‘z mahsulotlarini Boston Konsalting Guruhi (BCG Matrix) bo‘yicha 4 katakka ajratadi:"
-      ],
+        "Har bir mahsulot — xuddi tirik organizm kabi — tug‘iladi, o‘sadi, yetuklikka yetadi va oxir-oqibat eskiradi. Nokia’ning xatosi shunda ediki, kompaniya o‘z mahsulotining hayot siklini tushunmadi va \"yetuklik\" bosqichida o‘zini abadiy xavfsiz his qildi. Telegram esa aynan shu bosqichda yangi xususiyatlar qo‘shib, o‘z hayot siklini qayta boshladi.",
+        "Bugun biz Product Life Cycle (Mahsulot Hayot Sikli) ning to‘rt bosqichini, kompaniyalar bir nechta mahsulotni qanday boshqarishini (BCG Matrix) va yangi bozorlarga chiqishda mahsulotni moslashtirish san'atini o‘rganamiz."
+      ]
+    },
+    {
+      "heading": "Product Life Cycle (PLC) — To‘rt Bosqichli Hayot Yo‘li",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Product Life Cycle — har bir mahsulot bozorga chiqqandan to bozordan butunlay chiqib ketgunga qadar bosib o‘tadigan to‘rtta tabiiy bosqich: Introduction (Kirish), Growth (O‘sish), Maturity (Yetuklik) va Decline (Pasayish).",
+        "Qanday ishlaydi? Introduction bosqichida mahsulot yangi chiqqan, savdo past, marketing xarajatlari esa yuqori (odamlarga mahsulot haqida \"tanishtirish\" kerak). Growth bosqichida mahsulot tanila boshlaydi, savdo tez o‘sadi, raqobatchilar ham paydo bo‘la boshlaydi. Maturity bosqichida savdo o‘sishi sekinlashadi, bozor \"to‘yinadi\" — deyarli hamma mahsulotni biladi yoki ishlatadi. Decline bosqichida savdo pasaya boshlaydi — odatda yangi texnologiya yoki raqobatchi mahsulot paydo bo‘lgani uchun.",
+        "Hayotiy misol: Nokia’ning tugmali telefonlari 1990–2000-yillarda Introduction va Growth bosqichlarini bosib o‘tdi, 2000-yillar o‘rtasida Maturity’ga yetdi (deyarli har bir uzbekistonlik oilada Nokia telefoni bor edi), lekin 2007-yildan keyin smartfonlar paydo bo‘lgach, tez Decline bosqichiga tushib ketdi.",
+        "Nega muhim? Eng ko‘p adashiladigan joy — Maturity bosqichini \"abadiy xavfsizlik\" deb tushunish. Aslida Maturity — Decline’ga eng yaqin bosqich, va aynan shu paytda kompaniya eng ehtiyotkor bo‘lishi kerak."
+      ]
+    },
+    {
+      "heading": "Extension Strategies — Pasayishning Oldini Olish",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Extension Strategies — mahsulot Maturity bosqichida pasayishga o‘tmasligi uchun qo‘llaniladigan choralar, ya'ni mahsulotning hayot siklini sun'iy ravishda uzaytirish.",
+        "Qanday ishlaydi? Bir necha yo‘l mavjud: yangi bozorlarga (masalan, boshqa davlatlarga yoki yangi mijoz segmentiga) kirish; mahsulot dizayni yoki qadog‘ini yangilash; mahsulotga yangi qo‘llanish usulini taklif qilish; yoki narxni o‘zgartirish (chegirma yoki premium versiya chiqarish).",
+        "Hayotiy misol: Telegram’ning Stories, Premium va Stars funksiyalarini qo‘shishi — aynan Extension Strategy namunasi. Mahsulotning asosiy o‘zagi (xabar almashish) o‘zgarmadi, lekin unga yangi qatlamlar qo‘shilib, foydalanuvchilar uchun yangi sabablar yaratildi, bu esa hayot siklini qayta \"Growth\" bosqichiga olib chiqdi.",
+        "Nega muhim? Extension Strategy’siz kompaniya Maturity’dan to‘g‘ridan-to‘g‘ri Decline’ga o‘tib ketishi muqarrar — chunki hech bir mahsulot abadiy yangi bo‘lib qolmaydi."
+      ]
+    },
+    {
+      "heading": "BCG Matrix — Mahsulotlar Portfelini Boshqarish",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Katta kompaniyalar bitta mahsulotga emas, ko‘plab mahsulotga ega bo‘ladi — BCG Matrix (Boston Konsalting Guruhi matritsasi) ularni bozor o‘sishi va bozor ulushiga qarab 4 katakka ajratish vositasi.",
+        "Qanday ishlaydi? Stars (Yulduzlar) — yuqori o‘sish, yuqori ulush, katta investitsiya talab qiladi, lekin kelajak yetakchisi. Cash Cows (Sog‘in Sigirlar) — past o‘sish, yuqori ulush, bozori allaqachon shakllangan, barqaror va katta naqd pul keltiradi — bu pulga Yulduzlar moliyalashtiriladi. Question Marks (Muammoli Bolalar) — yuqori o‘sish, past ulush, tez o‘sayotgan bozorda hali ulushi kichik loyihalar. Dogs (Itlar) — past o‘sish, past ulush, na o‘sish bor, na foyda.",
+        "Hayotiy misol: Korzinka’ning asosiy, o‘rnashgan supermarketlari — Cash Cow (barqaror, katta pul keltiradi, lekin tez o‘smaydi). Yangi, tez rivojlanayotgan xizmat yoki ilova (masalan, Uzum Nasiya kabi yangi moliyaviy xizmat) — Star (katta investitsiya talab qiladi, lekin tez o‘sadi va kelajakda katta ulush olishi mumkin).",
+        "Nega muhim? Bugungi foydani ertangi yulduzlarga tiking: barqaror mahsulotlardan (Cash Cows) kelgan pulni yeb tugatmasdan, uni yangi o‘sayotgan loyihalarga (Stars) investitsiya qilish — yaxshi boshqariladigan kompaniyaning asosiy belgisi."
+      ]
+    },
+    {
+      "heading": "Standardisation vs. Glocalisation — Yangi Bozorga Chiqish",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Kompaniya yangi davlatga chiqqanda ikkita yo‘lni tanlashi mumkin: Standardisation (Standartlashtirish) — hamma davlatda bir xil mahsulot sotish. Glocalisation (Glokallashuv — Global + Local) — global brend kuchini saqlagan holda mahsulotni mahalliy madaniyat va talabga moslashtirish.",
+        "Qanday ishlaydi? Standartlashtirish zavod xarajatlarini arzonlashtiradi (bir xil mahsulotni katta hajmda ishlab chiqarish), lekin mahalliy ehtiyojlarga javob bermasligi mumkin. Glokallashuv esa mahalliy mijozga yaqinroq bo‘ladi, lekin qo‘shimcha moslashtirish xarajatlarini talab qiladi.",
+        "Hayotiy misol: iPhone Toshkentda ham, Tokioda ham bir xil — bu Standardisation. McDonald's esa Hindistonda mol go‘shtisiz menyu chiqaradi (diniy sabablarga ko‘ra) — bu Glocalisation. Artel Electronics ham eksport bozorlariga (Qozog‘iston va qo‘shni mamlakatlar) mahsulotlarini jo‘natganda, u yerdagi iqlim va kuchlanish standartlariga mos texnika ishlab chiqarib, Glocalisation strategiyasini qo‘llaydi.",
+        "Nega muhim? Yangi bozorga chiqayotganda mahalliy xaridorning tili, odati va to‘lov qobiliyatini hurmat qilmasdan Standardisation’ga tayanish — mahsulotning o‘sha bozorda mutlaqo rad etilishiga olib kelishi mumkin."
+      ]
+    },
+    {
+      "heading": "Real Kompaniya Tahlili: Artel’ning Portfel Strategiyasi",
+      "paragraphs": [
+        "O‘zbekistonning Artel Electronics kompaniyasi bitta mahsulotga bog‘lanib qolmasdan, 33 xil toifadagi maishiy texnika (Shivaki, Avalon, Royal brendlari) ishlab chiqaradi — bu BCG Matrix mantig‘ining amaliy namunasi: kompaniyaning ba'zi mahsulotlari (masalan, eng mashhur, uzoq vaqtdan beri sotiladigan texnika turlari) Cash Cow vazifasini bajarsa, yangi texnologik yo‘nalishlar Star yoki Question Mark bosqichida bo‘lishi mumkin. Shu bilan birga, Artel’ning Qozog‘iston va qo‘shni mamlakatlar bozorlariga mahalliy sharoitga moslashtirib eksport qilishi — Glocalisation strategiyasining real amaliyoti."
+      ]
+    },
+    {
+      "heading": "Qisqacha Taqqoslash",
       "table": {
         "headers": ["Katak Nomi", "Bozor O‘sishi / Ulushi", "Strategiya va Misol"],
         "rows": [
@@ -20,13 +65,6 @@
           ["Itlar (Dogs)", "Past o‘sish / Past ulush", "Na o‘sish bor, na foyda — ortiqcha xarajat bo‘lmasligi uchun ishlab chiqarishdan olinadi."]
         ]
       }
-    },
-    {
-      "heading": "Yangi Davlatlarga Chiqish: Standartlashtirish vs. Glokallashuv",
-      "paragraphs": [
-        "Standartlashtirish (Standardisation): hamma davlatda bir xil mahsulot sotish (masalan, iPhone Toshkentda ham, Tokioda ham bir xil) — zavod xarajatlari arzon bo‘ladi.",
-        "Glokallashuv (Glocalisation — Global + Local): global brend kuchini saqlagan holda mahsulotni mahalliy madaniyat va talabga moslashtirish (masalan, McDonald's Hindistonda mol go‘shtisiz menyu chiqarishi yoki Artel'ning eksport bozorlariga mos iqlim va kuchlanish standartlarida texnika ishlab chiqarishi)."
-      ]
     }
   ],
   "sandbox": { "type": "bcg-matrix" },

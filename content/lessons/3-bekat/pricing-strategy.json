@@ -2,20 +2,66 @@
   "lessonId": "3.2",
   "hook": [
     "Yomg‘ir yog‘ayotgan kechqurun soat 19:00 da Yandex Go ilovasini oching: ertalab 15 000 so‘m bo‘lgan yo‘l haqi birdan 32 000 so‘m bo‘lib qolgan. Mashina o‘sha-o‘sha, benzin narxi o‘zgarmagan, lekin narx 2 barobar oshgan.",
-    "Endi Payme'ga qarang: oddiy foydalanuvchi uchun ko‘p funksiyalar bepul, lekin oyiga ko‘p pul o‘tkazadigan faol mijozlar uchun pullik Payme Plus obunasi bor — va odamlar komissiyadan tejash uchun unga o‘z xohishi bilan pul to‘laydi.",
     "Yangi tadbirkorlar narxni \"Tannarxim 10 000 so‘m, ustiga 20% qo‘yib 12 000 so‘m qilaman\" (Cost-Plus Pricing) deb eng sodda usulda qo‘yadi. Kuchli kompaniyalar esa mijozning miyasidagi qiymatga qarab narx belgilaydi."
   ],
   "sections": [
     {
-      "heading": "STP Strategiyasi: Bozorni Zabt Etishning 3 Qadami",
+      "heading": "Muammo va Kontekst",
       "paragraphs": [
-        "1. Segmentation (Bo‘lish): bozorning hammasini emas, yosh, daromad va odatga qarab guruhlarga ajratish.",
-        "2. Targeting (Tanlash): eng foydali 1-2 guruhni asosiy nishon qilib olish.",
-        "3. Positioning (O‘rin egallash): mijoz ongida aniq qiyofa yaratish — \"Eng arzon\" yoki \"Eng tezkor/premium\"."
+        "Narx — bu shunchaki \"tannarx + foyda\" emas. Narx — kompaniyaning mijoz ongida qanday brend sifatida ko‘rinishini belgilaydigan eng kuchli qurollardan biri. Ikki xil kompaniya aynan bir xil mahsulotni sotib, biri \"eng arzon\" sifatida, ikkinchisi \"eng premium\" sifatida tanilishi mumkin — va ikkalasi ham muvaffaqiyatli bo‘lishi mumkin, chunki ular turli mijoz guruhiga mo‘ljallangan.",
+        "Bugun biz avval bozorni to‘g‘ri bo‘lish va unda o‘rin egallash san'atini (STP), so‘ngra narx belgilashning besh xil strategiyasini chuqur o‘rganamiz — shunda nega bir xizmat kuniga ikki marta narxini o‘zgartirsa, boshqasi yiliga bir marta ham o‘zgartirmasligini tushunasiz."
       ]
     },
     {
-      "heading": "Biznesdagi 5 Ta Kuchli Narx Strategiyasi",
+      "heading": "Segmentation — Bozorni Bo‘laklarga Ajratish",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Segmentation — bozordagi barcha odamlarni bitta katta \"hamma\" guruhi deb emas, balki yosh, daromad, joylashuv va odatlarga qarab kichikroq, o‘xshash ehtiyojli guruhlarga ajratish jarayoni.",
+        "Qanday ishlaydi? Har bir segment o‘ziga xos ehtiyoj va to‘lov qobiliyatiga ega. Masalan, \"taksi xizmatidan foydalanuvchilar\" degan bitta katta guruh o‘rniga, \"ishga shoshilayotgan ofis xodimlari\", \"tungi klubdan qaytayotgan yoshlar\" va \"narx uchun kutishga tayyor talabalar\" kabi aniqroq guruhlarga bo‘lish mumkin.",
+        "Hayotiy misol: Masalan, tasavvur qiling, taksi xizmati o‘z mijozlarini \"tezlik muhim bo‘lgan biznes mijozlar\" va \"narx muhim bo‘lgan oddiy mijozlar\" deb ikkiga ajratadi — birinchisiga tezroq, qulayroq avtomobil xizmatini qimmatroq narxda, ikkinchisiga esa standart, arzonroq xizmatni taklif qiladi.",
+        "Nega muhim? Segmentatsiyasiz kompaniya \"hammaga\" moslashishga urinib, aslida hech kimga to‘liq mos kelmaydigan o‘rtamiyona mahsulot yaratib qo‘yadi."
+      ]
+    },
+    {
+      "heading": "Targeting — Eng Foydali Guruhni Tanlash",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Targeting — segmentlarga bo‘lingan bozordan eng foydali, kompaniyaning kuchli tomonlariga eng mos keladigan 1–2 guruhni asosiy nishon qilib tanlash.",
+        "Qanday ishlaydi? Barcha segmentlarga bir vaqtda xizmat ko‘rsatishga urinish resurslarni tarqatib yuboradi. Kompaniya o‘zining eng katta ustunligi (narx, tezlik, sifat yoki qulaylik) qaysi segmentga eng mos kelishini tahlil qilib, o‘sha segmentga butun kuchini qaratadi.",
+        "Hayotiy misol: Masalan, tasavvur qiling, yangi onlayn o‘quv kursi kompaniyasi \"barcha yoshdagilar\" o‘rniga, aynan \"maktab bitiruvchilari, IELTS/SAT tayyorlanayotganlar\" segmentini tanlaydi — chunki bu guruh aniq muammoga ega va pul to‘lashga tayyor.",
+        "Nega muhim? To‘g‘ri tanlangan tor segment, noaniq \"hamma\" segmentiga qaraganda ko‘proq sodiq mijoz va yuqoriroq konversiya beradi."
+      ]
+    },
+    {
+      "heading": "Positioning — Mijoz Ongida Aniq O‘rin Egallash",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Positioning — mijoz miyasida kompaniya yoki mahsulot haqida aniq, boshqalardan farqli qiyofa yaratish: masalan, \"eng arzon\" yoki \"eng tezkor/premium\".",
+        "Qanday ishlaydi / Perceptual Map: Kompaniyalar ko‘pincha Perceptual Map (Idrok Xaritasi) deb ataladigan vositadan foydalanadi — raqobatchilarni ikki o‘q (masalan, Narx va Sifat) bo‘yicha joylashtirib, bozordagi hali egallanmagan bo‘sh o‘rinni (Market Gap) topadi.",
+        "Hayotiy misol: Agar bozorda \"arzon va past sifat\" hamda \"qimmat va yuqori sifat\" xizmatlar ko‘p bo‘lsa-yu, \"o‘rtacha narx, lekin yuqori sifat\" bo‘sh qolgan bo‘lsa — bu aynan Market Gap, va yangi kompaniya aynan shu bo‘shliqqa Positioning qilishi mumkin.",
+        "Nega muhim? Noaniq positioning — mijoz sizni nima uchun eslab qolishini bilmay qoladi. Aniq pozitsiya — kompaniyaning barcha marketing va narx qarorlarining asosiy yo‘l-yo‘rig‘iga aylanadi."
+      ]
+    },
+    {
+      "heading": "Value-Based Pricing va Dynamic Pricing — Ikki Zamonaviy Strategiya",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Value-Based Pricing — tannarxga emas, mijozga keltiradigan foyda va qulaylikka qarab narx qo‘yish. Dynamic Pricing — talab va taklifga qarab narxni real vaqt rejimida o‘zgartirish.",
+        "Qanday ishlaydi? Value-Based Pricing’da kompaniya o‘zidan \"bu mijozga qancha qiymat beryapman\" deb so‘raydi, \"bu menga qancha tushdi\" deb emas — bu Payme Plus yoki Apple kabi aniq ustunlikka (USP) ega mahsulotlar uchun ishlaydi. Dynamic Pricing’da esa narx algoritm orqali talab yuqori bo‘lgan paytda (masalan, yomg‘ir yoki bayram kuni) avtomatik oshadi, talab past bo‘lganda tushadi.",
+        "Hayotiy misol (UZS raqamlari bilan): Yandex Go’da kunduzi 15 000 so‘m turgan yo‘l, yomg‘ir paytida talab keskin oshgani sababli 32 000 so‘mga ko‘tariladi — bu Dynamic Pricing. Payme Plus esa oddiy foydalanuvchiga ko‘p funksiyani bepul beradi, lekin faol tranzaksiya qiluvchilarga qulaylik va qo‘shimcha imkoniyatlar evaziga pullik obuna taklif qiladi — bu Value-Based Pricing.",
+        "Nega muhim? Tannarx mijozni qiziqtirmaydi: xaridor sizning xarajatingizga emas, o‘zi oladigan foyda va qulaylikka qarab pul to‘laydi. Narxni faqat tannarxga qarab belgilash — ko‘p hollarda mijoz to‘lashga tayyor bo‘lgan pulning katta qismini \"stolda qoldirib ketish\" demakdir."
+      ]
+    },
+    {
+      "heading": "Penetration, Skimming va Cost-Plus — Qolgan Uch Strategiya",
+      "paragraphs": [
+        "Agar bozorga yangi kirsangiz, Penetration Pricing (Bozorga Kirish Narxi) — mijoz yig‘ish uchun boshida juda arzon narx qo‘yish strategiyasini ko‘rib chiqing (masalan, Uzum Market’ning dastlabki raqobatchilar bilan kurashish strategiyasi). Agar sizda bozorda hali o‘xshashi yo‘q innovatsion mahsulot bo‘lsa, Price Skimming (Qaymog‘ini Olish) — boshida eng yuqori narx qo‘yib, keyinchalik asta-sekin arzonlashtirish strategiyasi mos keladi (masalan, har yangi iPhone chiqqanda). Eng sodda yo‘l — Cost-Plus Pricing (Tannarx + Ustama): tannarxga ma'lum foiz ustama qo‘shish; bu hisoblash oson, lekin agar mijoz ko‘proq to‘lashga tayyor bo‘lsa, kompaniya imkoniyatni boy beradi."
+      ]
+    },
+    {
+      "heading": "Real Kompaniya Tahlili: Murad Buildings va STP",
+      "paragraphs": [
+        "Masalan, tasavvur qiling, ko‘chmas mulk ishlab chiqaruvchisi (Murad Buildings kabi) butun shahar aholisiga emas, balki aniq segmentlarga — \"yosh oilalar uchun qulay 2-xonali kvartiralar\" va \"yuqori daromadli mijozlar uchun premium penthouse\" segmentlariga — alohida loyihalar taklif qilishi mumkin. Birinchi segment uchun narx ko‘proq Cost-Plus’ga yaqin (raqobat yuqori, narxga sezgir mijozlar), ikkinchi segment uchun esa Value-Based Pricing qo‘llanadi (noyob joylashuv, ko‘rinish va maqom uchun qo‘shimcha to‘lov)."
+      ]
+    },
+    {
+      "heading": "Qisqacha Taqqoslash",
       "table": {
         "headers": ["Narx Strategiyasi", "Qanday Ishlaydi?", "Real Misol", "Qachon Qo‘llanadi?"],
         "rows": [

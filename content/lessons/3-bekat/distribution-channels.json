@@ -1,21 +1,70 @@
 {
   "lessonId": "3.3",
   "hook": [
-    "2022-yilda Uzum Market ishga tushganda O‘zbekistonda onlayn savdo ulushi 2% ga ham yetmasdi — ko‘pchilik internetdan tovar buyurtma berishga ishonmasdi. Uzum faqat internetda reklama berib o‘tirmadi: u mahallalarda yuzlab buyurtma topshirish punktlari (PVZ) ochdi va o‘sha punktlarning o‘zida odamlarga bepul Uzum Bank kartalarini tarqatdi. Odamlar ko‘chada binafsharang nuqtalarni ko‘rib, avval ishonch hosil qildi, keyin esa ilovadan foydalanishni boshladi.",
-    "Endi yosh tadbirkorlarning eng katta xatosiga qarang: ular mahsulot yaratadi-da, darhol 15 million so‘mga alohida veb-sayt yasaydi, keyin esa saytga hech kim kirmaydi. O‘zbekistonda 27 milliondan ortiq odam har kuni Telegram va Uzum Market ichida o‘tiribdi. Birinchi 100 ta mijozni noldan saytga olib kelish o‘rniga, mijozlar allaqachon turgan joyga borish kerak."
+    "2022-yilda Uzum Market ishga tushganda O‘zbekistonda onlayn savdo ulushi 2% ga ham yetmasdi — ko‘pchilik internetdan tovar buyurtma berishga ishonmasdi. Uzum faqat internetda reklama berib o‘tirmadi: u mahallalarda yuzlab buyurtma topshirish punktlari (PVZ) ochdi va o‘sha punktlarning o‘zida odamlarga bepul Uzum Bank kartalarini tarqatdi.",
+    "Endi yosh tadbirkorlarning eng katta xatosiga qarang: ular mahsulot yaratadi-da, darhol 15 million so‘mga alohida veb-sayt yasaydi, keyin esa saytga hech kim kirmaydi. O‘zbekistonda 27 milliondan ortiq odam har kuni Telegram va Uzum Market ichida o‘tiribdi."
   ],
   "sections": [
     {
-      "heading": "Y Combinator Qoidasi: \"Masshtablanmaydigan Ishlarni Qiling\"",
+      "heading": "Muammo va Kontekst",
       "paragraphs": [
-        "Y Combinator asoschisi Pol Grem shunday deydi: \"Startaplar o‘z-o‘zidan uchib ketmaydi — ularni boshida qo‘lda itarib yurgizish kerak.\"",
-        "1. Qo‘lda shaxsiy sotuv: birinchi 20 ta mijozga shaxsan yozing, qo‘ng‘iroq qiling va mahsulotingizni o‘zingiz yetkazib bering (shunda ularning haqiqiy fikrini eshitasiz).",
-        "2. Tayyor oqimga ulanish: o‘zingiz yangi kanal ochish o‘rniga, maqsadli auditoriyangiz yig‘ilgan Telegram kanallar, Uzum Market yoki mahalliy do‘konlar peshtaxtasiga chiqing.",
-        "3. Bitta kanalga fokus: bir vaqtning o‘zida ham Instagram, ham TikTok, ham YouTube, ham sayt yuritishga urinmang — eng yaxshi ishlayotgan 1 ta kanalni mukammal qiling."
+        "Ajoyib mahsulot yaratish — muvaffaqiyatning faqat yarmi. Ikkinchi yarmi — o‘sha mahsulotni to‘g‘ri \"quvur\" (Distribution Channel) orqali mijozga yetkazish. Ko‘pchilik yangi tadbirkor eng qimmat va murakkab kanalni (masalan, o‘z veb-saytini ishlab chiqish) birinchi qadam deb o‘ylaydi, holbuki mijozlar allaqachon boshqa joyda — Telegram, Uzum Market yoki mahalliy do‘konlarda — to‘plangan.",
+        "Bugun biz birinchi 100 ta to‘lovchi mijozni qanday topish, va O‘zbekiston bozorida mavjud uchta asosiy sotuv kanalini — har birining narxi va foydasini — chuqur o‘rganamiz."
       ]
     },
     {
-      "heading": "O‘zbekistondagi 3 Asosiy Sotuv Kanali",
+      "heading": "Unscalable Early Sales — Masshtablanmaydigan Ishlarni Qiling",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Y Combinator asoschisi Pol Grem taklif qilgan tushuncha: startaplar o‘z-o‘zidan uchib ketmaydi — ularni boshida qo‘lda itarib yurgizish kerak. Bu — birinchi mijozlarni jalb qilish uchun avtomatlashtirilmagan, \"masshtablanmaydigan\" (keyinchalik 1000 mijozga qo‘llab bo‘lmaydigan), lekin birinchi 10–20 mijoz uchun juda samarali usullar.",
+        "Qanday ishlaydi? Uch asosiy yondashuv bor: birinchisi — qo‘lda shaxsiy sotuv: birinchi 20 ta mijozga shaxsan yozish, qo‘ng‘iroq qilish va mahsulotni o‘zingiz yetkazib berish (shunda ularning haqiqiy fikrini eshitasiz); ikkinchisi — tayyor oqimga ulanish: o‘zingiz yangi kanal ochish o‘rniga, maqsadli auditoriyangiz yig‘ilgan Telegram kanallar yoki mahalliy do‘konlar peshtaxtasiga chiqish; uchinchisi — bitta kanalga fokus: bir vaqtning o‘zida ko‘plab kanal (Instagram, TikTok, sayt) yuritishga urinmasdan, eng yaxshi ishlayotgan birini mukammal qilish.",
+        "Hayotiy misol: Masalan, tasavvur qiling, yangi qandolatxona (1.1-darsdagi misolimiz) birinchi 20 ta mijozini topish uchun qimmat reklama o‘rniga, egasi shaxsan qo‘shnilariga va mahalliy ota-onalar Telegram guruhiga xabar yozib, buyurtmalarni o‘zi yetkazib beradi — shu orqali u mijozlarning haqiqiy fikrini birinchi qo‘ldan eshitadi.",
+        "Nega muhim? Avtomatlashtirishdan oldin mijozlar bilan yuzma-yuz gaplashib, mahsulotni mukammallashtirish — keyinchalik katta miqyosda xato qilishning oldini oladi."
+      ]
+    },
+    {
+      "heading": "To‘g‘ridan-to‘g‘ri (Direct) Kanal",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Direct (Zero-Level) Channel — ishlab chiqaruvchidan to‘g‘ridan-to‘g‘ri, hech qanday vositachisiz, mijozga sotish: masalan, o‘z Telegram kanalingiz orqali sotuv.",
+        "Qanday ishlaydi? Hech qanday vositachi bo‘lmagani uchun, sotuvdan tushgan 100% foyda to‘liq sizda qoladi. Lekin bu qulaylik narxi bor — mijozni topish, unga ishonch uyg‘otish va yetkazib berish — barchasi sizning zimmangizda.",
+        "Hayotiy misol (UZS raqamlari bilan): Agar mahsulot 50 000 so‘mga sotilsa va unga 20 000 so‘m xomashyo ketsa, Direct kanal orqali siz 30 000 so‘mning to‘liq hammasini saqlab qolasiz — hech kimga komissiya to‘lamaysiz.",
+        "Nega muhim? Bu kanalning asosiy xavfi — mijozni o‘zingiz topishingiz kerak, bu esa boshida juda sekin va mehnat talab qiladigan jarayon bo‘lishi mumkin."
+      ]
+    },
+    {
+      "heading": "Marketpleys (One-Level / Two-Level) Kanal",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Marketplace Channel — mahsulotingizni Uzum Market kabi platforma orqali sotish, bunda platforma sizning o‘rningizga millionlab tayyor xaridorga ega bo‘ladi.",
+        "Qanday ishlaydi? Siz mahsulotni platformaga joylaysiz, platforma uni o‘z xaridorlariga ko‘rsatadi va har bir sotuvdan 10%–25% komissiya oladi. Bu — 1.2-darsda o‘rganilgan Marketplace biznes modelining aynan o‘zi, faqat endi siz platforma emas, platformadan foydalanuvchi sotuvchi tomondasiz.",
+        "Hayotiy misol (UZS raqamlari bilan): Xuddi yuqoridagi 50 000 so‘mlik mahsulot Uzum Market orqali sotilsa va komissiya 15% bo‘lsa, siz 50 000 × 0.15 = 7 500 so‘m komissiya to‘laysiz, qolgan 42 500 so‘mdan xomashyo (20 000 so‘m) ayirilib, 22 500 so‘m sof foyda qoladi — Direct kanaldagi 30 000 so‘mdan kamroq, lekin ancha ko‘proq mijozga ko‘rinasiz.",
+        "Nega muhim? Marketpleys tayyor millionlab xaridor beradi, lekin komissiya narx belgilashda hisobga olinishi shart — aks holda kutilmagan past marja bilan qolib ketasiz."
+      ]
+    },
+    {
+      "heading": "Chakana Do‘konlar (Retail) Kanali",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Retail Channel — mahsulot zavoddan ulgurji distribyutor orqali chakana do‘konlarga, undan esa oxirgi mijozga yetib boradigan an'anaviy, uzun zanjir.",
+        "Qanday ishlaydi? Bu zanjir katta hajmda mahsulotni keng hududga (butun shahar yoki mamlakat bo‘ylab) tarqatish imkonini beradi, lekin har bir bosqich (ulgurji, do‘kon) o‘z ustamasini qo‘shadi va to‘lov ko‘pincha Nasiya (kechiktirilgan to‘lov) asosida bo‘ladi.",
+        "Hayotiy misol: Masalan, tasavvur qiling, mahalliy ishlab chiqaruvchi non mahsulotlarini to‘g‘ridan-to‘g‘ri har bir uyga emas, balki ulgurji bazaga, u orqali esa yuzlab mahallaviy do‘konlarga yetkazadi — har bir do‘kon o‘z navbatida kichik ustama qo‘yib, oxirgi xaridorga sotadi.",
+        "Nega muhim? Bu kanal katta hajmda tarqatish imkonini bersa-da, pul kechikib qaytadi (Nasiya) va har bir bosqichdagi ustama yakuniy narxni oshiradi, bu esa Elastic (PED yuqori) mahsulotlar uchun xavfli bo‘lishi mumkin."
+      ]
+    },
+    {
+      "heading": "Omnichannel Distribution — Hamma Kanalni Birlashtirish",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Omnichannel Distribution — mijozga ham oflayn do‘kon, ham mobil ilova, ham Telegram bot orqali uzluksiz, yagona xarid tajribasini taqdim etish.",
+        "Qanday ishlaydi? Mijoz qaysi kanal orqali murojaat qilishidan qat'i nazar (sayt, ilova, jismoniy do‘kon), u bir xil narx, bir xil mahsulot assortimenti va bir xil sodiqlik dasturidan foydalana oladi.",
+        "Hayotiy misol: Korzinka va Uzum kabi kompaniyalar mijozga ham jismoniy do‘konda, ham mobil ilovada, ham Telegram orqali xarid qilish imkonini beradi — mijoz qayerda qulay bo‘lsa, o‘sha yerdan foydalanadi, lekin tajriba bir xil sifatli bo‘lishi kerak.",
+        "Nega muhim? Faqat bitta kanalga tayangan kompaniya o‘z mijozlarining katta qismini yo‘qotishi mumkin — chunki turli mijoz turli kanalni afzal ko‘radi."
+      ]
+    },
+    {
+      "heading": "Real Kompaniya Tahlili: Uzum Market’ning Oflayn Strategiyasi",
+      "paragraphs": [
+        "Uzum Market’ning eng aqlli yechimi shundaki, u faqat raqamli reklamaga tayanib qolmadi — u o‘zining onlayn platformasini jismoniy dunyo bilan birlashtirdi. Mahallalardagi yuzlab buyurtma topshirish punktlari (PVZ) — bu aslida Omnichannel yondashuvning amaliy namunasi: mijoz onlayn buyurtma beradi (raqamli kanal), lekin tovarni o‘ziga yaqin, tanish joydan oladi (jismoniy kanal). Bu ikki dunyoni birlashtirish — internetdan xarid qilishga hali to‘liq ishonmagan O‘zbekiston bozorida ishonchni tezda qozonishning kaliti bo‘ldi."
+      ]
+    },
+    {
+      "heading": "Qisqacha Taqqoslash",
       "table": {
         "headers": ["Kanal", "Qanday Ishlaydi?", "Ustunligi", "Kamchiligi"],
         "rows": [

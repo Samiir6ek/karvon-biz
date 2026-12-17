@@ -2,18 +2,69 @@
   "lessonId": "3.4",
   "hook": [
     "Tasavvur qiling, bir startap Instagram va Telegram blogerlariga 100 million so‘m to‘lab katta reklama berdi. Reklama zo‘r ishladi: saytga 10 000 kishi kirdi va birinchi oyda 2 000 kishi mahsulotni sotib oldi.",
-    "Lekin mahsulot noqulay va sifatsiz edi. O‘sha 2 000 kishining birortasi ham ikkinchi marta qaytib kelmadi. Natijada kompaniya har bir mijozni olib kelish uchun 50 000 so‘m (CAC) sarfladi, lekin o‘sha mijozdan umri davomida atigi 30 000 so‘m (LTV) foyda ko‘rdi. Reklama qanchalik ko‘paygani sari, kompaniya shunchalik tez bankrot bo‘ldi!",
-    "Endi Payme yoki Oqtepa Lavash'ga qarang: ular bitta mijozni jalb qilish uchun reklama beradi, lekin mijoz o‘sha yilning o‘zida 15-20 marta qaytib buyurtma beradi. Shuning uchun mijozning umrboqiy qiymati (LTV) reklama xarajatidan (CAC) 4-5 barobar katta bo‘ladi."
+    "Lekin mahsulot noqulay va sifatsiz edi. O‘sha 2 000 kishining birortasi ham ikkinchi marta qaytib kelmadi. Natijada kompaniya har bir mijozni olib kelish uchun 50 000 so‘m (CAC) sarfladi, lekin o‘sha mijozdan umri davomida atigi 30 000 so‘m (LTV) foyda ko‘rdi. Reklama qanchalik ko‘paygani sari, kompaniya shunchalik tez bankrot bo‘ldi!"
   ],
   "sections": [
     {
-      "heading": "Reklama Yoqishdan Oldingi 2 Ta Majburiy Belgisi (Product-Market Fit)",
+      "heading": "Muammo va Kontekst",
       "paragraphs": [
-        "Y Combinator mutaxassislari Product-Market Fit (PMF) — ya'ni bozor sizning mahsulotingizni chinakamiga xohlashini ikkita belgi orqali aniqlaydi:",
-        "1. Mijozlarni saqlab qolish chizig‘i tekislanadi (Retention Curve): birinchi oy kelgan 100 ta mijozdan 3-oyda ham kamida 30-40 nafari faol foydalanishda davom etadi (nolga tushib ketmaydi).",
-        "2. Shon Ellis testi (The 40% Rule): mijozlardan \"Agar ertaga bizning mahsulotimiz yo‘qolib qolsa, o‘zingizni qanday his qilasiz?\" deb so‘ralganda, kamida 40% i \"Juda xafa bo‘laman\" deb javob beradi."
-      ],
-      "note": "Oltin qoida: avval Retention (mijozning qaytib kelishi), keyin Marketing (reklama). Hali PMF topmagan mahsulotga reklama berish — teshik paqirga qimmat suv quyish bilan barobar."
+        "Ko‘pchilik yosh kompaniya o‘z muammosini \"yetarlicha reklama qilmayapmiz\" deb o‘ylaydi va yana ko‘proq pul reklama sarflaydi. Lekin ko‘p hollarda haqiqiy muammo — reklamaning yetishmasligi emas, balki mahsulotning hali mijoz haqiqatan xohlaydigan darajaga yetmaganligi.",
+        "Bu holat Product-Market Fit (PMF) tushunchasi bilan izohlanadi — bozor sizning mahsulotingizni chinakamiga xohlayotganini aniqlash. Payme yoki Oqtepa Lavash’ga qarang: ular bitta mijozni jalb qilish uchun reklama beradi, lekin mijoz o‘sha yilning o‘zida 15–20 marta qaytib buyurtma beradi. Bugun biz PMF’ni qanday o‘lchash va reklamadan oldin uni qanday tekshirishni o‘rganamiz."
+      ]
+    },
+    {
+      "heading": "Customer Acquisition Cost (CAC) — Mijoz Jalb Qilish Narxi",
+      "paragraphs": [
+        "Oddiy tilda nima bu? CAC — bitta yangi mijozni jalb qilish uchun sarflangan o‘rtacha marketing va sotuv xarajati.",
+        "Qanday ishlaydi / Formula: CAC = Jami marketing va sotuv xarajati / Jalb qilingan yangi mijozlar soni. Bu raqam reklama, blogerlarga to‘lov, sotuv jamoasi oyligi kabi barcha mijoz jalb qilish bilan bog‘liq xarajatlarni o‘z ichiga oladi.",
+        "Hayotiy misol (UZS raqamlari bilan): Startap 100 000 000 so‘m reklamaga sarfladi va 2 000 ta yangi mijoz jalb qildi. CAC = 100 000 000 / 2 000 = 50 000 so‘m — har bir mijozni jalb qilish 50 000 so‘mga tushdi.",
+        "Nega muhim? CAC o‘zi yolg‘iz hech narsa demaydi — uni albatta LTV (mijozdan kelajakda keladigan foyda) bilan solishtirish kerak. Faqat CAC’ga qarab \"arzon ekan\" yoki \"qimmat ekan\" deb xulosa chiqarish xato."
+      ]
+    },
+    {
+      "heading": "Customer Lifetime Value (LTV) — Mijozning Umrboqiy Qiymati",
+      "paragraphs": [
+        "Oddiy tilda nima bu? LTV — bitta mijoz kompaniya bilan hamkorlik qilgan butun davr mobaynida keltiradigan jami sof foyda.",
+        "Qanday ishlaydi / Formula: LTV = O‘rtacha bitta xariddan keladigan foyda × Mijoz takroriy xarid qiladigan o‘rtacha marta soni. Bu raqam mijoz nafaqat bir marta, balki ko‘p marta qaytib kelganda qanchalik qimmatli ekanini ko‘rsatadi.",
+        "Hayotiy misol (UZS raqamlari bilan): Yuqoridagi muvaffaqiyatsiz startapda mijoz atigi 1 marta xarid qilib, undan 30 000 so‘m foyda olingan — demak LTV = 30 000 so‘m. Solishtirish uchun: Payme yoki Oqtepa Lavash kabi xizmatda, agar mijoz yiliga 15 marta qaytib kelib, har safar 10 000 so‘m foyda keltirsa, LTV = 10 000 × 15 = 150 000 so‘m.",
+        "Nega muhim? LTV kamida 3 × CAC bo‘lishi kerak — bu xalqaro startap va marketing standartidagi eng muhim sog‘lomlik ko‘rsatkichi. Muvaffaqiyatsiz startapda LTV (30 000) CAC’dan (50 000) past edi — bu kompaniya har bir mijozda pul yo‘qotayotganini bildiradi!"
+      ]
+    },
+    {
+      "heading": "Retention Curve — Mijozlarni Saqlab Qolish Chizig‘i",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Retention Curve — vaqt o‘tishi bilan dastlab kelgan mijozlardan qanchasi hali ham faol foydalanishda davom etayotganini ko‘rsatuvchi grafik.",
+        "Qanday ishlaydi? Agar mahsulot yaxshi bo‘lsa, chiziq boshida tez tushadi (ba'zi mijozlar sinab ko‘rib, ketadi), lekin keyin \"tekislanadi\" — ya'ni qolgan foydalanuvchilar uzoq muddat faol bo‘lib qoladi. Agar mahsulot yomon bo‘lsa, chiziq nolga qarab tushishda davom etaveradi — hamma asta-sekin ketib qoladi.",
+        "Hayotiy misol: Yaxshi Product-Market Fit’ga ega mahsulotda, birinchi oy kelgan 100 ta mijozdan 3-oyda ham kamida 30–40 nafari faol foydalanishda davom etadi (nolga tushib ketmaydi) — bu \"tekislangan\" chiziq. Yomon PMF’da esa 3-oyga kelib faol mijozlar soni 5 taga ham yetmay qolishi mumkin.",
+        "Nega muhim? Reklama berishdan oldin bu chiziqni tekshirish shart — agar u tekislanmasdan nolga qarab tushayotgan bo‘lsa, reklama orqali ko‘proq mijoz olib kelish faqat muammoni kattalashtiradi, chunki yangi kelgan mijozlar ham xuddi shunday ketib qoladi."
+      ]
+    },
+    {
+      "heading": "The Sean Ellis Test (40% Qoidasi) va North Star Metric",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Sean Ellis Test — Product-Market Fit’ni to‘g‘ridan-to‘g‘ri mijozdan so‘rab o‘lchash usuli: \"Agar ertaga bizning mahsulotimiz yo‘qolib qolsa, o‘zingizni qanday his qilasiz?\" North Star Metric esa — kompaniyaning mijozga berayotgan haqiqiy qiymatini bitta raqamda ifodalovchi asosiy ko‘rsatkich.",
+        "Qanday ishlaydi? Sean Ellis Testida agar mijozlardan kamida 40% i \"Juda xafa bo‘laman\" deb javob bersa, bu kuchli Product-Market Fit belgisi hisoblanadi. North Star Metric esa har bir kompaniya uchun turlicha bo‘ladi — u shunchaki daromad emas, balki mijoz haqiqatda qiymat olayotganini ko‘rsatadigan chuqurroq raqam.",
+        "Hayotiy misol: Airbnb uchun North Star Metric — band qilingan kechalar soni (chunki bu mijoz haqiqatda xizmatdan foydalanayotganini ko‘rsatadi, shunchaki saytga kirish emas). Payme uchun esa — oylik faol tranzaksiyalar soni (shunchaki ilova yuklab olish emas).",
+        "Nega muhim? To‘g‘ri North Star Metric tanlash jamoani haqiqiy qiymat yaratishga, Vanity Metrics’ga (2.4-darsda o‘rganilgan) emas, yo‘naltiradi."
+      ]
+    },
+    {
+      "heading": "Real Kompaniya Tahlili: Oqtepa Lavash va Payme",
+      "paragraphs": [
+        "Oqtepa Lavash va Payme kabi kompaniyalarning kuchi — ularning mahsuloti mijozni \"bir martalik\" emas, \"doimiy\" mijozga aylantira olishida. Masalan, tasavvur qiling, Oqtepa Lavash mijozi birinchi marta tasodifan sinab ko‘rgan bo‘lsa-da, ta'm va xizmat sifati uning oylik ovqatlanish odatining bir qismiga aylanadi — bu yuqori Retention va yuqori LTV degani. Shuning uchun bu kompaniyalar reklama byudjetini ko‘paytirishdan oldin, avval mahsulot va xizmat sifatiga katta e'tibor qaratgan — chunki PMF bo‘lmasdan turib qilingan reklama faqat pulni behuda sarflash bo‘lar edi."
+      ]
+    },
+    {
+      "heading": "Qisqacha Taqqoslash",
+      "table": {
+        "headers": ["Atama", "Formula / Mezon", "Sog‘lom Ko‘rsatkich"],
+        "rows": [
+          ["CAC (Customer Acquisition Cost)", "Jami marketing xarajati / Yangi mijozlar soni", "Qancha past, shuncha yaxshi (lekin LTV bilan solishtirilishi shart)"],
+          ["LTV (Customer Lifetime Value)", "O‘rtacha xariddan foyda × Takroriy xaridlar soni", "LTV ≥ 3 × CAC"],
+          ["Retention Curve", "Vaqt o‘tishi bilan faol mijozlar foizi", "3-oyda kamida 30–40% tekislanishi kerak"],
+          ["Sean Ellis Test", "\"Juda xafa bo‘laman\" deganlar foizi", "Kamida 40%"]
+        ]
+      }
     }
   ],
   "sandbox": { "type": "ltv-cac" },
