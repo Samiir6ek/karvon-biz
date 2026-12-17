@@ -1,12 +1,49 @@
 {
   "lessonId": "1.1",
   "hook": [
-    "Toshkent bozorida un, tuxum, shakar va krem sotib olsangiz, bu 5 000–7 000 so‘mga tushadi. Xuddi shu xomashyodan Chilonzor yoki Yunusobod noxobidagi kichik qandolatxona pishirgan tort esa 30 000 so‘mga sotiladi. Farqni ko‘ryapsizmi?",
-    "Xuddi shunday hodisa Apple'da ham sodir bo‘ladi: iPhone ichidagi jami qismlar (chip, ekran, korpus) atigi $450–500 turadi, ammo Apple uni $1 199 ga sotadi. Ikkisida ham kompaniya xomashyoni \"qiymatga\" aylantirgan — buning nomi Added Value (Qo‘shilgan qiymat)."
+    "Toshkent bozorida un, tuxum, shakar va krem sotib olsangiz, bu 5 000–7 000 so‘mga tushadi. Xuddi shu xomashyodan Chilonzor yoki Yunusobod noxobidagi kichik qandolatxona pishirgan tort esa 30 000 so‘mga sotiladi.",
+    "Xuddi shunday hodisa Apple’da ham sodir bo‘ladi: iPhone ichidagi jami qismlar (chip, ekran, korpus) atigi $450–500 turadi, ammo Apple uni $1 199 ga sotadi. Ikkala holatda ham kompaniya oddiy xomashyoni mijoz pul to‘lashga tayyor bo‘lgan narsaga aylantirgan. Bugun shu \"sehr\"ning matematikasini ochamiz."
   ],
   "sections": [
     {
+      "heading": "Muammo va Kontekst",
+      "paragraphs": [
+        "Har qanday tadbirkor ertalab turganda bitta savol bilan yashaydi: \"Men xomashyoni qancha arzon sotib olib, mahsulotni qancha qimmat sota olaman — va bu farq meni boylikka olib boradimi yoki bankrotlikka?\" Bu savolga javob berish uchun avvalo uchta so‘zni — kelib tushgan pul, sarflangan pul va orasidagi farq — aniq ajrata bilish kerak. Chunki ko‘pchilik yangi tadbirkor xuddi shu uchta tushunchani bir-biriga chalkashtirib, \"katta pul tushyapti\" deb o‘ylab, aslida zararda ishlayotganini payqamay qoladi.",
+        "Qandolatxona egasi tortni 30 000 so‘mga sotganda, bu pulning hammasi uning cho‘ntagiga \"sof foyda\" bo‘lib tushmaydi. Avval un-tuxum-shakarga sarflangan pul qaytarilishi kerak, keyin ijaraga, keyin elektr energiyasiga, keyin ishchi haqiga. Mana shu zanjirni tushunish — butun biznesni tushunishning poydevori hisoblanadi."
+      ]
+    },
+    {
+      "heading": "Revenue (Tushum) — Kassaga Kirgan Pul",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Revenue — bu kompaniya mijozlarga mahsulot yoki xizmat sotishdan kassaga kirgan umumiy pul miqdori. Diqqat: bu \"foyda\" emas, shunchaki kassaga kirgan yalpi summa. Agar siz 10 ta tort sotsangiz va har biri 30 000 so‘mdan bo‘lsa, Revenue — 300 000 so‘m. Bu pulning qanchasi haqiqatda sizniki qolishi hali noma'lum.",
+        "Qanday hisoblanadi? Formula juda sodda: Revenue = Sotilgan birlik soni × Bir birlikning sotuv narxi. Ya'ni ikkita o‘zgaruvchi bor — nechta mahsulot sotilgani va har biri qancha narxda sotilgani. Ikkisidan birini oshirsangiz, Revenue ham oshadi.",
+        "Hayotiy misol (UZS raqamlari bilan): Chilonzordagi kichik qandolatxona bir kunda 12 ta tort sotdi, har biri 30 000 so‘mdan. Revenue = 12 × 30 000 = 360 000 so‘m. Bu kunlik kassaga tushgan umumiy pul.",
+        "Nega muhim? O‘quvchilar eng ko‘p adashadigan joy — Revenue’ni Profit (foyda) bilan tenglashtirish. 360 000 so‘m kassaga tushgan bo‘lsa-da, qandolatxona egasining cho‘ntagida shuncha pul qolmaydi — chunki xomashyo, ijaralar va boshqa xarajatlar hali ayirilmagan."
+      ]
+    },
+    {
+      "heading": "Cost of Bought-in Materials — Xomashyo va Tayyor Qismlar Narxi",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Bu — mahsulotni yaratish uchun tashqaridan sotib olingan xomashyo yoki tayyor qismlarning umumiy narxi. Qandolatxona uchun bu — un, tuxum, shakar, krem. Apple uchun bu — ekran, protsessor, batareya kabi boshqa zavodlardan sotib olingan qismlar. Muhim jihati: bu faqat \"tashqaridan sotib olingan\" narsalarning narxi — ichki ishchi haqi yoki ijarani bu yerga qo‘shmaymiz, chunki ular alohida xarajat turi (keyingi darslarda Fixed va Variable Costs sifatida chuqur o‘rganamiz).",
+        "Qanday hisoblanadi? Bitta mahsulot uchun ketgan barcha xomashyo narxlarini qo‘shib chiqasiz, so‘ng uni sotilgan mahsulot soniga ko‘paytirasiz: Jami xomashyo xarajati = Bitta mahsulotga ketgan xomashyo narxi × Sotilgan mahsulot soni.",
+        "Hayotiy misol (UZS raqamlari bilan): Bitta tort uchun un, tuxum, shakar va kremga jami 8 000 so‘m ketadi. 12 ta tort uchun: 8 000 × 12 = 96 000 so‘m. Demak, qandolatxona bugun xomashyoga jami 96 000 so‘m sarflagan.",
+        "Nega muhim? Ko‘p boshlang‘ich tadbirkor faqat \"bitta tortga nechcha pul ketadi\" deb o‘ylaydi va ijara, kommunal to‘lovlar yoki chiqindi (kuydirib yuborilgan non, sinib qolgan tuxum) kabi yashirin xarajatlarni e'tiborsiz qoldiradi. Xomashyo narxini har doim real, haqiqiy chekdagi raqamlar asosida hisoblang — taxminiy emas."
+      ]
+    },
+    {
+      "heading": "Added Value (Qo‘shilgan Qiymat) — Ikki Raqam Orasidagi Farq",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Added Value — bu kompaniya mahsulotni sotgan narx bilan uni tayyorlash uchun sotib olingan xomashyo narxi orasidagi farq. Boshqacha aytganda: \"Biz xomashyoga qancha qiymat qo‘shdik?\" degan savolga javob. Qandolatxona unni tort shakliga, tashqi ko‘rinishga va ta'mga aylantirganda — mijoz shu \"aylantirish\" uchun qo‘shimcha pul to‘laydi.",
+        "Qanday ishlaydi / Formula: Added Value = Selling Price − Cost of Bought-in Materials. Bu yerda Selling Price — bitta mahsulotning sotuv narxi, Cost of Bought-in Materials — o‘sha bitta mahsulotga ketgan xomashyo narxi. Formulani butun kun uchun ham qo‘llash mumkin: Jami Added Value = Jami Revenue − Jami xomashyo xarajati.",
+        "Hayotiy misol (UZS raqamlari bilan): Bitta tort 30 000 so‘mga sotiladi, unga 8 000 so‘mlik xomashyo ketgan. Added Value = 30 000 − 8 000 = 22 000 so‘m. Kunlik darajada: Jami Revenue (360 000 so‘m) − Jami xomashyo xarajati (96 000 so‘m) = 264 000 so‘m qo‘shilgan qiymat.",
+        "Nega muhim? Eng ko‘p adashiladigan joy aynan shu yerda: Added Value ≠ Profit (Foyda)! 22 000 so‘m hali \"sof foyda\" emas — bu puldan hali do‘kon ijarasi, elektr energiyasi va pishiruvchining oylik maoshi kabi umumiy xarajatlar (overheads) chiqarilishi kerak. Added Value — bu kompaniya o‘z faoliyati bilan qancha qiymat \"yaratganini\" ko‘rsatadigan oraliq ko‘rsatkich, pirovard natija emas."
+      ]
+    },
+    {
       "heading": "To‘rtta Richag: Qo‘shilgan Qiymatni Nima Oshiradi?",
+      "paragraphs": [
+        "Agar Added Value — sotuv narxi bilan xomashyo narxi orasidagi farq bo‘lsa, uni oshirishning ikkita yo‘li bor: xomashyo narxini pasaytirish yoki sotuv narxini oshirish. Aqlli kompaniyalar ikkinchi yo‘lni afzal ko‘radi — chunki mijoz tayyor bo‘lgan qo‘shimcha qiymatni yaratish orqali narxni \"zo‘rlab\" emas, balki mijozning o‘zi xohlab to‘laydigan qilib oshiradi. Buning uchun to‘rtta asosiy richag (lever) ishlatiladi — har biri xomashyoni \"qiymatga\" aylantirishning turlicha usuli."
+      ],
       "table": {
         "headers": ["Richag (Lever)", "Misol", "Tushuntirish"],
         "rows": [
@@ -18,11 +55,22 @@
       }
     },
     {
-      "heading": "Konsept",
+      "heading": "Real Kompaniya Tahlili: Qandolatxonadan Apple’gacha",
       "paragraphs": [
-        "Qo‘shilgan qiymat (Added Value) — bu mahsulotni sotish narxi bilan uni tayyorlash uchun sotib olingan xomashyo narxi orasidagi farq. Kompaniya bu farqni qanchalik katta qilsa, shunchalik ko‘proq \"qiymat\" yaratgan bo‘ladi.",
-        "Har bir ajratilgan atamani bosing yoki ustiga sichqonchani olib boring — Uzbek tushuntirish, rasmiy Cambridge/IB ta'rifi va rus/o‘zbek buxgalteriya ekvivalenti ko‘rinadi."
+        "Qaytaylik Chilonzordagi qandolatxonamizga: kunlik Revenue 360 000 so‘m, xomashyo xarajati 96 000 so‘m, demak kunlik Added Value — 264 000 so‘m. Ammo bu pulning hammasi egasining cho‘ntagiga tushmaydi — ijara (masalan, kuniga 80 000 so‘m) va ikki ishchining kunlik haqi (masalan, 100 000 so‘m) shu 264 000 so‘mdan chiqariladi. Qolgan 84 000 so‘m — mana shu aslida kunlik sof foyda (Profit)ga yaqinroq ko‘rsatkich. Qandolatxona egasi qadoqlashni yaxshilab, tortni qulay yetkazib berish xizmati bilan qo‘shsa (ya'ni yuqoridagi \"Richag\"lardan foydalansa), u xomashyo narxini o‘zgartirmasdan ham Added Value’ni oshira oladi.",
+        "Masalan, tasavvur qiling, Apple ham xuddi shu mantiqda ishlaydi, faqat boshqa miqyosda: iPhone’ning ichidagi qismlari (Cost of Bought-in Materials) taxminan $450–500 turadi, Apple esa uni $1 199 ga sotadi (Selling Price) — demak bitta iPhone’dan Added Value taxminan $700–750 atrofida bo‘ladi. Bu farqning katta qismi aynan yuqoridagi richaglardan kelib chiqadi: Apple brendi (mijoz \"Apple\" logotipi uchun qo‘shimcha to‘laydi), dizayn va foydalanish tajribasi (iOS, App Store ekotizimi) hamda ishonch (sifat va xavfsizlikka bo‘lgan ishonch). Bu yerdagi raqamlar — faqat tushuntirish uchun ilova qilingan taxminiy misol, Apple’ning rasmiy moliyaviy hisobotidagi aniq xarajat tarkibi emas."
       ]
+    },
+    {
+      "heading": "Qisqacha Taqqoslash",
+      "table": {
+        "headers": ["Atama", "Formula", "Qandolatxona misolida (1 ta tort)"],
+        "rows": [
+          ["Revenue (Tushum)", "Sotilgan soni × Sotuv narxi", "1 × 30 000 = 30 000 so‘m"],
+          ["Cost of Bought-in Materials (Xomashyo narxi)", "Bitta mahsulotga ketgan xomashyo yig‘indisi", "8 000 so‘m"],
+          ["Added Value (Qo‘shilgan qiymat)", "Selling Price − Cost of Bought-in Materials", "30 000 − 8 000 = 22 000 so‘m"]
+        ]
+      }
     }
   ],
   "sandbox": {
@@ -39,9 +87,9 @@
     }
   },
   "takeaways": [
-    "Added Value — sotish narxi bilan xomashyo narxi orasidagi farq, u mahsulotga \"qo‘shilgan\" qiymatni ko‘rsatadi.",
+    "Added Value — sotish narxi bilan xomashyo narxi orasidagi farq, u mahsulotga \"qo‘shilgan\" qiymatni ko‘rsatadi, lekin bu hali sof foyda emas.",
     "Qulaylik, brending, tezlik va mijoz tajribasi — qo‘shilgan qiymatni oshiradigan to‘rtta asosiy \"richag\" (lever) hisoblanadi.",
-    "Qo‘shilgan qiymat Profit (foyda) bilan bir xil emas — undan hali ijaraga, maoshlarga va boshqa umumiy xarajatlarga (overheads) pul chiqarilishi kerak."
+    "Revenue, Cost of Bought-in Materials va Added Value — uchtasi uchta turli raqam: birinchisi kassaga kirgan pul, ikkinchisi xomashyoga ketgan pul, uchinchisi ikkisi orasidagi farq."
   ],
   "proBox": {
     "heading": "Xalqaro imtihon formulalari (Cambridge 9609 Topic 1.1.3 / IB Business Management 1.1)",
@@ -49,6 +97,10 @@
       {
         "term": "Added Value = Selling Price − Cost of Bought-in Materials",
         "body": "Standart formula. Added Value Profit (foyda) bilan tenglashtirilmasligi kerak — chunki bu formuladan overheads (ijara, maosh, kommunal xizmatlar) hali ayirilmagan."
+      },
+      {
+        "term": "Revenue = Quantity Sold × Selling Price",
+        "body": "Tushum — kompaniyaning yalpi sotuv summasi. Imtihonda Revenue, Added Value va Profit atamalarini bir-biridan aniq ajratib yozish talab qilinadi."
       }
     ]
   }

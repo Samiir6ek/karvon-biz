@@ -2,21 +2,38 @@
   "lessonId": "1.3",
   "hook": [
     "1999-yilda Nik Svinmern ismli yigit internet orqali oyoq kiyim sotmoqchi bo‘ldi. O‘sha paytda hamma unga: \"Odamlar tuflini kiymasdan turib internetdan sotib olmaydi, ahmoq bo‘lma!\" dedi.",
-    "Agar u odatiy yo‘ldan borganda, millionlab dollar qarz olib, ulkan ombor qurib, minglab oyoq kiyim sotib olgan bo‘lardi. Buning o‘rniga u $0 sarfladi: mahalliy do‘konga kirdi, poyabzallarni rasmga oldi va oddiy saytga joyladi. Saytda kimdir buyurtma berganda, u do‘konga yugurib borib oyoq kiyimni sotib oldi va pochta orqali jo‘natdi. Shu tariqa Zappos tug‘ildi (keyinchalik Amazon uni $1.2 milliardga sotib oldi).",
-    "O‘zbekistonda ham Oqtepa Lavash va o‘nlab mahalliy brendlar qimmat mobil ilova yasashdan oldin buyurtmalarni oddiy Telegram bot orqali qabul qilib, odamlar rostdan ham onlayn lavash buyurtma berish-bermasligini tekshirgan."
+    "Agar u odatiy yo‘ldan borganda, millionlab dollar qarz olib, ulkan ombor qurib, minglab oyoq kiyim sotib olgan bo‘lardi. Buning o‘rniga u $0 sarfladi: mahalliy do‘konga kirdi, poyabzallarni rasmga oldi va oddiy saytga joyladi. Saytda kimdir buyurtma berganda, u do‘konga yugurib borib oyoq kiyimni sotib oldi va pochta orqali jo‘natdi. Shu tariqa Zappos tug‘ildi (keyinchalik Amazon uni $1.2 milliardga sotib oldi)."
   ],
   "sections": [
     {
-      "heading": "\"Mom Test\" Qoidasi: Nega Do‘stlaringiz Sizni Aldaydi?",
+      "heading": "Muammo va Kontekst",
       "paragraphs": [
-        "Ko‘pchilik g‘oyasini tekshirish uchun do‘sti yoki onasidan so‘raydi: \"Men shunaqa ilova qilsam, ishlatarmiding?\" Ular sizni xafa qilmaslik uchun: \"Ha, zo‘r g‘oya, albatta!\" deyishadi. Lekin mahsulot tayyor bo‘lganda hech kim pul to‘lamaydi.",
-        "Y Combinator asoschilarining mashhur Mom Test qoidasi shunday deydi: 1) Kelajak haqida so‘ramang (\"Sotib olarmidingiz?\" — yolg‘on javob berishadi). 2) O‘tmishdagi real harakat haqida so‘rang (\"Oxirgi marta shu muammoni qanday hal qildingiz? Bunga qancha pul yoki vaqt sarfladingiz?\"). 3) O‘z g‘oyangizni maqtamang — faqat mijozning muammosini tinglang."
+        "Yangi g‘oyasi bo‘lgan har bir tadbirkorning boshida bitta xavfli taxmin yotadi: \"Mening g‘oyam yoqadi, demak odamlar albatta pul to‘lab sotib oladi.\" Aslida bu — tasdiqlanmagan faraz (Hypothesis), haqiqat emas. Ko‘plab biznes aynan shu bitta xato — mijozni real tekshirmasdan katta pul sarflash — tufayli barbod bo‘ladi.",
+        "O‘zbekistonda ham Oqtepa Lavash va o‘nlab mahalliy brendlar qimmat mobil ilova yasashdan oldin buyurtmalarni oddiy Telegram bot orqali qabul qilib, odamlar rostdan ham onlayn lavash buyurtma berish-bermasligini tekshirgan. Bugun biz aynan shu \"arzon tekshirish san'ati\"ni — Customer Discovery va MVP — o‘rganamiz."
       ]
     },
     {
-      "heading": "MVP (Minimum Viable Product) — Eng Kichik Sinov Turlari",
+      "heading": "\"Mom Test\" Qoidasi: Nega Do‘stlaringiz Sizni Aldaydi?",
       "paragraphs": [
-        "MVP — bu chala yoki sifatsiz mahsulot emas. Bu eng kam xarajat va vaqt bilan asosiy gipotezani tekshiradigan eng sodda versiya."
+        "Oddiy tilda nima bu? Ko‘pchilik g‘oyasini tekshirish uchun do‘sti yoki onasidan so‘raydi: \"Men shunaqa ilova qilsam, ishlatarmiding?\" Ular sizni xafa qilmaslik uchun deyarli har doim: \"Ha, zo‘r g‘oya, albatta!\" deyishadi. Bu javob mehribonlikdan kelib chiqadi, lekin biznes uchun foydasiz — chunki mahsulot tayyor bo‘lganda xuddi shu odamlar pul to‘lamay qo‘yadi.",
+        "Qanday ishlaydi? Y Combinator asoschilarining mashhur Mom Test qoidasi uchta aniq tamoyilga asoslanadi: birinchi — kelajak haqida so‘ramang (\"Sotib olarmidingiz?\" — bu savolga har doim yolg‘on-rost \"ha\" javobi olasiz); ikkinchi — o‘tmishdagi real harakat haqida so‘rang (\"Oxirgi marta shu muammoni qanday hal qildingiz? Bunga qancha pul yoki vaqt sarfladingiz?\"); uchinchi — o‘z g‘oyangizni maqtamang, faqat mijozning muammosini tinglang.",
+        "Hayotiy misol: Agar siz onlayn repetitorlik platformasi ochmoqchi bo‘lsangiz, \"Onlayn dars olarmidingiz?\" deb so‘rash — yomon savol (kelajak haqida). \"O‘quvchingizga oxirgi marta qanday qilib qo‘shimcha dars topdingiz, bunga oyiga qancha pul sarfladingiz?\" — bu to‘g‘ri savol (o‘tmishdagi real xatti-harakat haqida).",
+        "Nega muhim? Eng ko‘p adashiladigan joy — odamning og‘zaki \"ha\" javobiga ishonib qolish. So‘zlar hech narsani isbotlamaydi, faqat pul (yoki real sarflangan vaqt) haqiqatni ko‘rsatadi."
+      ]
+    },
+    {
+      "heading": "Minimum Viable Product (MVP) — Chala Mahsulot Emas, Sinov Quroli",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Ko‘pchilik MVP’ni \"sifatsiz, chala mahsulot\" deb tushunadi. Bu noto‘g‘ri. MVP — bu eng kam xarajat va vaqt bilan sizning eng asosiy gipotezangizni (masalan, \"odamlar bunga pul to‘laydimi\") tekshiradigan eng sodda, lekin ishlaydigan versiya.",
+        "Qanday ishlaydi? MVP yasashdan oldin o‘zingizga savol bering: \"Men qanday qilib eng kam pul va vaqt sarflab, eng muhim savolimga javob ola olaman?\" Ko‘pincha javob — to‘liq mahsulot emas, balki uning \"parda ortida qo‘lda bajariladigan\" versiyasi.",
+        "Hayotiy misol (UZS raqamlari bilan): Masalan, tasavvur qiling, yangi taom yetkazib berish xizmatini ochmoqchisiz. To‘liq versiya — ilova, kuryerlar, oshxona — 50 million so‘mdan ortiq talab qilishi mumkin. MVP versiyasi: Telegram kanalda menyuni e'lon qilib, buyurtmalarni shaxsan o‘zingiz (yoki bitta kuryer) yetkazib berish — bu atigi bir necha yuz ming so‘mga tushadi, lekin savolga aynan shu — \"odamlar haqiqatan buyurtma berib, pul to‘laydimi?\" — javob beradi.",
+        "Nega muhim? MVP’ning maqsadi — mukammal mahsulot ko‘rsatish emas, balki Validated Learning (tasdiqlangan bilim) olish: mijozning real xatti-harakatidan haqiqatni bilib olish. Agar 10 ta mijozga Telegram orqali xizmat ko‘rsata olmasangiz, 10 million so‘mlik ilova ham sizni qutqarmaydi."
+      ]
+    },
+    {
+      "heading": "MVP’ning Uch Turi",
+      "paragraphs": [
+        "Turli vaziyatlarda turli xil MVP mos keladi — barchasining umumiy maqsadi bitta: eng kam resurs bilan eng to‘g‘ri javobni olish."
       ],
       "table": {
         "headers": ["MVP Turi", "Qanday Ishlaydi?", "O‘zbekiston Sharoitida Misol"],
@@ -24,6 +41,33 @@
           ["Landing Page / Telegram Kanal", "Mahsulotni hali yasamasdan, uning tavsifi va narxini e'lon qilib, nechta odam \"Buyurtma berish\" tugmasini bosishini sanash.", "Yangi o‘quv kursi uchun darslik yozishdan oldin Telegram kanalda oldindan ro‘yxatga olish ochish."],
           ["Concierge MVP", "Avtomatlashtirilgan dastur o‘rniga hamma ishni boshida o‘zingiz qo‘lda bajarib berish.", "Yetkazib berish ilovasi yasashdan oldin mijozlar bilan Telegram chat orqali gaplashib, buyurtmani o‘zingiz olib borish."],
           ["Wizard of Oz", "Mijozga hamma narsa avtomatik ishlayotgandek ko‘rinadi, lekin \"parda ortida\" inson ishlaydi.", "Zappos misoli: sayt bor, lekin ombor yo‘q — buyurtma tushgach do‘kondan olib jo‘natish."]
+        ]
+      }
+    },
+    {
+      "heading": "Build–Measure–Learn Aylanishi",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Bu — Lean Startup metodologiyasining yuragi: g‘oyani doimiy ravishda kichik tsikllarda sinab ko‘rish jarayoni. Uch bosqich bir-biridan keyin takrorlanadi: Build (Yaratish) — g‘oyani tezkor, eng sodda MVP’ga aylantirish; Measure (O‘lchash) — mijozlar xatti-harakatini kuzatish (nechta odam pul to‘ladi, nechta odam qaytib keldi); Learn (O‘rganish) — natijaga qarab g‘oyani davom ettirish (Persevere) yoki tubdan o‘zgartirish (Pivot) haqida qaror qabul qilish.",
+        "Qanday ishlaydi? Bu aylanish bir marta emas, biznes hayoti davomida uzluksiz takrorlanadi — har safar kichikroq savolga aniqroq javob olib, mahsulotni asta-sekin mijoz haqiqatan xohlagan narsaga yaqinlashtiradi.",
+        "Hayotiy misol: Oqtepa Lavash Telegram bot orqali MVP’ni sinab ko‘rganda (Build), qaysi taom ko‘proq buyurtma qilinayotganini kuzatgan (Measure), so‘ng eng ko‘p so‘ralgan taomlarga e'tiborni ko‘proq qaratib, kam so‘raladiganlarini menyudan olib tashlagan (Learn/Pivot).",
+        "Nega muhim? Ko‘pchilik tadbirkor bitta mukammal mahsulot yasab, uni \"bir martalik katta chiqarish\" bilan muvaffaqiyatga erishaman deb o‘ylaydi. Haqiqatda esa muvaffaqiyat — ko‘plab kichik, tez sinovlar natijasida asta-sekin to‘g‘ri yo‘nalishni topishdir."
+      ]
+    },
+    {
+      "heading": "Real Kompaniya Tahlili: Zappos va Oqtepa Lavash",
+      "paragraphs": [
+        "Zappos — Wizard of Oz MVP’ning klassik darsligi. Nik Svinmern millionlab dollar sarflab ombor qurish o‘rniga, mijoz nazarida \"to‘liq ishlaydigan\" onlayn do‘kon yaratdi, aslida esa har bir buyurtmani qo‘lda, mahalliy do‘kondan sotib olib bajardi. Bu unga haqiqatni bilish imkonini berdi: odamlar internetdan poyabzal sotib olishga tayyor edi — shunchaki hech kim buni tekshirmagan edi.",
+        "Oqtepa Lavash esa Concierge/Telegram MVP yondashuvidan foydalandi: qimmat ilova yasashdan oldin oddiy Telegram bot orqali buyurtma qabul qilib, real talabni (qaysi mahsulot, qaysi vaqt, qaysi hudud) tekshirib ko‘rdi. Faqat talab tasdiqlangandan so‘ng jiddiyroq texnologik investitsiyaga o‘tildi."
+      ]
+    },
+    {
+      "heading": "Qisqacha Taqqoslash",
+      "table": {
+        "headers": ["Atama", "Nima uchun kerak?", "Asosiy xavf (agar e'tiborsiz qoldirilsa)"],
+        "rows": [
+          ["Mom Test", "Mijozning haqiqiy fikrini (soxta komplimentlarsiz) bilish uchun", "Do‘stlar va oilaning \"yaxshi\" degan soxta tasdig‘iga ishonib qolish"],
+          ["MVP (Minimum Viable Product)", "Eng kam xarajat bilan asosiy gipotezani tekshirish uchun", "Hali tekshirilmagan g‘oyaga ortiqcha pul va vaqt sarflash"],
+          ["Build–Measure–Learn", "Mahsulotni bosqichma-bosqich to‘g‘ri yo‘nalishga olib borish uchun", "Bir martalik \"mukammal\" mahsulotga ishonib, bozor signallarini e'tiborsiz qoldirish"]
         ]
       }
     }

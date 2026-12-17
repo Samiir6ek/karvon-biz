@@ -1,37 +1,75 @@
 {
   "lessonId": "1.2",
   "hook": [
-    "Tasavvur qiling, Toshkentdagi uchta eng mashhur xizmatga bir kunda kirdingiz: ertalab Yandex Go chaqirdingiz — Yandex’ning o‘ziga tegishli bitta ham mashinasi yo‘q. Tushlikda Korzinka’dan xarid qildingiz — u yerda o‘n minglab mahsulot bor, lekin deyarli hammasini boshqa zavodlar ishlab chiqargan. Kechqurun Netflix (yoki Payme Plus) ochdingiz — filmni bir marta tomosha qilsangiz ham, umuman ko‘rmasangiz ham oy oxirida bir xil pul yechiladi.",
-    "Uchala kompaniya ham milliardlab dollarlik gigantlar. Lekin ularning pul ishlash mexanizmi (Business Model) mutlaqo boshqa-boshqa. Agar siz biznes boshlamoqchi bo‘lsangiz, birinchi savol \"Nima sotaman?\" emas, balki \"Mijoz menga qaysi mexanizm orqali pul to‘laydi?\" bo‘lishi kerak."
+    "Tasavvur qiling, bir kunda uchta eng mashhur xizmatga murojaat qildingiz: ertalab Yandex Go chaqirdingiz — Yandex’ning o‘ziga tegishli bitta ham mashinasi yo‘q. Tushlikda Korzinka’dan xarid qildingiz — minglab mahsulotning deyarli hammasini boshqa zavodlar ishlab chiqargan. Kechqurun Netflix (yoki Payme Plus) ochdingiz — filmni bir marta ko‘rsangiz ham, umuman ko‘rmasangiz ham oy oxirida bir xil pul yechiladi.",
+    "Uchala kompaniya ham milliard dollarlik gigant. Lekin ularning pul ishlash mexanizmi mutlaqo boshqa-boshqa. Biznes boshlashdan oldin birinchi savol \"Nima sotaman?\" emas, balki \"Mijoz menga qaysi mexanizm orqali pul to‘laydi?\" bo‘lishi kerak."
   ],
   "sections": [
     {
-      "heading": "Biznesda Pul Topishning 4 Xil Dvigateli",
+      "heading": "Muammo va Kontekst",
       "paragraphs": [
-        "Xalqaro biznes maktablari barcha kompaniyalarning daromad mexanizmini 4 ta asosiy modelga ajratadi:"
-      ],
+        "Ko‘pchilik yosh tadbirkor \"men nima sotaman\" degan savoldan boshlaydi — masalan, \"kir yuvish vositasi sotaman\" yoki \"dasturlash o‘rgataman\". Lekin ikki kishi aynan bir xil mahsulotni sotib, biri 2 barobar ko‘proq foyda olishi, ikkinchisi esa doim kassa muammosi bilan yashashi mumkin. Sabab — mahsulotning o‘zida emas, balki mijoz qanday tartibda va qanchalik tez-tez pul to‘laydigan \"mexanizm\"da.",
+        "Bu mexanizm Business Model (Biznes Model) deyiladi — kompaniyaning qanday qiymat yaratishi, uni kimga yetkazishi va buning evaziga qanday pul olishini tavsiflovchi umumiy tizim. Bugungi darsda to‘rtta asosiy modelni — va ular nima uchun bir-biridan tubdan farq qilishini — o‘rganamiz."
+      ]
+    },
+    {
+      "heading": "Mahsulot Sotish Modeli (Product / Retail)",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Bu — eng qadimiy va eng tushunarli model: tovarni ulgurji (arzon) narxda sotib olasiz yoki o‘zingiz ishlab chiqarasiz, so‘ng unga ustama (margin) qo‘yib, chakana (qimmatroq) narxda sotasiz. Korzinka va Artel — mana shu modelning yorqin misoli.",
+        "Qanday ishlaydi? Pul bir martalik tranzaksiya orqali keladi: mijoz do‘konga keldi — pul to‘ladi — mahsulotni oldi — ketdi. Keyingi oy yana xuddi shu mijozni (yoki yangi mijozni) qaytadan jalb qilish kerak.",
+        "Hayotiy misol (UZS raqamlari bilan): Masalan, tasavvur qiling, Korzinka bir quti sutni ulgurji 8 000 so‘mga sotib oladi va uni 10 000 so‘mga sotadi — har bir quti sutdan 2 000 so‘m ustama. Agar kuniga 500 ta quti sotilsa, bir kunlik ustama 1 000 000 so‘mni tashkil qiladi.",
+        "Nega muhim? Bu modelning eng katta xavfi — tovar omborda \"qotib qolishi\" (unsold inventory): agar mahsulot sotilmasa, pul tovarga \"muzlab\" qoladi, shu bilan birga ijaraga va saqlash xarajatlariga pul ketaveradi."
+      ]
+    },
+    {
+      "heading": "Xizmat Ko‘rsatish Modeli (Service)",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Bu modelda siz jismoniy tovar emas, o‘z vaqtingiz, mehnatingiz yoki bilimingizni sotasiz. O‘quv markazlari, sartaroshxonalar, repetitorlar — barchasi shu toifaga kiradi.",
+        "Qanday ishlaydi? Daromad to‘g‘ridan-to‘g‘ri sizning (yoki xodimingizning) ishlagan soatiga yoki bajargan xizmatiga bog‘liq — tovar sotib olish yoki ombor kerak emas, shuning uchun boshlash uchun katta kapital talab qilinmaydi.",
+        "Hayotiy misol (UZS raqamlari bilan): Sartaroshxonada bitta soch olish xizmati 40 000 so‘m turadi. Agar kuniga 15 mijozga xizmat ko‘rsatilsa, kunlik Revenue = 15 × 40 000 = 600 000 so‘m, ammo bu daromad to‘liq ustaraning qo‘l tezligi va ish vaqtiga bog‘liq.",
+        "Nega muhim? Bu modelning tabiiy chegarasi bor: siz (yoki bitta xodim) kuniga 24 soatdan ortiq ishlay olmaysiz. Daromadni oshirishning yagona yo‘li — narxni oshirish yoki ko‘proq xodim yollash, ya'ni model o‘z-o‘zidan \"masshtablanmaydi\" (scale bo‘lmaydi)."
+      ]
+    },
+    {
+      "heading": "Obuna Modeli (Subscription)",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Bu modelda mijoz bir martalik emas, har oy yoki har yili muntazam ravishda avtomatik to‘lov qiladi — mahsulotdan foydalanish darajasidan qat'i nazar. Netflix, Payme Plus, mobil operator tariflari — barchasi obuna modeliga asoslangan.",
+        "Qanday ishlaydi? Kompaniya bir marta mijozni jalb qilishga pul va kuch sarflaydi, so‘ngra o‘sha mijozdan har oy avtomatik ravishda kichik summa yig‘ib oladi — bu Recurring Revenue (Takrorlanuvchi Daromad) deyiladi.",
+        "Hayotiy misol (UZS raqamlari bilan): Masalan, tasavvur qiling, Payme Plus oyiga 15 000 so‘mdan obuna puli oladi. Agar 100 000 kishi obuna bo‘lsa, kompaniya har oy — hech qanday qo‘shimcha sotuv harakatisiz — 1,5 milliard so‘m oladi.",
+        "Nega muhim? Obunaning eng katta kuchi — bashorat qilish imkoniyati (predictability): kompaniya kelasi oy qancha pul tushishini deyarli aniq biladi, bu esa uzoq muddatli rejalashtirish va investitsiya qarorlarini ancha osonlashtiradi."
+      ]
+    },
+    {
+      "heading": "Vositachi Platforma Modeli (Marketplace) va Tarmoq Effekti",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Bu modelda kompaniya o‘zi hech qanday tovar ishlab chiqarmaydi yoki xizmat ko‘rsatmaydi — u faqat sotuvchi (yoki xizmat ko‘rsatuvchi) bilan xaridorni bir-biriga \"uchrashtiradi\" va har bir bitimdan foiz (komissiya) oladi. Yandex Go va Uzum Market — klassik misollar.",
+        "Qanday ishlaydi / Network Effects: Oddiy do‘kon 2 barobar ko‘p pul topish uchun 2 barobar ko‘p tovar sotib olishi kerak — bu Chiziqli O‘sish (Linear Growth). Platformada esa Tarmoq Effekti (Network Effects) ishlaydi: Yandex Go’da haydovchilar ko‘paygani sari taksi kelish vaqti 15 daqiqadan 3 daqiqaga tushadi. Taksi tez kelgani sari yo‘lovchilar ko‘payadi, yo‘lovchilar ko‘paygani sari yangi haydovchilar ham platformaga ulanadi — doira o‘z-o‘zini kuchaytiradi.",
+        "Hayotiy misol (UZS raqamlari bilan): Masalan, tasavvur qiling, Uzum Market’da bitta sotuvchi 200 000 so‘mlik buyurtma sotdi va platforma 10% komissiya oladi — Uzum shu bitimdan 20 000 so‘m ishladi, tovarni o‘zi sotib olmagan va omborda saqlamagan holda.",
+        "Nega muhim? Bu modelning kuchi — Scalability (masshtablanish): kompaniya tovar sotib olmasdan va ombor qurmasdan juda tez o‘sishi mumkin. Lekin xavfi ham bor: agar platformada sifatli sotuvchilar yoki haydovchilar yetarli bo‘lmasa, Tarmoq Effekti ishlamay, \"bo‘sh platforma\" holatiga tushib qolish xavfi mavjud."
+      ]
+    },
+    {
+      "heading": "Real Kompaniya Tahlili: Payme Nega Model O‘zgartirdi?",
+      "paragraphs": [
+        "Masalan, tasavvur qiling, Payme dastlab asosan har bir to‘lov tranzaksiyasidan kichik komissiya olish (bitimga asoslangan model) orqali ishlagan. Keyinchalik kompaniya Payme Plus kabi obuna xizmatlarini ham qo‘shdi, chunki obunachi foydalanuvchilar oddiy foydalanuvchilarga qaraganda ancha ko‘proq tranzaksiya qiladi deb taxmin qilinadi — bu obuna va bitimga asoslangan modellarning kombinatsiyasini yaratadi. Bu yerdagi mantiq shuni ko‘rsatadiki, aksariyat katta kompaniyalar yakka bitta modelga emas, balki bir nechta model kombinatsiyasiga tayanadi: masalan, Uzum ham Marketplace komissiyasidan, ham ayrim xizmatlarida obunaga o‘xshash tariflardan foyda oladi."
+      ]
+    },
+    {
+      "heading": "Qisqacha Taqqoslash",
       "table": {
         "headers": ["Biznes Model", "Qanday Ishlaydi?", "Real Misol", "Ustunligi va Xavfi"],
         "rows": [
           ["Mahsulot Sotish (Product / Retail)", "Tovarni ulgurji narxda sotib olasiz (yoki ishlab chiqarasiz) va ustama qo‘yib sotasiz.", "Korzinka, Artel", "Ustunligi: tushunish oson. Xavfi: omborda tovar qolib ketishi va joy ijarasi qimmat."],
           ["Xizmat Ko‘rsatish (Service)", "Mijozga jismoniy tovar emas, o‘z vaqtingiz, bilimingiz yoki mehnatingizni sotasiz.", "O‘quv markazlari, Sartaroshxona", "Ustunligi: boshlash uchun katta pul shart emas. Xavfi: kuniga 24 soatdan ko‘p ishlay olmaysiz."],
-          ["Obuna Modeli (Subscription)", "Mijoz bir marta emas, har oy yoki har yili avtomatik to‘lov qiladi.", "Netflix, Payme Plus, Beeline tariflari", "Ustunligi: kelasi oy qancha pul tushishini oldindan bilasiz (Recurring Revenue)."],
+          ["Obuna Modeli (Subscription)", "Mijoz bir marta emas, har oy yoki har yili avtomatik to‘lov qiladi.", "Netflix, Payme Plus, mobil tariflar", "Ustunligi: kelasi oy qancha pul tushishini oldindan bilasiz (Recurring Revenue)."],
           ["Vositachi Platforma (Marketplace)", "O‘zingiz tovar ishlab chiqarmaysiz — sotuvchi va xaridorni uchrashtirib, har bir kelishuvdan foiz (komissiya) olasiz.", "Yandex Go, Uzum Market", "Ustunligi: tovar saqlamasdan juda tez kattalashish mumkin (Scalability)."]
         ]
       }
-    },
-    {
-      "heading": "Nega Hamma Katta Kompaniyalar \"Platforma\" va \"Obuna\"ga O‘tmoqda?",
-      "paragraphs": [
-        "Oddiy do‘kon 2 barobar ko‘p pul topishi uchun 2 barobar ko‘p tovar sotib olishi va 2 barobar ko‘p sotuvchi yollashi kerak. Bu chiziqli o‘sish (Linear Growth).",
-        "Platformalarda esa Tarmoq Effekti (Network Effects) ishlaydi: Yandex Go’da haydovchilar ko‘paygani sari taksi kelish vaqti 15 daqiqadan 3 daqiqaga tushadi. Taksi tez kelgani sari yo‘lovchilar ko‘payadi. Yo‘lovchilar ko‘paygani sari yangi haydovchilar yana Yandex’ga ulanadi.",
-        "Xuddi shunday, Payme ham oddiy pul o‘tkazmasidan (komissiya) Payme Plus (obuna) modeliga o‘tdi — chunki obunachi foydalanuvchilar oddiy foydalanuvchilarga qaraganda 2–3 barobar ko‘proq tranzaksiya qiladi."
-      ]
     }
   ],
   "sandbox": { "type": "business-model" },
   "takeaways": [
-    "Mahsulot emas, mexanizm muhim: bir xil sohada ham kimdir tovar sotadi, kimdir esa obuna yoki platforma orqali 5 barobar ko‘proq foyda oladi.",
+    "Mahsulot emas, mexanizm muhim: bir xil sohada ham kimdir tovar sotadi, kimdir esa obuna yoki platforma orqali ancha ko‘proq barqaror foyda oladi.",
     "Obuna — barqarorlik kaliti: har oy noldan mijoz qidirish o‘rniga, bir marta jalb qilingan mijozdan muntazam to‘lov olish biznesni himoyalaydi.",
     "Tarmoq effekti (Network Effects) raqibni to‘xtatadi: foydalanuvchilar ko‘paygani sari xizmat sifati oshadigan platformani (masalan, Yandex Go yoki Uzum) yengish juda qiyin."
   ],

@@ -1,24 +1,63 @@
 {
   "lessonId": "1.4",
   "hook": [
-    "Tasavvur qiling, Korzinka supermarketlar tarmog‘i ertaga ikkita qarordan birini qabul qilishi kerak: non va sut narxini 10% ga arzonlashtirish — xaridorlar xursand, lekin kompaniya foydasi kamayadi. Sotuvchilar oyligini 20% ga oshirish — ishchilar xursand, lekin buni qoplash uchun mahsulot narxini oshirishga to‘g‘ri keladi. Yetkazib beruvchilarga pulni 30 kun kechiktirib to‘lash — kompaniya kassasida pul ko‘payadi, lekin mahalliy fermalar va zavodlar qiynalib qoladi.",
+    "Tasavvur qiling, Korzinka supermarketlar tarmog‘i ertaga ikkita qarordan birini qabul qilishi kerak: non va sut narxini 10% ga arzonlashtirish — xaridorlar xursand, lekin kompaniya foydasi kamayadi. Sotuvchilar oyligini 20% ga oshirish — ishchilar xursand, lekin buni qoplash uchun mahsulot narxini oshirishga to‘g‘ri keladi.",
     "Ko‘ryapsizmi? Biznes egasi yolg‘iz o‘zi qaror qabul qilmaydi. U har kuni arqon tortish o‘yini o‘rtasida turadi. Bu o‘yindagi barcha ishtirokchilar biznes tilida Manfaatdor Tomonlar (Stakeholders) deyiladi."
   ],
   "sections": [
     {
-      "heading": "Ichki va Tashqi Manfaatdor Tomonlar",
+      "heading": "Muammo va Kontekst",
       "paragraphs": [
-        "Xalqaro biznes dasturlari (Cambridge 9609 va IB) barcha manfaatdor tomonlarni ikki guruhga bo‘ladi: Ichki (Internal Stakeholders) — biznesning ichida ishlaydiganlar: Egalar/Aksiyadorlar (Owners), Menejerlar (Managers) va Oddiy xodimlar (Employees). Tashqi (External Stakeholders) — tashqaridan bog‘langanlar: Mijozlar (Customers), Yetkazib beruvchilar (Suppliers), Banklar/Kreditorlar (Lenders), Davlat (Government) va Mahalliy jamoa (Local Community).",
-        "Muhim farq: Shareholder (Aksiyador — faqat kompaniya ulushiga ega odam) bilan Stakeholder (kompaniya faoliyatidan ta'sirlanadigan har qanday odam yoki guruh) tushunchalarini adashtirmang! Har bir aksiyador — stakeholder, lekin har bir stakeholder aksiyador emas."
+        "Har bir biznes qarori — faqat raqamlar o‘yini emas, balki odamlar o‘rtasidagi manfaatlar o‘yini. Yetkazib beruvchilarga pulni 30 kun kechiktirib to‘lash kompaniya kassasida pulni ko‘paytiradi, lekin shu bilan birga mahalliy fermalar va kichik zavodlarni qiynashi mumkin. Narxni arzonlashtirish mijozni xursand qiladi, lekin xodimlar maoshiga yetadigan pul kamayadi.",
+        "Shuning uchun yaxshi menejer faqat \"foyda qanday oshadi\" deb o‘ylamaydi — u \"kim yutadi, kim yutqazadi\" deb o‘ylaydi. Bugun biz aynan shu manfaatdor tomonlar tarmog‘ini va kompaniyaning aniq, o‘lchanadigan maqsad qo‘yish san'atini — SMART tizimini — o‘rganamiz."
       ]
     },
     {
-      "heading": "Aniq Maqsad Qo‘yish San'ati: SMART Tizimi",
+      "heading": "Stakeholder (Manfaatdor Tomon) — Kim Bu?",
       "paragraphs": [
-        "Ko‘pchilik \"Men boy bo‘lmoqchiman\" yoki \"Biznesimni kattalashtirmoqchiman\" deydi. Bu maqsad emas — bu shunchaki orzu. Yaxshi menejerlar har bir maqsadni SMART filtridan o‘tkazadi:"
-      ],
+        "Oddiy tilda nima bu? Stakeholder — bu kompaniyaning qarorlaridan ta'sirlangan yoki kompaniya qarorlariga ta'sir qiladigan har qanday odam yoki guruh. Bu nafaqat egasi yoki xodimlar — balki mijozlar, yetkazib beruvchilar, davlat va hatto mahalliy jamoa ham kiradi.",
+        "Qanday ishlaydi? Xalqaro biznes dasturlari (Cambridge 9609 va IB) barcha manfaatdor tomonlarni ikki katta guruhga bo‘ladi: Ichki (Internal Stakeholders) — biznesning ichida ishlaydiganlar: Egalar/Aksiyadorlar (Owners), Menejerlar (Managers) va Oddiy xodimlar (Employees); Tashqi (External Stakeholders) — tashqaridan bog‘langanlar: Mijozlar (Customers), Yetkazib beruvchilar (Suppliers), Banklar/Kreditorlar (Lenders), Davlat (Government) va Mahalliy jamoa (Local Community).",
+        "Hayotiy misol: Korzinka yangi filial ochganda — mijozlar (yaqin atrofda qulay do‘kon paydo bo‘ladi), xodimlar (yangi ish o‘rinlari), mahalliy jamoa (ko‘cha trafigi ortadi, lekin yangi ish o‘rni ham paydo bo‘ladi), bank (agar filial kredit hisobiga qurilsa, kreditni o‘z vaqtida to‘lashini kuzatadi) — barchasi turli darajada ta'sirlanadi.",
+        "Nega muhim? Eng ko‘p adashiladigan joy — Shareholder (Aksiyador) bilan Stakeholder’ni tenglashtirish. Shareholder — faqat kompaniya ulushiga ega odam. Har bir aksiyador — stakeholder, lekin har bir stakeholder aksiyador emas (masalan, mijoz hech qanday ulushga ega bo‘lmasa-da, u ham stakeholder)."
+      ]
+    },
+    {
+      "heading": "Stakeholder Conflict — Manfaatlar To‘qnashuvi",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Stakeholder Conflict — turli manfaatdor guruhlarning xohishlari bir-biriga zid kelishi holati. Bu — biznesda kundalik voqea, favqulodda holat emas.",
+        "Qanday ishlaydi? Odatda to‘qnashuv uchta asosiy chiziq bo‘yicha yuzaga keladi: narx (mijoz arzon xohlaydi, aksiyador yuqori foyda xohlaydi), maosh (xodim ko‘proq maosh xohlaydi, egasi xarajatni kam ushlab turishni xohlaydi) va to‘lov muddati (kompaniya pulni uzoqroq ushlab turishni, yetkazib beruvchi esa tezroq olishni xohlaydi).",
+        "Hayotiy misol (UZS raqamlari bilan): Masalan, tasavvur qiling, Korzinka sotuvchilar oyligini 2 000 000 so‘mdan 2 400 000 so‘mga oshirishga qaror qiladi (xodimlar manfaati). Buning uchun yiliga qo‘shimcha xarajat talab qilinadi — kompaniya buni qoplash uchun ayrim mahsulot narxlarini 2–3% ga oshirishi mumkin (bu esa mijozlar manfaatiga biroz zid keladi).",
+        "Nega muhim? Yaxshi menejerning vazifasi — bir tomonni butunlay yutqazib, ikkinchisini butunlay yutqazish emas, balki barcha tomonlar uchun maqbul (lekin hech kimni 100% qoniqtirmaydigan) o‘rta yo‘lni topish."
+      ]
+    },
+    {
+      "heading": "Mission va Vision — Kompaniyaning Kompasi",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Mission Statement (Missiya) — kompaniyaning bugungi kunda, nega mavjudligi va kimga qanday qiymat berishi haqidagi qisqa bayonot. Vision Statement (Vizyon) esa — kompaniyaning 5–10 yildan keyin qayerga yetib borishini ko‘rsatuvchi uzoq muddatli manzil.",
+        "Qanday ishlaydi? Missiya — \"biz hozir nima qilyapmiz va nega\", Vizyon — \"biz kelajakda qanday bo‘lamiz\". Ikkisi birgalikda kompaniyaning barcha stakeholderlari (xodimlardan tortib investorlargacha) uchun yo‘l-yo‘riq bo‘lib xizmat qiladi.",
+        "Hayotiy misol: \"O‘zbekistondagi har bir oilaga qulay va hamyonbop xarid tajribasini taqdim etish\" — bu Missiya (bugungi maqsad). \"Markaziy Osiyodagi eng yirik chakana savdo tarmog‘iga aylanish\" — bu Vizyon (uzoq muddatli manzil).",
+        "Nega muhim? Missiya va Vizyonsiz kompaniya kundalik qarorlarni tasodifiy qabul qila boshlaydi — har bir yangi loyiha yoki filial ochish \"nega buni qilyapmiz\" degan asosga ega bo‘lmay qoladi."
+      ]
+    },
+    {
+      "heading": "SMART Tizimi — Orzuni Haqiqiy Maqsadga Aylantirish",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Ko‘pchilik \"Men boy bo‘lmoqchiman\" yoki \"Biznesimni kattalashtirmoqchiman\" deydi. Bu maqsad emas — bu shunchaki orzu, chunki uni \"bajarildi\" yoki \"bajarilmadi\" deb aniq o‘lchab bo‘lmaydi. Yaxshi menejerlar har bir maqsadni SMART filtridan o‘tkazadi.",
+        "Qanday ishlaydi / Formula: SMART — besh harfning qisqartmasi, har biri maqsadga qo‘yiladigan aniq talab: Specific (Aniq), Measurable (O‘lchanadigan), Achievable (Erishish mumkin), Relevant (Mos) va Time-bound (Vaqt bilan chegaralangan).",
+        "Hayotiy misol: \"Savdoni oshirish\" — bu SMART emas. \"Chilonzor filialida tushlik vaqtidagi (12:00–15:00) savdoni kelasi 3 oy ichida (31-martgacha) 20% ga oshirish\" — bu to‘liq SMART maqsad: aniq joy va vaqt (Specific), raqam bor (Measurable, 20%), yangi ochilgan kafe emas, balki o‘rnashgan filial uchun real (Achievable), kompaniyaning asosiy yo‘nalishiga mos (Relevant), va aniq muddati bor (Time-bound).",
+        "Nega muhim? Raqamsiz va muddatsiz maqsad — buni hech qachon \"bajardik\" yoki \"bajarmadik\" deb aniq baholab bo‘lmaydi, demak jamoa ham qachon g‘alaba qozonganini bilmaydi."
+      ]
+    },
+    {
+      "heading": "Real Kompaniya Tahlili: Korzinka va Uning Manfaatdorlari",
+      "paragraphs": [
+        "Korzinka — O‘zbekistondagi eng yirik chakana savdo tarmoqlaridan biri sifatida, har bir strategik qarorida ko‘plab stakeholderlarni muvozanatlashtirishga majbur. Yangi filial ochish qarori — bir vaqtning o‘zida investorlar (kapital qaytimi), xodimlar (yangi ish o‘rinlari va karyera imkoniyatlari), mahalliy yetkazib beruvchilar (yangi savdo hajmi) va mijozlar (yaqinroq va qulayroq xarid) manfaatlariga tegadi. Agar Korzinka faqat bitta guruh — masalan, faqat aksiyadorlar — manfaatini o‘ylab, xodimlar maoshini doimiy ravishda past ushlab tursa, bu uzoq muddatda xodimlarning ishdan ketishi (high staff turnover) va xizmat sifatining pasayishiga olib kelishi mumkin, bu esa oxir-oqibat mijozlar va shu orqali aksiyadorlarning o‘ziga ham zarar yetkazadi."
+      ]
+    },
+    {
+      "heading": "Qisqacha Taqqoslash",
       "table": {
-        "headers": ["Harf", "Ma'nosi", "Misol"],
+        "headers": ["Harf / Atama", "Ma'nosi", "Misol"],
         "rows": [
           ["S", "Specific (Aniq)", "\"Savdoni oshirish\" emas, \"Chilonzor filialida tushlik paytidagi savdoni oshirish\"."],
           ["M", "Measurable (O‘lchanadigan)", "Raqam bo‘lishi shart — \"20% ga oshirish\"."],
