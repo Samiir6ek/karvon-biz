@@ -2,12 +2,53 @@
   "lessonId": "5.5",
   "hook": [
     "Tabriklaymiz — siz Karvon'ning barcha 5 ta bekatidan o‘tdingiz! Endi nazariyani bir chetga surib, haqiqiy Bosh Direktor (CEO) kreslosiga o‘tiring.",
-    "Sizga Toshkentdagi o‘rtacha kattalikdagi kiyim-kechak ishlab chiqaruvchi va sotuvchi \"SilkRoad Wear\" MChJ kompaniyasini qutqarish vazifasi topshirildi. Oxirgi 6 oyda kompaniyada 4 ta jiddiy muammo bir vaqtning o‘zida portladi: 1) Moliya: qog‘ozda yillik foyda bor, lekin omborda 350 million so‘mlik sotilmagan qishki kiyim yotibdi, kassada esa xodimlarga oylik to‘lashga pul yetishmayapti. 2) Marketing: Instagram reklamasiga oyiga 20 mln so‘m sarflanmoqda, lekin xaridorlarning 90% i faqat bir marta xarid qilib, qaytib kelmayapti (LTV < CAC). 3) Operatsiyalar: tikuv sexida 30 ta tikuvchi tez ishlayapti, lekin mahsulotni qadoqlash va tekshirish bo‘limida atigi 2 kishi o‘tirgani uchun buyurtmalar 5 kunga kechikyapti (Bottleneck). 4) Strategiya: Uzum Market va xorijiy arzon brendlar bozorga kirib, oddiy futbolkalar narxini tushirib yubordi."
+    "Sizga Toshkentdagi o‘rtacha kattalikdagi kiyim-kechak ishlab chiqaruvchi va sotuvchi \"SilkRoad Wear\" MChJ kompaniyasini qutqarish vazifasi topshirildi. Oxirgi 6 oyda kompaniyada 4 ta jiddiy muammo bir vaqtning o‘zida portladi."
   ],
   "sections": [
     {
+      "heading": "Muammo va Kontekst",
+      "paragraphs": [
+        "Bu — Karvon’dagi oxirgi dars, va u boshqalardan farq qiladi: endi yangi atama o‘rganish o‘rniga, siz oldingi 4 ta Bekatda o‘rgangan hamma narsani — moliya, marketing, operatsiyalar va strategiya — bitta real vaziyatda birlashtirib qo‘llaysiz. Xalqaro imtihonlarda (Cambridge A-Level va IB) aynan shunday ko‘p qirrali keyslar eng yuqori ball (Evaluation darajasi) talab qiladi.",
+        "\"SilkRoad Wear\" MChJ kompaniyasida 4 ta muammo bir vaqtning o‘zida portladi: 1) Moliya — qog‘ozda yillik foyda bor, lekin omborda 350 million so‘mlik sotilmagan qishki kiyim yotibdi, kassada esa xodimlarga oylik to‘lashga pul yetishmayapti. 2) Marketing — Instagram reklamasiga oyiga 20 mln so‘m sarflanmoqda, lekin xaridorlarning 90% i faqat bir marta xarid qilib, qaytib kelmayapti. 3) Operatsiyalar — tikuv sexida 30 ta tikuvchi tez ishlayapti, lekin mahsulotni qadoqlash va tekshirish bo‘limida atigi 2 kishi o‘tirgani uchun buyurtmalar 5 kunga kechikyapti. 4) Strategiya — Uzum Market va xorijiy arzon brendlar bozorga kirib, oddiy futbolkalar narxini tushirib yubordi."
+      ]
+    },
+    {
+      "heading": "1-Muammo: Moliya — Profit Bor, Lekin Cash Yo‘q",
+      "paragraphs": [
+        "Diagnostika: Bu — 2.1-darsda o‘rgangan Cash Flow vs. Profit muammosining aniq namunasi. Kompaniya qog‘ozda foyda ko‘rsatayotgan bo‘lishi mumkin (sotilgan tovarlar hisobga olinganda), lekin 350 million so‘mlik ombordagi sotilmagan tovar — bu \"muzlatilgan naqd pul\" (4.2-darsdagi Inventory Management tushunchasi). Bu pul kassada emas, omborda \"yotibdi\".",
+        "Yechim: Ombordagi 350 million so‘mlik eski tovarni tezlik bilan (hatto 30% chegirma bilan bo‘lsa ham) naqd pulga aylantirish — chunki 245 million so‘m \"hozir\" qo‘lga tegadigan naqd pul, 350 million so‘mlik \"kelajakda balki sotiladigan\" tovardan ko‘ra qimmatroq, agar kompaniya shu zahoti oylik to‘lay olmasa. Bir vaqtning o‘zida, samarasiz Instagram reklamasini (quyida tahlil qilinadi) vaqtincha to‘xtatib, naqd pulni tejash kerak.",
+        "Nega muhim? Avval naqd pulni qutqaring, keyin kengaying: kassasi bo‘sh kompaniya uchun uzoq muddatli strategiya ishlamaydi — birinchi navbatda Cash Flow va Break-Even’ni (2.2-darsda o‘rgangan) tiklash shart, aks holda kompaniya strategik rejalarni amalga oshirishga ulgurmasdan bankrot bo‘lib qolishi mumkin."
+      ]
+    },
+    {
+      "heading": "2-Muammo: Marketing — Reklama Ko‘p, Lekin Mijoz Qaytmayapti",
+      "paragraphs": [
+        "Diagnostika: Bu — 3.4-darsda o‘rgangan Product-Market Fit muammosi. Xaridorlarning 90% i faqat bir marta xarid qilib, qaytib kelmayapti — bu past Retention va yuqori CAC/LTV nisbatini anglatadi (LTV < CAC bo‘lishi ehtimoli katta, chunki mijoz faqat bir marta pul to‘laydi, lekin reklama xarajati har safar sarflanadi).",
+        "Yechim: Reklama byudjetini ko‘paytirishdan oldin, nega mijozlar qaytib kelmayotganini aniqlash kerak — bu mahsulot sifatimi, narximi, yoki xizmat tajribasimi? Hali Product-Market Fit topilmagan holda reklamaga pul sarflash — \"teshik chelakka suv quyish\"ga o‘xshaydi (2.4-darsda o‘rgangan tushuncha).",
+        "Nega muhim? Muammolarni ketma-ket yeching: tizimda Bottleneck va past Retention turganda reklamaga pul tikish zararni tezlashtiradi — chunki yangi kelgan mijozlar ham xuddi eskilaridek bir marta xarid qilib ketadi."
+      ]
+    },
+    {
+      "heading": "3-Muammo: Operatsiyalar — Tikuv Tez, Qadoqlash Sekin",
+      "paragraphs": [
+        "Diagnostika: Bu — 4.1-darsda o‘rgangan Operations Bottleneck muammosining klassik namunasi. 30 ta tikuvchi tez ishlasa ham, qadoqlash va tekshirish bo‘limida atigi 2 kishi bo‘lgani uchun, butun tizimning tezligi shu 2 kishi bilan cheklangan — xuddi Oqtepa Lavash misolidagi sekin kassadek.",
+        "Yechim: Qo‘shimcha tikuvchi yollash yoki tikish tezligini oshirish — bu muammoni hal qilmaydi, chunki Bottleneck tikuvda emas, qadoqlashda. To‘g‘ri yechim — tikuv sexidagi ayrim xodimlarni (masalan, 3 nafarini) qadoqlash va sifat nazoratiga (QA, 4.3-darsda o‘rgangan) o‘tkazish, shunda butun zanjir tezligi muvozanatlashadi.",
+        "Nega muhim? Eng sekin nuqtani toping: Bottleneck bo‘lmagan joyni (bu holda — tikuv) tezlashtirish pulni behuda sarflashdir. Avval aynan Bottleneck’ni (qadoqlash) kuchaytirish kerak."
+      ]
+    },
+    {
+      "heading": "4-Muammo: Strategiya — Narx Urushida O‘rtada Qolib Ketish",
+      "paragraphs": [
+        "Diagnostika: Bu — 5.1-darsda o‘rgangan Porter's Generic Strategies muammosi. SilkRoad Wear oddiy futbolkalar bilan Uzum Market va xorijiy arzon brendlar bilan bir xil \"maydonda\" — Cost Leadership maydonida — raqobatlashmoqda, lekin ularning miqyosi (Economies of Scale) yo‘q. Bu — Porter aytgan \"Stuck in the Middle\" (o‘rtada qolib ketish) holatining aniq namunasi.",
+        "Yechim: Arzon futbolkalar bozoridagi narx urushidan chiqib, tor va yuqori marjali yo‘nalishga (Focus/Niche strategiyasi) o‘tish — masalan, maktab va korporativ sport formalari kabi segmentga ixtisoslashish, bu yerda narx urushi kamroq, mijozlar sodiqroq.",
+        "Nega muhim? Gigantlar bilan ularning maydonida urishmang: katta tarmoqlar har doim narx bo‘yicha kichik kompaniyani yengadi — ular bilan Cost Leadership o‘ynash o‘rniga, Niche strategiyasiga o‘ting."
+      ]
+    },
+    {
       "heading": "CEO Sifatida 90 Kunlik Qutqaruv Rejasi",
-      "paragraphs": ["Agar siz Cambridge A-Level (AO4 Evaluation) yoki IB Business Management imtihonida mana shunday murakkab keysga duch kelsangiz, eng yuqori ball oladigan javob tartib va ustuvorlikka asoslanadi:"],
+      "paragraphs": [
+        "Agar siz Cambridge A-Level (AO4 Evaluation) yoki IB Business Management imtihonida mana shunday murakkab keysga duch kelsangiz, eng yuqori ball oladigan javob tartib va ustuvorlikka asoslanadi — barcha 4 ta muammoni bir vaqtda hal qilishga urinish o‘rniga, ularni mantiqiy ketma-ketlikda, bir-biriga bog‘lab hal qilish kerak."
+      ],
       "table": {
         "headers": ["Bosqich", "Qaysi Muammo Hal Qilinadi?", "Aniq Harakat"],
         "rows": [
@@ -17,6 +58,15 @@
           ["61-90-kunlar: Barqaror O‘sish", "Mijoz Sodiqligi (LTV)", "Korporativ mijozlar bilan yillik shartnomalar (Switching Costs) tuzib, takroriy buyurtmalar dvigatelini yoqish."]
         ]
       }
+    },
+    {
+      "heading": "AO1–AO4: Xalqaro Imtihonda Qanday Baholanasiz",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Cambridge va IB imtihonlari javoblaringizni to‘rtta aniq mezon (Assessment Objectives) bo‘yicha baholaydi — har biri oldingisidan chuqurroq fikrlashni talab qiladi.",
+        "Qanday ishlaydi? AO1 (Knowledge — Bilim) — asosiy biznes atamalari va formulalarini aniq bilish (masalan, Break-Even formulasini to‘g‘ri yoza olish). AO2 (Application — Qo‘llash) — nazariyani aynan berilgan kompaniya kontekstiga bog‘lash (masalan, \"SilkRoad Wear uchun Bottleneck — bu qadoqlash bo‘limi\" deb aniq ko‘rsatish, shunchaki \"Bottleneck muammo\" deb umumiy gapirish emas). AO3 (Analysis — Tahlil) — sabab-oqibat zanjirini (\"Agar X qilinsa → Y o‘zgaradi → natijada Z sodir bo‘ladi\") mantiqiy ko‘rsatish. AO4 (Evaluation — Baholash) — qarorning ijobiy va salbiy tomonlarini taroziga solib, \"Qaysi sharoitda bu qaror ishlaydi va eng katta xavf nimada?\" degan yakuniy hukm chiqarish.",
+        "Hayotiy misol: \"Bottleneck mavjud\" deyish — AO1 (bilim). \"SilkRoad Wear’da Bottleneck — qadoqlash bo‘limi, chunki u yerda atigi 2 kishi ishlaydi\" deyish — AO2 (qo‘llash). \"Agar 3 ta tikuvchi qadoqlashga o‘tkazilsa, Capacity Utilisation muvozanatlashadi, bu esa yetkazib berish vaqtini 5 kundan 1 kunga tushiradi, natijada mijozlar sodiqligi oshadi\" deyish — AO3 (tahlil). \"Bu yechim samarali, lekin xavfi shundaki, tikuv sexida endi kam odam qolgani uchun, agar talab keskin oshsa, tikish Bottleneck’ga aylanishi mumkin — shuning uchun bu vaqtinchalik, 3 oylik yechim bo‘lishi va keyin yangi xodim yollash rejalashtirilishi kerak\" deyish — AO4 (baholash).",
+        "Nega muhim? Biznes — yaxlit tizim: moliya, marketing, operatsiyalar va strategiya bir-biriga zanjirdek bog‘langan — bitta bo‘g‘inni o‘zgartirsangiz, qolgan uchtasiga ham ta'sir qiladi. Eng yuqori ball — faqat bitta muammoni chuqur tahlil qilishda emas, balki barcha to‘rtta bo‘limning bir-biriga qanday ta'sir qilishini ko‘rsata olishda."
+      ]
     }
   ],
   "sandbox": { "type": "ceo-turnaround" },

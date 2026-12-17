@@ -2,12 +2,60 @@
   "lessonId": "5.2",
   "hook": [
     "O‘zbekistonda bitta kafe zo‘r ishlab ketsa, 3 oydan keyin o‘sha ko‘chada xuddi shunaqa 5 ta kafe ochiladi. Yangi o‘quv markazi ochilsa, ertasi kuni yonida nusxasi paydo bo‘ladi. Nega? Chunki bu bizneslarda himoya devori (Competitive Moat) yo‘q!",
-    "Uorren Baffet biznesni o‘rta asr qal'asiga o‘xshatadi: qal'a qanchalik boy bo‘lsa, unga hujum qiluvchilar shunchalik ko‘p bo‘ladi. Qal'ani saqlab qolish uchun uning atrofida timsohlar suzib yuradigan chuqur suvli xandaq (Moat) bo‘lishi kerak.",
-    "Strategiya mutaxassisi Hamilton Helmer (7 Powers kitobi muallifi) va Acquired podkasti dunyodagi eng kuchli kompaniyalar (Apple, Netflix, Uzum) raqobatchilardan o‘zini qanday himoya qilishini 7 ta qudratli ustunlik orqali isbotlab bergan."
+    "Uorren Baffet biznesni o‘rta asr qal'asiga o‘xshatadi: qal'a qanchalik boy bo‘lsa, unga hujum qiluvchilar shunchalik ko‘p bo‘ladi. Qal'ani saqlab qolish uchun uning atrofida timsohlar suzib yuradigan chuqur suvli xandaq (Moat) bo‘lishi kerak."
   ],
   "sections": [
     {
-      "heading": "Eng Kuchli 4 Ta \"Himoya Xandagi\" Qanday Ishlaydi?",
+      "heading": "Muammo va Kontekst",
+      "paragraphs": [
+        "Yaxshi g‘oya — bu boylik kafolati emas. Agar sizning g‘oyangizni raqobatchi 3 oy ichida oson ko‘chirib ola olsa, siz qancha ko‘p mehnat qilmang, u baribir sizning mijozlaringizni arzonroq narx bilan tortib olishi mumkin. Shuning uchun har bir uzoq muddatli muvaffaqiyatli kompaniya ortida — hatto u buni ongli ravishda qurmagan bo‘lsa ham — raqobatchilar osongina ko‘chira olmaydigan bir yoki bir nechta \"himoya xandagi\" (Moat) yotadi.",
+        "Strategiya mutaxassisi Hamilton Helmer (7 Powers kitobi muallifi) dunyodagi eng kuchli kompaniyalar (Apple, Netflix, Uzum) raqobatchilardan o‘zini qanday himoya qilishini bir nechta qudratli ustunlik orqali isbotlab bergan. Bugun biz ulardan eng muhim to‘rttasini chuqur o‘rganamiz."
+      ]
+    },
+    {
+      "heading": "Switching Costs — O‘tish Xarajati",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Switching Costs — mijoz bir kompaniyadan raqobatchisiga o‘tganda yo‘qotadigan vaqt, ma'lumot yoki pul. Bu xarajat qancha yuqori bo‘lsa, mijoz shuncha ko‘p \"yopishib\" qoladi, hatto raqobatchi arzonroq yoki yaxshiroq bo‘lsa ham.",
+        "Qanday ishlaydi? Kompaniya mijozni atayin \"ushlab qolish\" uchun emas, balki o‘z mahsulotlari va xizmatlarini bir-biriga chambarchas bog‘lab (ekotizim yaratib) ishlaydi — natijada mijoz uchun faqat bitta xizmatdan voz kechish butun tizimdan voz kechish bilan barobar bo‘lib qoladi.",
+        "Hayotiy misol: Apple ekotizimi — iPhone, AirPods va MacBook bir-biri bilan juda qulay ishlaydi (masalan, bitta tugma bosib fayllarni uzatish). Agar foydalanuvchi Android’ga o‘tsa, bu qulayliklarning ko‘pini yo‘qotadi — bu psixologik va amaliy Switching Cost. Xuddi shunday, 1C kabi buxgalteriya dasturidan boshqa dasturga o‘tish — barcha moliyaviy ma'lumotlarni qayta kiritish va xodimlarni qayta o‘qitishni talab qiladi.",
+        "Nega muhim? Mijozni qulaylik bilan bog‘lang: mijozga shunchalik qulay xizmat va tarix yaratingki, boshqa joyga o‘tish unga og‘irlik qilsin — bu raqobatchining eng arzon narx taklifini ham samarasiz qilib qo‘yadi."
+      ]
+    },
+    {
+      "heading": "Counter-Positioning — Qarshi Pozitsiya",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Counter-Positioning — yangi kompaniya shunday biznes modelini tanlaydiki, eski, o‘rnashgan gigant undan nusxa ko‘chirmoqchi bo‘lsa, bu uning o‘z mavjud foydali biznesini \"o‘ldiradi\" — shuning uchun gigant nusxa ko‘chirishdan qo‘rqadi yoki buni qila olmaydi.",
+        "Qanday ishlaydi? Bu — eski kompaniyaning o‘z kuchli tomoni aslida uning zaif tomoniga aylanishi: yangi model eskisidan ko‘ra yaxshiroq bo‘lishi mumkin, lekin eski kompaniya buni qabul qilolmaydi, chunki bu uning joriy daromad manbasiga zarar yetkazadi.",
+        "Hayotiy misol: Netflix obuna modelini taklif qilganda, Blockbuster (video-kassalar ijarasi gigantida) bunga o‘tishi mumkin edi, lekin Blockbuster’ning asosiy daromadi kechikkan kassetalar uchun olingan jarimalardan kelardi — agar u obuna modeliga o‘tsa, bu daromad manbasi butunlay yo‘qolardi. Shuning uchun Blockbuster Netflix’ga qarshi samarali javob bera olmadi va bozordan chiqib ketdi.",
+        "Nega muhim? Bu strategiya ayniqsa kichik, yangi kompaniyalar uchun kuchli, chunki ular gigantlar bilan to‘g‘ridan-to‘g‘ri kurashish o‘rniga, gigantning o‘z muvaffaqiyatini uning zaif tomoniga aylantiradi."
+      ]
+    },
+    {
+      "heading": "Economies of Scale — Miqyos Tejamkorligi",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Economies of Scale — ishlab chiqarish yoki sotish hajmi oshgani sari, bitta mahsulot birligining o‘rtacha tannarxi pasayib boradigan hodisa.",
+        "Qanday ishlaydi / Formula: Agar kompaniya 10 barobar ko‘proq xomashyo sotib olsa, u odatda yetkazib beruvchidan ancha katta chegirma oladi (Purchasing Economies), qimmat uskunalardan to‘liq foydalanadi (Technical Economies) va bitta reklama kampaniyasi ko‘proq mijozga yetib boradi (Marketing Economies) — barchasi birlik xarajatini pasaytiradi.",
+        "Hayotiy misol: Artel yiliga millionlab texnika chiqargani uchun butlovchi qismlarni kichik sexlardan 30% arzon sotib oladi. Kichik, endi boshlagan raqobatchi esa bir xil qismni ancha qimmatga sotib olishga majbur — bu uning hech qachon Artel bilan narx bo‘yicha raqobatlasha olmasligini anglatadi.",
+        "Nega muhim? Miqyos — kuch: katta hajmda xarid qilish va ishlab chiqarish tannarxni tushirib, kichik raqobatchilar uchun deyarli yengib bo‘lmaydigan devor yaratadi. Lekin diqqat: Diseconomies of Scale ham mavjud — kompaniya haddan tashqari kattalashib ketganda byurokratiya va nazorat sustlashuvi tufayli birlik xarajati aksincha oshib ketishi mumkin."
+      ]
+    },
+    {
+      "heading": "Network Effects — Tarmoq Effekti",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Network Effects — har bir yangi foydalanuvchi (sotuvchi yoki xaridor) platformani barcha boshqa foydalanuvchilar uchun avtomatik ravishda foydaliroq qiladigan hodisa (1.2-darsda birinchi marta o‘rgangan edik).",
+        "Qanday ishlaydi? Bu — o‘z-o‘zini kuchaytiruvchi doira: ko‘proq sotuvchi → ko‘proq xaridor jalb qiladi → ko‘proq xaridor → yana ko‘proq sotuvchini jalb qiladi. Vaqt o‘tishi bilan yetakchi platforma bilan raqobatchi o‘rtasidagi farq kichraymaydi, aksincha kattalashib boradi.",
+        "Hayotiy misol: Uzum Market — eng ko‘p xaridor shu yerda bo‘lgani uchun barcha sotuvchilar shu yerga keladi, bu esa yanada ko‘proq xaridorni jalb qiladi. Yangi marketpleys ochgan raqobatchi, hatto texnik jihatdan yaxshiroq sayt qursa ham, boshida hech qanday sotuvchi yoki xaridorga ega emas — bu \"bo‘sh zal\" muammosi uni boshlang‘ich bosqichda juda zaif qiladi.",
+        "Nega muhim? Network Effects — eng kuchli, lekin eng sekin quriladigan Moat turlaridan biri: uni qurish qiyin, lekin bir marta qurilgach, uni buzish deyarli imkonsiz bo‘lib qoladi."
+      ]
+    },
+    {
+      "heading": "Real Kompaniya Tahlili: Bir Nechta Moat’ning Birgalikda Ishlashi",
+      "paragraphs": [
+        "Eng kuchli kompaniyalar ko‘pincha bitta emas, bir nechta Moat’ni birgalikda quradi. Masalan, tasavvur qiling, Uzum ekotizimi faqat Network Effects’ga (marketpleys) tayanmasdan, balki Switching Costs ham yaratadi: agar foydalanuvchi Uzum’da bank hisobi, nasiya tarixi va xarid tarixiga ega bo‘lsa, boshqa platformaga o‘tish unga noqulay bo‘lib qoladi — chunki u butun moliyaviy va xarid tarixini qaytadan boshlashi kerak bo‘ladi. Bu ikki Moat’ning birgalikda ishlashi — faqat bitta Moat’ga ega raqobatchidan ancha kuchliroq himoyani ta'minlaydi."
+      ]
+    },
+    {
+      "heading": "Qisqacha Taqqoslash",
       "table": {
         "headers": ["Ustunlik (Power)", "Real Hayotdagi Mexanizmi", "O‘zbekiston va Jahon Misoli"],
         "rows": [

@@ -2,12 +2,60 @@
   "lessonId": "5.3",
   "hook": [
     "O‘zbekiston fintex bozoriga qarang: bir paytlar Click va Payme faqat kommunal to‘lovlar va kartadan kartaga pul o‘tkazish bilan shug‘ullanardi. Lekin bozorga Uzum ekotizimi kirib kelib, bir ilova ichida ham marketpleys, ham bank, ham nasiya xizmatini birlashtirgach, o‘yin qoidalari bir kechada o‘zgardi!",
-    "Endi bitta xizmatning o‘zi yetarli emas edi. Kompaniya o‘sishi uchun 4 ta yo‘ldan birini tanlashi kerak bo‘ldi (strategiya professori Igor Ansoffning mashhur Ansoff Matrix jadvali): 1) Eski mijozlarga ko‘proq sotish (Market Penetration), 2) Yangi hudud yoki davlatga chiqish (Market Development), 3) Yangi mahsulot yaratish (Product Development), 4) Butunlay yangi sohaga kirish (Diversification).",
-    "Va eng muhim savol: buni o‘zimiz noldan quramizmi (Organic Growth) yoki tayyor kompaniyani sotib olamizmi (Acquisition / Joint Venture)?"
+    "Endi bitta xizmatning o‘zi yetarli emas edi. Kompaniya o‘sishi uchun 4 ta yo‘ldan birini tanlashi kerak bo‘ldi, va eng muhim savol: buni o‘zimiz noldan quramizmi yoki tayyor kompaniyani sotib olamizmi?"
   ],
   "sections": [
     {
-      "heading": "O‘zimiz Quraylikmi (Organic) Yoki Sotib Olaylikmi (Inorganic)?",
+      "heading": "Muammo va Kontekst",
+      "paragraphs": [
+        "Kompaniya o‘z bozorida ma'lum darajaga yetgach, rahbariyat oldida qiyin savol paydo bo‘ladi: \"Keyingi o‘sish qayerdan keladi?\" Ko‘pchilik tasodifiy, intuitsiyaga asoslangan qaror qabul qiladi — \"keling, yangi mahsulot chiqaramiz\" yoki \"keling, boshqa shaharga chiqamiz\", aniq tahlilsiz.",
+        "Strategiya professori Igor Ansoff bu qarorni tizimlashtirib, mashhur Ansoff Matrix jadvalini yaratdi — kompaniyaning o‘sish yo‘nalishini ikkita o‘lchov (mahsulot va bozor) bo‘yicha to‘rtta aniq strategiyaga ajratuvchi vosita. Bugun biz shu matritsani, o‘sishni amalga oshirish usullarini (Organic vs. Inorganic) va qarorlarni qabul qilishning ikki kuchli vositasini — Force Field Analysis va Decision Trees — o‘rganamiz."
+      ]
+    },
+    {
+      "heading": "Ansoff Matrix — O‘sishning To‘rt Yo‘li",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Ansoff Matrix — kompaniyaning o‘sish strategiyasini \"Mahsulot yangi yoki eskimi\" va \"Bozor yangi yoki eskimi\" degan ikki savol asosida to‘rtta katakka ajratuvchi jadval.",
+        "Qanday ishlaydi? Market Penetration (Bozorga Chuqurroq Kirish) — eski mahsulot, eski bozor: mavjud mijozlarga ko‘proq sotish (masalan, ko‘proq reklama, sodiqlik dasturi). Market Development (Yangi Bozorga Chiqish) — eski mahsulot, yangi bozor: mavjud mahsulotni yangi hudud, davlat yoki mijoz segmentiga olib chiqish. Product Development (Yangi Mahsulot Yaratish) — yangi mahsulot, eski bozor: mavjud mijozlarga yangi mahsulot taklif qilish. Diversification (Diversifikatsiya) — yangi mahsulot, yangi bozor: butunlay yangi sohaga kirish, bu eng xavfli, lekin eng katta o‘sish salohiyatiga ega yo‘l.",
+        "Hayotiy misol: Payme’ning mavjud mijozlariga ko‘proq tranzaksiya qilishga undovchi aksiyalar o‘tkazishi — Market Penetration. Payme’ning boshqa davlatga (masalan, Qozog‘istonga) chiqishi — Market Development. Payme’ning yangi Payme Plus obuna xizmatini qo‘shishi — Product Development. Uzum’ning to‘lov xizmatidan tashqari marketpleys va bank xizmatlarini ham qo‘shishi — Diversification (butunlay yangi sohalarga kirish).",
+        "Nega muhim? Avval bor bozoringizni siqib oling (Market Penetration): yangi sohaga sakrashdan oldin hozirgi mijozlaringizga ko‘proq xizmat soting — bu eng kam xavfli o‘sishdir. Diversification eng ko‘p potentsial foyda bersa-da, eng ko‘p noma'lumlik va xavfni ham olib keladi, chunki kompaniya bir vaqtning o‘zida yangi mahsulot va yangi bozorni o‘rganishi kerak bo‘ladi."
+      ]
+    },
+    {
+      "heading": "Organic Growth vs. Mergers & Acquisitions vs. Joint Venture",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Ansoff Matrix’da qaysi yo‘nalishni tanlashdan qat'i nazar, kompaniya buni qanday amalga oshirishni ham hal qilishi kerak: noldan o‘zi qurishmi (Organic Growth), raqobatchini sotib olishmi (M&A) yoki boshqa kompaniya bilan kuch birlashtirishmi (Joint Venture)?",
+        "Qanday ishlaydi? Organic Growth (Ichki/Organik O‘sish) — kompaniya o‘z foydasi hisobidan yangi filial ochadi yoki noldan yangi dastur yozadi; bu xavfsiz va to‘liq nazorat beradi, lekin sekin — bozor tez o‘zgarayotganda ulgurmay qolish mumkin. Mergers & Acquisitions (M&A — Sotib Olish/Qo‘shilish) — raqobatchini yoki tayyor texnologiyaga ega startapni sotib olish; bu juda tez — tayyor mijozlar bazasi va litsenziyani 1 kunda olasiz, lekin qimmat va ikki jamoa madaniyati chiqishmay qolishi mumkin. Joint Venture (Qo‘shma Korxona) — ikkita kompaniya yangi loyiha uchun kuch va pulni birlashtiradi, lekin har biri mustaqil qoladi; bu katta va xavfli loyihalarda xarajat va xavfni 50/50 bo‘lishish imkonini beradi.",
+        "Hayotiy misol: Uzum va Apelsin bankining birlashuvi — M&A namunasi: Uzum tayyor bank litsenziyasi va mijozlar bazasini noldan qurish o‘rniga, mavjud bankni sotib oldi.",
+        "Nega muhim? Vaqt puldan qimmat bo‘lganda sotib oling: noldan litsenziya olish va jamoa yig‘ish 2 yil vaqt olsa, tayyor kichik kompaniyani sotib olish bozorni yutib olishning eng tez yo‘li. Imtihonda bu uch usul orasidagi farq — Horizontal Integration (bir xil soha va bosqichdagi raqobatchini sotib olish, masalan ikkita supermarket tarmog‘ining birlashuvi) va Conglomerate Integration (bir-biriga umuman aloqasi bo‘lmagan sohadagi kompaniyani sotib olish) orqali yanada aniqlashtiriladi."
+      ]
+    },
+    {
+      "heading": "Force Field Analysis — O‘zgarishga Qarshilik va Qo‘llab-Quvvatlash Kuchlari",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Force Field Analysis (Kurt Lewin tomonidan yaratilgan) — kompaniyadagi istalgan o‘zgarishni (yangi strategiya, yangi tizim) amalga oshirishdan oldin, uni qo‘llab-quvvatlovchi kuchlar (Driving Forces) va unga qarshilik qiluvchi kuchlar (Restraining Forces) ni tahlil qilish vositasi.",
+        "Qanday ishlaydi? Har bir kuch (ham qo‘llab-quvvatlovchi, ham qarshilik qiluvchi) 1 dan 5 gacha ball bilan baholanadi. Agar Driving Forces’ning jami bali Restraining Forces’dan ancha yuqori bo‘lsa, o‘zgarish muvaffaqiyatli bo‘lish ehtimoli yuqori. Agar aksincha bo‘lsa, o‘zgarishni amalga oshirishdan oldin qarshilik sabablarini (masalan, xodimlarning yangi tizimdan qo‘rqishi) hal qilish kerak.",
+        "Hayotiy misol: Masalan, tasavvur qiling, kompaniya yangi raqamli hisobot tizimiga o‘tmoqchi. Driving Forces: tezroq hisobot (4 ball), xatolarni kamaytirish (3 ball) — jami 7. Restraining Forces: xodimlarning yangi tizimni o‘rganishga qarshiligi (3 ball), qo‘shimcha xarajat (2 ball) — jami 5. Driving Forces ustunroq (7 > 5), demak o‘zgarish, agar yaxshi tushuntirilsa, muvaffaqiyatli bo‘lishi mumkin.",
+        "Nega muhim? Bu vosita rahbarga o‘zgarishni \"albatta qilamiz\" deb majburlash o‘rniga, qarshilik sabablarini oldindan ko‘rib, ularni yumshatish choralarini (masalan, xodimlarga qo‘shimcha o‘qitish) rejalashtirish imkonini beradi."
+      ]
+    },
+    {
+      "heading": "Decision Trees — Ehtimollik Asosida Qaror Qabul Qilish",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Decision Trees — har bir strategik variantning mumkin bo‘lgan natijalarini, ularning ehtimollik foizini va moliyaviy natijasini vizual \"daraxt\" shaklida ko‘rsatib, qaysi variant o‘rtacha ko‘proq daromad berishini hisoblash usuli.",
+        "Qanday ishlaydi / Formula: Har bir \"shoxcha\" uchun Expected Value (Kutilayotgan Qiymat) hisoblanadi: Expected Value = (Natija 1 ehtimoli × Natija 1 foydasi) + (Natija 2 ehtimoli × Natija 2 foydasi), va hokazo. Qaysi variantning Expected Value’si yuqori bo‘lsa, odatda o‘sha variant tanlanadi — garchi u yuqori xavfga ega bo‘lsa ham.",
+        "Hayotiy misol (raqamlar bilan): Masalan, tasavvur qiling, kompaniya yangi bozorga chiqishni (Market Development) rejalashtirmoqda. Agar muvaffaqiyatli bo‘lsa (60% ehtimollik), 500 million so‘m foyda keltiradi; agar muvaffaqiyatsiz bo‘lsa (40% ehtimollik), 100 million so‘m zarar keltiradi. Expected Value = (0.6 × 500 000 000) + (0.4 × −100 000 000) = 300 000 000 − 40 000 000 = 260 000 000 so‘m — bu musbat, demak statistik jihatdan oqlanadigan qaror.",
+        "Nega muhim? Katta qarorlarni hissiyot bilan emas, ehtimollik bilan qabul qiling: har bir variantning muvaffaqiyat foizi va xarajatini oldindan hisoblash — \"ichimda yaxshi tuyg‘u bor\" degan taxmindan ancha ishonchliroq asos beradi."
+      ]
+    },
+    {
+      "heading": "Real Kompaniya Tahlili: Uzum Ekotizimining Diversifikatsiyasi",
+      "paragraphs": [
+        "Masalan, tasavvur qiling, Uzum o‘z marketpleys biznesidan tashqari bank va nasiya xizmatlarini qo‘shganda, bu Ansoff Matrix’da Diversification (eng xavfli, lekin eng katta potentsial) kvadrantiga to‘g‘ri keladi — chunki bu butunlay yangi mahsulot (moliyaviy xizmatlar) va qisman yangi mijoz ehtiyoji. Bunday qadamdan oldin kompaniya ehtimol Force Field Analysis orqali ichki qarshiliklarni (yangi litsenziya olish murakkabligi, yangi jamoa yollash zarurati) va Decision Tree orqali turli stsenariylarning kutilayotgan qiymatini baholagan bo‘lishi mumkin — faqat shundan keyin bunday katta, ko‘p qirrali qarorni amalga oshirish oqilona bo‘ladi."
+      ]
+    },
+    {
+      "heading": "Qisqacha Taqqoslash",
       "table": {
         "headers": ["O‘sish Usuli", "Qanday Ishlaydi?", "Ustunligi va Xavfi"],
         "rows": [

@@ -2,13 +2,51 @@
   "lessonId": "5.1",
   "hook": [
     "Tasavvur qiling, sizda 500 million so‘m bor va Toshkentda oddiy oziq-ovqat do‘koni ochmoqchisiz. Atrofingizga qarang: bir tomonda Korzinka (o‘zining yangi Korzinka Mahalla do‘konlari bilan), ikkinchi tomonda Havas diskaunterlari, uchinchi tomonda esa Uzum Tezkor 25 daqiqada uyingizga olib kelib beryapti.",
-    "Bu bozorda oddiy do‘kon ochib, ular bilan narx bo‘yicha urushish — o‘zini jarlikka tashlash bilan barobar. Nega? Garvard biznes maktabi professori Maykl Porter (Porter's Five Forces) buni 5 ta raqobat kuchi bilan tushuntiradi: bu sohada raqobat o‘ta shafqatsiz, yangi o‘yinchi kirishi oson, xaridor esa 100 metr naridagi boshqa do‘konga osongina o‘tib ketadi.",
-    "Endi teskarisiga qarang: o‘sha 500 million so‘mga hamma narsa sotadigan supermarket emas, faqat diabetik va shakarsiz shirinliklar yoki faqat professional sportchilar ozuqasi do‘konini ochsangiz-chi? Birdaniga Korzinka ham, Havas ham sizga raqobatchi bo‘lmay qoladi — siz o‘zingizning tor, yuqori marjali bozoringizda (Niche Focus) qirolga aylanasiz!"
+    "Bu bozorda oddiy do‘kon ochib, ular bilan narx bo‘yicha urushish — o‘zini jarlikka tashlash bilan barobar. Endi teskarisiga qarang: o‘sha 500 million so‘mga faqat diabetik va shakarsiz shirinliklar yoki faqat professional sportchilar ozuqasi do‘konini ochsangiz-chi? Birdaniga Korzinka ham, Havas ham sizga raqobatchi bo‘lmay qoladi!"
   ],
   "sections": [
     {
-      "heading": "G‘alaba Qozonishning 3 Ta Asosiy Strategiyasi",
-      "paragraphs": ["Maykl Porter aytadiki, bozorda \"o‘rtada qolib ketgan\" (Stuck in the Middle) kompaniyalar eng tez sinadi — na eng arzon, na eng zo‘r, na eng maxsus bo‘la olmaganlar. G‘oliblar esa 3 ta yo‘ldan faqat bittasini tanlaydi:"],
+      "heading": "Muammo va Kontekst",
+      "paragraphs": [
+        "Yangi bozorga kirishdan oldin har bir tadbirkor ikki savolga aniq javob berishi kerak: \"Bu sohada raqobat muhiti qanday — men bu yerda omon qola olamanmi?\" va \"Men aniq qaysi strategiya bilan g‘alaba qozonaman?\" Ko‘pchilik bu savollarni o‘tkazib yuborib, faqat \"g‘oyam yaxshi\" degan hissga ishonib ishni boshlaydi.",
+        "Garvard biznes maktabi professori Maykl Porter bu ikki savolga ikkita kuchli vosita orqali javob beradi: Porter's Five Forces (bozor muhitini tahlil qilish) va Porter's Generic Strategies (g‘alaba qozonish yo‘lini tanlash). Bugun biz shu ikkisini, hamda umumiy strategik tahlil vositasi SWOT Analysis’ni chuqur o‘rganamiz."
+      ]
+    },
+    {
+      "heading": "Porter's Five Forces — Bozor Muhitini 5 Kuch Orqali O‘lchash",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Porter's Five Forces — bir sohadagi raqobat kuchini va undan foyda olish imkoniyatini besh asosiy kuch orqali tahlil qiluvchi model. Bu model sohaga kirishdan oldin \"bu yerda pul topish qanchalik qiyin bo‘ladi\" degan savolga aniq javob beradi.",
+        "Qanday ishlaydi? Beshta kuch: 1) Mavjud raqobatchilar o‘rtasidagi raqobat (Rivalry Among Existing Competitors) — sohada qancha ko‘p va qancha kuchli o‘yinchi bo‘lsa, narx urushi shuncha qattiq. 2) Yangi o‘yinchilarning kirish tahdidi (Threat of New Entrants) — sohaga kirish oson bo‘lsa (Barriers to Entry past), istalgan vaqt yangi raqobatchi paydo bo‘lishi mumkin. 3) O‘rinbosar mahsulotlar tahdidi (Threat of Substitutes) — mijoz sizning mahsulotingiz o‘rniga butunlay boshqa yechim tanlashi mumkinmi? 4) Yetkazib beruvchilarning kelishuv kuchi (Bargaining Power of Suppliers) — xomashyo narxini yetkazib beruvchi diktatura qiladimi? 5) Xaridorlarning kelishuv kuchi (Bargaining Power of Buyers) — mijoz narxni pasaytirishga sizni majbur qila oladimi?",
+        "Hayotiy misol: Oziq-ovqat chakana savdosi sohasida barcha besh kuch kuchli: ko‘p yirik raqobatchi bor (Korzinka, Havas), yangi do‘kon ochish nisbatan oson (past Barriers to Entry), Uzum Tezkor kabi yetkazib berish xizmatlari o‘rinbosar bo‘ladi, xaridor 100 metr naridagi boshqa do‘konga osongina o‘tib ketadi (yuqori Buyer Power). Bu — \"shafqatsiz\" soha, bu yerda yuqori foyda topish juda qiyin.",
+        "Nega muhim? Barriers to Entry (Sohaga Kirish To‘siqlari) — katta boshlang‘ich kapital, patentlar, davlat litsenziyalari, kuchli brend sodiqligi va Economies of Scale kabi omillar — qanchalik baland bo‘lsa, mavjud kompaniyalar shunchalik xavfsiz his qiladi. Sohaga kirishdan oldin shu beshta kuchni tahlil qilmasdan kirish — ko‘zni yumib jangga kirish bilan barobar."
+      ]
+    },
+    {
+      "heading": "Porter's Generic Strategies — G‘alaba Qozonishning 3 Yo‘li",
+      "paragraphs": [
+        "Oddiy tilda nima bu? Agar Five Forces sizga \"bu bozor qanchalik qiyin\" ekanini ko‘rsatsa, Generic Strategies sizga \"bu qiyin bozorda qanday g‘alaba qozonish mumkin\" ekanini ko‘rsatadi. Porter aytadiki, bozorda \"o‘rtada qolib ketgan\" (Stuck in the Middle) kompaniyalar eng tez sinadi — na eng arzon, na eng zo‘r, na eng maxsus bo‘la olmaganlar. G‘oliblar esa 3 ta yo‘ldan faqat bittasini tanlaydi.",
+        "Qanday ishlaydi? Cost Leadership (Eng Past Tannarx Yetakchiligi) — eng arzon narxni taklif qilish uchun xarajatni minimal darajaga tushirish, bu faqat juda katta kapital va ulkan hajmga ega gigantlarga mos. Differentiation (Farqlanish) — noyob sifat, dizayn, tezlik yoki servis orqali boshqalardan ajralib turish va qimmatroq sotish, bu kuchli brend va innovatsiyaga ega kompaniyalarga mos. Focus/Niche (Tor Yo‘nalishga Fokus) — butun bozorni emas, kichik, ammo sodiq auditoriyani mukammal qondirish, bu yangi boshlovchilar va kichik bizneslar uchun eng xavfsiz va eng daromadli yo‘l.",
+        "Hayotiy misol: Havas va Artel — Cost Leadership (katta hajm, past narx). Apple va Korzinka — Differentiation (brend, sifat, tajriba uchun qo‘shimcha to‘lov). Bolalar uchun allergiyasiz kiyimlar do‘koni yoki maxsus IT-akademiya — Focus/Niche (tor, lekin sodiq auditoriya).",
+        "Nega muhim? Gigantlar bilan ularning maydonida urishmang: katta tarmoqlar (Havas, Korzinka) narx bo‘yicha har doim kichik do‘konni yengadi — ular bilan Cost Leadership o‘ynamang. Kichik hovuzda katta baliq bo‘ling: tor bozorda (Niche) reklama arzonroq, mijozlar sodiqroq va foyda marjasi 2–3 barobar yuqori bo‘ladi."
+      ]
+    },
+    {
+      "heading": "SWOT Analysis — Ichki va Tashqi Omillarni Birlashtirish",
+      "paragraphs": [
+        "Oddiy tilda nima bu? SWOT Analysis — kompaniya strategiyasini baholashda ichki omillar va tashqi muhit omillarini bitta oddiy jadvalga birlashtiruvchi eng ko‘p qo‘llaniladigan strategik tahlil vositasi.",
+        "Qanday ishlaydi? To‘rt harf — to‘rt savol: Strengths (Kuchli Tomonlar) — kompaniyaning ichki ustunliklari nima (masalan, kuchli brend, sodiq mijozlar)? Weaknesses (Zaif Tomonlar) — kompaniyaning ichki kamchiliklari nima (masalan, kichik byudjet, tajribasiz jamoa)? Opportunities (Imkoniyatlar) — tashqi muhitda qanday ijobiy o‘zgarishlardan foydalanish mumkin (masalan, yangi texnologiya, o‘sayotgan bozor)? Threats (Tahdidlar) — tashqi muhitda qanday xavflar bor (masalan, yangi raqobatchi, qonun o‘zgarishi)?",
+        "Hayotiy misol: Masalan, tasavvur qiling, yangi onlayn o‘quv kursi kompaniyasi SWOT tahlil qilsa: Strength — tajribali o‘qituvchilar jamoasi; Weakness — kichik marketing byudjeti; Opportunity — O‘zbekistonda onlayn ta'limga talabning o‘sishi; Threat — xorijiy bepul platformalarning (Coursera, YouTube) kirib kelishi.",
+        "Nega muhim? SWOT — Five Forces va Generic Strategies’dan farqli o‘laroq, faqat bitta sohaga emas, har qanday kompaniyaning istalgan vaziyatiga qo‘llanadigan universal vosita. Lekin uning kuchi — faqat ro‘yxat tuzishda emas, balki har bir Strength’ni Opportunity’ga qanday bog‘lash, har bir Weakness’ni Threat’dan qanday himoya qilish kerakligini aniqlashda."
+      ]
+    },
+    {
+      "heading": "Real Kompaniya Tahlili: Niche Strategiyaning Kuchi",
+      "paragraphs": [
+        "Masalan, tasavvur qiling, oddiy oziq-ovqat do‘koni ochish o‘rniga, tadbirkor o‘z 500 million so‘mini faqat diabetik va shakarsiz mahsulotlarga ixtisoslashgan do‘konga yo‘naltiradi. Bu qaror Five Forces mantig‘ini butunlay o‘zgartiradi: endi Korzinka va Havas uning to‘g‘ridan-to‘g‘ri raqobatchisi emas (ular bu tor segmentga ixtisoslashmagan), yangi raqobatchining kirishi qiyinroq (maxsus bilim va yetkazib beruvchilar tarmog‘i kerak), va mijozlar ancha sodiq bo‘ladi (chunki alternativ juda kam). Bu — Focus/Niche strategiyasining amaliy isboti: tor bozorni tanlash orqali kompaniya Five Forces’ning barcha besh kuchini o‘ziga nisbatan yumshatadi."
+      ]
+    },
+    {
+      "heading": "Qisqacha Taqqoslash",
       "table": {
         "headers": ["Strategiya", "Qanday Ishlaydi?", "Real Misol", "Kimga Mos?"],
         "rows": [
