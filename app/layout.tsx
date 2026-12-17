@@ -25,11 +25,14 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://karvon-biz.uz"),
   title: "Karvon — Xalqaro biznes ta’limi har bir o‘zbek o‘quvchisi uchun",
   description:
-    "Cambridge A-Level va IB standartlari asosida o‘zbek tilidagi bepul biznes darslari va 24 ta real kompaniya tahlili.",
+    "Karvon (karvon-biz.uz) — o‘zbek tilidagi bepul xalqaro biznes ta’limi platformasi: Cambridge A-Level (9609) va IB Business standartlari asosidagi 25 ta dars, 5 ta Bekat, kalkulyatorlar va 24 ta real kompaniya tahlili.",
+  alternates: {
+    canonical: "https://www.karvon-biz.uz",
+  },
   openGraph: {
     title: "Karvon — Xalqaro biznes ta’limi har bir o‘zbek o‘quvchisi uchun",
     description:
-      "Cambridge A-Level va IB standartlari asosida o‘zbek tilidagi bepul biznes darslari va 24 ta real kompaniya tahlili.",
+      "Karvon (karvon-biz.uz) — o‘zbek tilidagi bepul xalqaro biznes ta’limi platformasi: Cambridge A-Level (9609) va IB Business standartlari asosidagi 25 ta dars, 5 ta Bekat, kalkulyatorlar va 24 ta real kompaniya tahlili.",
   },
   verification: {
     google: "cVN39U-uOlWasNH3h-CGGWNRtSEH_mNoln_wbCBn0fs",
@@ -46,6 +49,32 @@ export const metadata: Metadata = {
   },
 };
 
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "EducationalOrganization",
+      name: "Karvon",
+      alternateName: ["karvon-biz.uz", "Karvon Biznes Ta'limi"],
+      url: "https://www.karvon-biz.uz",
+      logo: "https://www.karvon-biz.uz/icon-192x192.png",
+      description:
+        "O‘zbek tilidagi bepul xalqaro biznes ta'limi platformasi — Cambridge A-Level (9609) va IB Business standartlari asosidagi 25 ta dars, 5 ta Bekat, kalkulyatorlar va real kompaniyalar tahlili.",
+      inLanguage: "uz",
+      areaServed: { "@type": "Country", name: "Uzbekistan" },
+      sameAs: ["https://t.me/karvon_biz", "https://www.instagram.com/karvon.biz/"],
+    },
+    {
+      "@type": "WebSite",
+      name: "Karvon",
+      url: "https://www.karvon-biz.uz",
+      inLanguage: "uz",
+      description:
+        "Bilim bilan boshlangan yo‘l — o‘zbek o‘quvchilari uchun bepul biznes va menejment ta'limi.",
+    },
+  ],
+};
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
@@ -53,6 +82,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${jakarta.variable} ${inter.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col bg-(--color-sand)">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         <div className="relative min-h-screen w-full overflow-x-clip bg-[#FAF6F0]">
           <UzbekIkatMedallions side="left" className="z-0 opacity-75" />
           <UzbekIkatMedallions side="right" className="z-0 opacity-75" />
