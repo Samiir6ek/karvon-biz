@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { ArrowLeft, BookOpen } from "lucide-react";
 import { getCompanyStory } from "@/data/companyStories";
+import { EventOnMount } from "@/components/analytics/EventOnMount";
 
 export default async function CompanyStoryPage({
   params,
@@ -14,6 +15,7 @@ export default async function CompanyStoryPage({
 
   return (
     <div className="mx-auto max-w-2xl px-4 py-14">
+      <EventOnMount name="story_view" props={{ storySlug: slug }} />
       <Link
         href="/stories"
         className="mb-8 flex items-center gap-1.5 text-sm font-semibold text-(--color-slate)/60 hover:text-(--color-teal)"

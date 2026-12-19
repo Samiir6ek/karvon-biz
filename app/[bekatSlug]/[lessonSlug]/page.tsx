@@ -9,6 +9,7 @@ import { LessonCompletion } from "@/components/lesson/LessonCompletion";
 import { BekatLockGate } from "@/components/lesson/BekatLockGate";
 import { LessonSandbox } from "@/components/lesson/LessonSandbox";
 import { LessonSectionBlock } from "@/components/lesson/LessonSectionBlock";
+import { LessonTracker } from "@/components/analytics/LessonTracker";
 import Link from "next/link";
 
 export default async function LessonPage({
@@ -62,6 +63,7 @@ export default async function LessonPage({
   return (
     <BekatLockGate trackId={lesson.trackId}>
     <article className="mx-auto max-w-3xl px-4 py-10">
+      <LessonTracker bekat={lesson.trackId} lessonSlug={lesson.slug} />
       {/* Header */}
       <header className="mb-10 flex flex-col gap-4">
         <div className="flex flex-wrap items-center gap-2">

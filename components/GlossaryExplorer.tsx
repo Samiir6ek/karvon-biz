@@ -1,8 +1,9 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Search } from "lucide-react";
 import glossary from "@/data/glossary.json";
+import { track } from "@/lib/analytics/track";
 
 type Entry = {
   id: string;
@@ -35,6 +36,21 @@ export function GlossaryExplorer() {
       return matchesQuery && matchesCategory;
     });
   }, [entries, query, category]);
+
+  useEffect(() => {
+    const q = query.trim();
+    if (!q) return;
+    const timer = setTimeout(() => {
+      const hasResults = entries.some(
+        (e) =>
+          e.term.toLowerCase().includes(q.toLowerCase()) ||
+          e.uzbekPlain.toLowerCase().includes(q.toLowerCase()) ||
+          e.accountingEquivalent.toLowerCase().includes(q.toLowerCase())
+      );
+      track("glossary_search", { term: q.toLowerCase(), hasResults });
+    }, 600);
+    return () => clearTimeout(timer);
+  }, [query, entries]);
 
   const grouped = useMemo(() => {
     const map = new Map<string, Entry[]>();

@@ -1,7 +1,10 @@
+"use client";
+
 import Link from "next/link";
 import { ArrowRight, MessageCircle, Newspaper } from "lucide-react";
 import { Pill } from "@/components/ui/Pill";
 import { ZanjiraDivider } from "@/components/UzbekPatterns";
+import { track } from "@/lib/analytics/track";
 
 export default function Home() {
   return (
@@ -20,6 +23,7 @@ export default function Home() {
           <div className="flex flex-col gap-3 sm:flex-row">
             <Link
               href="/library"
+              onClick={() => track("cta_click", { ctaId: "hero_start_lessons" })}
               className="flex items-center justify-center gap-2 rounded-full bg-(--color-teal) px-6 py-3 text-sm font-semibold text-white shadow-sm transition-opacity hover:opacity-90"
             >
               Darslarni boshlash <ArrowRight size={16} />
@@ -28,6 +32,7 @@ export default function Home() {
               href="https://t.me/karvon_biz"
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => track("cta_click", { ctaId: "hero_join_telegram" })}
               className="flex items-center justify-center gap-2 rounded-full border border-[#9E2A2B] bg-white px-6 py-3 text-sm font-semibold text-[#9E2A2B] transition-colors hover:bg-[#9E2A2B]/5"
             >
               Telegram kanalga qo‘shilish <MessageCircle size={16} />

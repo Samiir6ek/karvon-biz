@@ -3,6 +3,7 @@ import { ZanjiraDivider } from "@/components/UzbekPatterns";
 import { AddedValueCalculator } from "@/components/calculators/AddedValueCalculator";
 import { BreakEvenCalculator } from "@/components/calculators/BreakEvenCalculator";
 import { OpportunityCostCalculator } from "@/components/calculators/OpportunityCostCalculator";
+import { CalculatorTracker } from "@/components/analytics/CalculatorTracker";
 
 export const metadata = {
   title: "Kalkulyatorlar | Karvon",
@@ -32,7 +33,9 @@ export default function ToolsPage() {
           </h2>
           <p className="mb-5 text-sm text-(--color-slate)/60">Added Value</p>
           <Card>
-            <AddedValueCalculator />
+            <CalculatorTracker calculator="added_value">
+              <AddedValueCalculator />
+            </CalculatorTracker>
           </Card>
         </section>
 
@@ -42,7 +45,9 @@ export default function ToolsPage() {
           </h2>
           <p className="mb-5 text-sm text-(--color-slate)/60">Break-Even Point</p>
           <Card>
-            <BreakEvenCalculator />
+            <CalculatorTracker calculator="break_even">
+              <BreakEvenCalculator />
+            </CalculatorTracker>
           </Card>
         </section>
 
@@ -56,7 +61,9 @@ export default function ToolsPage() {
             depozitlari hisobga olinmaydi
           </p>
           <Card>
-            <OpportunityCostCalculator />
+            <CalculatorTracker calculator="opportunity_cost">
+              <OpportunityCostCalculator />
+            </CalculatorTracker>
           </Card>
         </section>
       </div>

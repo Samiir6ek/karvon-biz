@@ -1,5 +1,8 @@
+"use client";
+
 import Link from "next/link";
 import { KarvonLogo } from "./KarvonLogo";
+import { track } from "@/lib/analytics/track";
 
 export function Footer() {
   return (
@@ -33,6 +36,7 @@ export function Footer() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Telegram"
+            onClick={() => track("outbound_click", { target: "telegram" })}
             className="text-slate-400 transition-colors hover:text-white"
           >
             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -44,6 +48,7 @@ export function Footer() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Instagram"
+            onClick={() => track("outbound_click", { target: "instagram" })}
             className="text-slate-400 transition-colors hover:text-white"
           >
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
@@ -56,6 +61,7 @@ export function Footer() {
             href="mailto:info@karvon-biz.uz"
             title="info@karvon-biz.uz"
             aria-label="Email: info@karvon-biz.uz"
+            onClick={() => track("outbound_click", { target: "email" })}
             className="text-slate-400 transition-colors hover:text-white"
           >
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">

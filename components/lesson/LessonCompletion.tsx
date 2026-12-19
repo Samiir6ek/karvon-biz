@@ -11,6 +11,7 @@ import {
   getQuizScore,
 } from "@/lib/progress";
 import { useCompletedLessons } from "@/lib/useProgress";
+import { track } from "@/lib/analytics/track";
 import { ProofCardModal } from "./ProofCardModal";
 import { BekatQuiz } from "./BekatQuiz";
 import { getQuiz } from "@/data/quizzes";
@@ -55,6 +56,7 @@ export function LessonCompletion({
 
   function handleAdvanceClick() {
     if (!isDone) markLessonComplete(lesson.id);
+    track("lesson_complete", { bekat: lesson.trackId, lessonSlug: lesson.slug });
   }
 
   function handleBekatSinovi() {
