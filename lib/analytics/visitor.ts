@@ -41,23 +41,26 @@ export function computeVisitorHash(salt: string, ip: string, userAgent: string):
   return createHash("sha256").update(`${salt}:${ip}:${userAgent}`).digest("hex");
 }
 
+export const SESSION_GAP_MS = 30 * 60 * 1000;
+
+/** Pure gap check, exported for testing: same session iff the gap is under 30 minutes. */
+export function isSameSession(lastEventAt: Date, now: Date = new Date()): boolean {
+  return now.getTime() - lastEventAt.getTime() < SESSION_GAP_MS;
+}
+
 /**
  * A session is a run of events from the same visitor within 30-minute gaps.
- * We derive a stable session id client-side-ish: based on the visitor hash
- * and a 30-minute time bucket that resets whenever the gap since that
- * visitor's last event exceeds 30 minutes. Since events are the only record
- * we have, we look up the visitor's most recent event to decide whether to
- * continue the previous session or start a new one.
+ * We look up the visitor's most recent event to decide whether to continue
+ * the previous session or start a new one.
  */
 export async function resolveSessionId(visitorHash: string): Promise<string> {
-  const SESSION_GAP_MS = 30 * 60 * 1000;
   const last = await db.event.findFirst({
     where: { visitorHash },
     orderBy: { createdAt: "desc" },
     select: { createdAt: true, sessionId: true },
   });
 
-  if (last && Date.now() - last.createdAt.getTime() < SESSION_GAP_MS) {
+  if (last && isSameSession(last.createdAt)) {
     return last.sessionId;
   }
 
