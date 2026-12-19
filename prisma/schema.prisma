@@ -1,0 +1,101 @@
+// Karvon analytics + admin dashboard schema.
+// Learn more: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client"
+  output   = "../lib/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum AdminRole {
+  owner
+  admin
+}
+
+enum SubscriberStatus {
+  active
+  unsubscribed
+}
+
+model Event {
+  id              String   @id @default(cuid())
+  createdAt       DateTime @default(now()) @map("created_at")
+  name            String
+  path            String?
+  referrerDomain  String?  @map("referrer_domain")
+  utmSource       String?  @map("utm_source")
+  utmMedium       String?  @map("utm_medium")
+  utmCampaign     String?  @map("utm_campaign")
+  visitorHash     String   @map("visitor_hash")
+  sessionId       String   @map("session_id")
+  country         String?
+  device          String?
+  browser         String?
+  os              String?
+  props           Json?
+
+  @@index([createdAt])
+  @@index([name, createdAt])
+  @@index([visitorHash, createdAt])
+  @@map("events")
+}
+
+model DailySalt {
+  date String @id
+  salt String
+
+  @@map("daily_salts")
+}
+
+model Subscriber {
+  id             String             @id @default(cuid())
+  email          String             @unique
+  name           String?
+  source         String
+  lessonSlug     String?            @map("lesson_slug")
+  createdAt      DateTime           @default(now()) @map("created_at")
+  status         SubscriberStatus   @default(active)
+  unsubscribeToken String           @unique @map("unsubscribe_token")
+  consentAt      DateTime           @map("consent_at")
+
+  @@index([createdAt])
+  @@index([status])
+  @@map("subscribers")
+}
+
+model AdminUser {
+  id           String    @id @default(cuid())
+  email        String    @unique
+  passwordHash String    @map("password_hash")
+  role         AdminRole @default(admin)
+  createdAt    DateTime  @default(now()) @map("created_at")
+
+  @@map("admin_users")
+}
+
+model AdminAuditLog {
+  id        String   @id @default(cuid())
+  createdAt DateTime @default(now()) @map("created_at")
+  adminEmail String  @map("admin_email")
+  action    String
+  detail    Json?
+  ip        String?
+
+  @@index([createdAt])
+  @@map("admin_audit_log")
+}
+
+model DailyStat {
+  date           String  @id
+  uniqueVisitors Int     @default(0) @map("unique_visitors")
+  pageviews      Int     @default(0)
+  sessions       Int     @default(0)
+  avgSessionSec  Int     @default(0) @map("avg_session_sec")
+  bounceRate     Float   @default(0) @map("bounce_rate")
+  newSubscribers Int     @default(0) @map("new_subscribers")
+
+  @@map("daily_stats")
+}
