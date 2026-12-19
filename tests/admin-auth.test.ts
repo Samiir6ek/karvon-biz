@@ -1,7 +1,7 @@
 import { describe, expect, it, beforeAll, afterAll } from "vitest";
 import { NextRequest, NextResponse } from "next/server";
 import { sealData } from "iron-session";
-import { middleware } from "@/middleware";
+import { proxy as middleware } from "@/proxy";
 import { POST as login } from "@/app/api/admin/login/route";
 import { db } from "@/lib/db/client";
 import { hashPassword } from "@/lib/auth/password";
