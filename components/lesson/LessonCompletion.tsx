@@ -12,6 +12,7 @@ import {
 } from "@/lib/progress";
 import { useCompletedLessons } from "@/lib/useProgress";
 import { track } from "@/lib/analytics/track";
+import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { ProofCardModal } from "./ProofCardModal";
 import { BekatQuiz } from "./BekatQuiz";
 import { getQuiz } from "@/data/quizzes";
@@ -144,6 +145,15 @@ export function LessonCompletion({
           nextTrackHref={nextTrackHref}
         />
       )}
+
+      <div className="rounded-2xl border border-(--color-hairline) bg-white p-5">
+        <NewsletterSignup
+          source="lesson"
+          lessonSlug={lesson.slug}
+          title="Yangi darslardan xabardor bo‘ling"
+          description="Har bir yangi Bekat chiqqanda emailingizga xabar yuboramiz."
+        />
+      </div>
     </div>
   );
 }

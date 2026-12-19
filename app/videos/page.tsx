@@ -3,6 +3,7 @@ import { PlayCircle, Clock, ArrowRight, BookOpen } from "lucide-react";
 import { Pill } from "@/components/ui/Pill";
 import { Card } from "@/components/ui/Card";
 import { ZanjiraDivider } from "@/components/UzbekPatterns";
+import { NewsletterSignup } from "@/components/NewsletterSignup";
 
 export const metadata = {
   title: "Video Darslar | Karvon",
@@ -102,6 +103,14 @@ export default function VideosPage() {
             <BookOpen size={15} /> Darslarni o‘qish
           </Link>
         </div>
+      </Card>
+
+      <Card className="mt-6">
+        <NewsletterSignup
+          source="videos"
+          title="Videolar chiqqanda xabar beramiz"
+          description="Emailingizni qoldiring — 1-epizod chiqqan kuni sizga yozamiz."
+        />
       </Card>
     </div>
   );

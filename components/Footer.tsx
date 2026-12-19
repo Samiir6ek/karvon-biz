@@ -3,10 +3,16 @@
 import Link from "next/link";
 import { KarvonLogo } from "./KarvonLogo";
 import { track } from "@/lib/analytics/track";
+import { NewsletterSignup } from "./NewsletterSignup";
 
 export function Footer() {
   return (
-    <footer className="bg-[#0F172A] px-6 py-6 text-slate-300">
+    <footer className="bg-[#0F172A] px-6 py-10 text-slate-300">
+      <div className="mx-auto mb-8 flex max-w-6xl justify-center border-b border-white/10 pb-8">
+        <div className="w-full max-w-md">
+          <NewsletterSignup source="footer" dark />
+        </div>
+      </div>
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 sm:flex-row">
         <div className="flex flex-col items-center gap-1 sm:items-start">
           <KarvonLogo light />
