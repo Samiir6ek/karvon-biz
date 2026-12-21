@@ -15,7 +15,7 @@
     {
       "heading": "Fixed Costs va Variable Costs — Ikki Xil Xarajat",
       "paragraphs": [
-        "Oddiy tilda nima bu? Har bir biznesning xarajatlari ikki katta toifaga bo‘linadi. Fixed Costs (Doimiy xarajatlar) — savdo hajmidan qat'i nazar har oy bir xil miqdorda to‘lanadigan xarajatlar: do‘kon ijarasi, doimiy xodimlar oyligi. Variable Costs (O‘zgaruvchan xarajatlar) — faqat mahsulot sotilganda yoki ishlab chiqarilganda paydo bo‘ladigan xarajatlar: xomashyo yoki tovar tannarxi, qadoqlash.",
+        "Oddiy tilda nima bu? Har bir biznesning xarajatlari ikki katta toifaga bo‘linadi. Fixed Costs (Doimiy xarajatlar) — savdo hajmidan qat’i nazar har oy bir xil miqdorda to‘lanadigan xarajatlar: do‘kon ijarasi, doimiy xodimlar oyligi. Variable Costs (O‘zgaruvchan xarajatlar) — faqat mahsulot sotilganda yoki ishlab chiqarilganda paydo bo‘ladigan xarajatlar: xomashyo yoki tovar tannarxi, qadoqlash.",
         "Qanday ishlaydi? Fixed Costs — hatto do‘konda bitta ham mahsulot sotilmagan oyda ham to‘lanishi shart (masalan, ijara). Variable Costs esa — agar hech narsa sotilmasa, umuman sarflanmaydi (hudi sotib olinmasa, uning xarajati ham yo‘q).",
         "Hayotiy misol (UZS raqamlari bilan): Kiyim-kechak do‘koni uchun ijara va sotuvchi oyligi — 15 000 000 so‘m (Fixed Cost, savdo 0 bo‘lsa ham to‘lanadi). Bitta hudi uchun 120 000 so‘m — bu Variable Cost (faqat sotib olingan hudi sonicha ko‘payadi).",
         "Nega muhim? Eng ko‘p adashiladigan joy — barcha xarajatlarni bitta \"umumiy xarajat\" sifatida ko‘rish. Agar siz qaysi xarajat doimiy, qaysisi o‘zgaruvchan ekanini ajrata olmasangiz, Break-Even Point’ni hech qachon to‘g‘ri hisoblay olmaysiz."
@@ -44,7 +44,7 @@
       "paragraphs": [
         "Oddiy tilda nima bu? Margin of Safety (Xavfsizlik Zaxirasi) — hozirgi real sotuvlaringiz Break-Even Point’dan nechta mahsulotga yuqori turganini ko‘rsatadi. Bu — savdo qanchaga tushsa ham, zararga o‘tib ketmaydigan \"yostiqcha\".",
         "Qanday ishlaydi / Formula: Margin of Safety = Actual Output (Haqiqiy Sotuv Hajmi) − Break-Even Output. Bu raqam qancha katta bo‘lsa, kompaniya bozor pasayishiga shuncha chidamli.",
-        "Hayotiy misol (UZS raqamlari bilan): Agar do‘kon oyiga haqiqatda 180 ta hudi sotayotgan bo‘lsa, Margin of Safety = 180 − 150 = 30 ta hudi. Bu shuni anglatadiki, savdo 30 ta hudiga kamaysa ham (ya'ni 150 tagacha tushsa ham), do‘kon haligacha zararga tushmaydi.",
+        "Hayotiy misol (UZS raqamlari bilan): Agar do‘kon oyiga haqiqatda 180 ta hudi sotayotgan bo‘lsa, Margin of Safety = 180 − 150 = 30 ta hudi. Bu shuni anglatadiki, savdo 30 ta hudiga kamaysa ham (ya’ni 150 tagacha tushsa ham), do‘kon haligacha zararga tushmaydi.",
         "Nega muhim? Past Margin of Safety — xavf belgisi: agar do‘kon oyiga atigi 152 ta hudi sotayotgan bo‘lsa (Margin of Safety = atigi 2 ta), bozordagi kichik pasayish (masalan, mavsumiy sustlashish) darhol kompaniyani zararga olib kirishi mumkin."
       ]
     },
@@ -59,7 +59,7 @@
       "table": {
         "headers": ["Atama", "Formula", "Do‘kon misolida"],
         "rows": [
-          ["Fixed Costs (Doimiy xarajat)", "Savdodan qat'i nazar bir xil", "15 000 000 so‘m/oy (ijara + oylik)"],
+          ["Fixed Costs (Doimiy xarajat)", "Savdodan qat’i nazar bir xil", "15 000 000 so‘m/oy (ijara + oylik)"],
           ["Variable Cost per Unit (O‘zgaruvchan xarajat)", "Faqat sotilgan birlik uchun", "120 000 so‘m (1 hudi uchun)"],
           ["Contribution per Unit", "Sotuv narxi − O‘zgaruvchan xarajat", "220 000 − 120 000 = 100 000 so‘m"],
           ["Break-Even Point", "Fixed Costs / Contribution per Unit", "15 000 000 / 100 000 = 150 ta hudi"],

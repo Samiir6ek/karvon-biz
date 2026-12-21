@@ -102,7 +102,7 @@
     "id": "stakeholders",
     "term": "Stakeholders",
     "category": "Boshqaruv",
-    "uzbekPlain": "Kompaniya faoliyatidan manfaatdor yoki ta'sirlanadigan har qanday shaxs yoki guruh — xodimlar, mijozlar, yetkazib beruvchilar, davlat va jamiyat.",
+    "uzbekPlain": "Kompaniya faoliyatidan manfaatdor yoki ta’sirlanadigan har qanday shaxs yoki guruh — xodimlar, mijozlar, yetkazib beruvchilar, davlat va jamiyat.",
     "officialDef": "Any individual or group who has an interest in, or is affected by, the activities of a business.",
     "accountingEquivalent": "Manfaatdor tomonlar (rus.: заинтересованные стороны)",
     "lessonIds": ["1.4"]
@@ -138,7 +138,7 @@
     "id": "cash-flow",
     "term": "Cash Flow",
     "category": "Moliya",
-    "uzbekPlain": "Ma'lum bir davrda kompaniya kassasiga haqiqatan kirgan va undan chiqib ketgan real naqd pul harakati — qog‘ozdagi foydadan farqli o‘laroq.",
+    "uzbekPlain": "Ma’lum bir davrda kompaniya kassasiga haqiqatan kirgan va undan chiqib ketgan real naqd pul harakati — qog‘ozdagi foydadan farqli o‘laroq.",
     "officialDef": "The movement of cash into and out of a business over a period of time.",
     "accountingEquivalent": "Pul oqimi (rus.: денежный поток)",
     "lessonIds": ["2.1"]
@@ -183,7 +183,7 @@
     "id": "churn-rate",
     "term": "Churn Rate",
     "category": "Startap",
-    "uzbekPlain": "Ma'lum davr ichida mahsulotdan foydalanishni to‘xtatgan mijozlarning foizi.",
+    "uzbekPlain": "Ma’lum davr ichida mahsulotdan foydalanishni to‘xtatgan mijozlarning foizi.",
     "officialDef": "The percentage of customers who stop using a product or service during a given time period.",
     "accountingEquivalent": "Mijozlarni yo‘qotish darajasi",
     "lessonIds": ["2.4"]

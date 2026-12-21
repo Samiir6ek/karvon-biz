@@ -27,13 +27,13 @@
         "Oddiy tilda nima bu? Bu modelda siz jismoniy tovar emas, o‘z vaqtingiz, mehnatingiz yoki bilimingizni sotasiz. O‘quv markazlari, sartaroshxonalar, repetitorlar — barchasi shu toifaga kiradi.",
         "Qanday ishlaydi? Daromad to‘g‘ridan-to‘g‘ri sizning (yoki xodimingizning) ishlagan soatiga yoki bajargan xizmatiga bog‘liq — tovar sotib olish yoki ombor kerak emas, shuning uchun boshlash uchun katta kapital talab qilinmaydi.",
         "Hayotiy misol (UZS raqamlari bilan): Sartaroshxonada bitta soch olish xizmati 40 000 so‘m turadi. Agar kuniga 15 mijozga xizmat ko‘rsatilsa, kunlik Revenue = 15 × 40 000 = 600 000 so‘m, ammo bu daromad to‘liq ustaraning qo‘l tezligi va ish vaqtiga bog‘liq.",
-        "Nega muhim? Bu modelning tabiiy chegarasi bor: siz (yoki bitta xodim) kuniga 24 soatdan ortiq ishlay olmaysiz. Daromadni oshirishning yagona yo‘li — narxni oshirish yoki ko‘proq xodim yollash, ya'ni model o‘z-o‘zidan \"masshtablanmaydi\" (scale bo‘lmaydi)."
+        "Nega muhim? Bu modelning tabiiy chegarasi bor: siz (yoki bitta xodim) kuniga 24 soatdan ortiq ishlay olmaysiz. Daromadni oshirishning yagona yo‘li — narxni oshirish yoki ko‘proq xodim yollash, ya’ni model o‘z-o‘zidan \"masshtablanmaydi\" (scale bo‘lmaydi)."
       ]
     },
     {
       "heading": "Obuna Modeli (Subscription)",
       "paragraphs": [
-        "Oddiy tilda nima bu? Bu modelda mijoz bir martalik emas, har oy yoki har yili muntazam ravishda avtomatik to‘lov qiladi — mahsulotdan foydalanish darajasidan qat'i nazar. Netflix, Payme Plus, mobil operator tariflari — barchasi obuna modeliga asoslangan.",
+        "Oddiy tilda nima bu? Bu modelda mijoz bir martalik emas, har oy yoki har yili muntazam ravishda avtomatik to‘lov qiladi — mahsulotdan foydalanish darajasidan qat’i nazar. Netflix, Payme Plus, mobil operator tariflari — barchasi obuna modeliga asoslangan.",
         "Qanday ishlaydi? Kompaniya bir marta mijozni jalb qilishga pul va kuch sarflaydi, so‘ngra o‘sha mijozdan har oy avtomatik ravishda kichik summa yig‘ib oladi — bu Recurring Revenue (Takrorlanuvchi Daromad) deyiladi.",
         "Hayotiy misol (UZS raqamlari bilan): Masalan, tasavvur qiling, Payme Plus oyiga 15 000 so‘mdan obuna puli oladi. Agar 100 000 kishi obuna bo‘lsa, kompaniya har oy — hech qanday qo‘shimcha sotuv harakatisiz — 1,5 milliard so‘m oladi.",
         "Nega muhim? Obunaning eng katta kuchi — bashorat qilish imkoniyati (predictability): kompaniya kelasi oy qancha pul tushishini deyarli aniq biladi, bu esa uzoq muddatli rejalashtirish va investitsiya qarorlarini ancha osonlashtiradi."

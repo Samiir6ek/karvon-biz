@@ -9,15 +9,15 @@
       "heading": "Muammo va Kontekst",
       "paragraphs": [
         "Har bir biznes qarori — faqat raqamlar o‘yini emas, balki odamlar o‘rtasidagi manfaatlar o‘yini. Yetkazib beruvchilarga pulni 30 kun kechiktirib to‘lash kompaniya kassasida pulni ko‘paytiradi, lekin shu bilan birga mahalliy fermalar va kichik zavodlarni qiynashi mumkin. Narxni arzonlashtirish mijozni xursand qiladi, lekin xodimlar maoshiga yetadigan pul kamayadi.",
-        "Shuning uchun yaxshi menejer faqat \"foyda qanday oshadi\" deb o‘ylamaydi — u \"kim yutadi, kim yutqazadi\" deb o‘ylaydi. Bugun biz aynan shu manfaatdor tomonlar tarmog‘ini va kompaniyaning aniq, o‘lchanadigan maqsad qo‘yish san'atini — SMART tizimini — o‘rganamiz."
+        "Shuning uchun yaxshi menejer faqat \"foyda qanday oshadi\" deb o‘ylamaydi — u \"kim yutadi, kim yutqazadi\" deb o‘ylaydi. Bugun biz aynan shu manfaatdor tomonlar tarmog‘ini va kompaniyaning aniq, o‘lchanadigan maqsad qo‘yish san’atini — SMART tizimini — o‘rganamiz."
       ]
     },
     {
       "heading": "Stakeholder (Manfaatdor Tomon) — Kim Bu?",
       "paragraphs": [
-        "Oddiy tilda nima bu? Stakeholder — bu kompaniyaning qarorlaridan ta'sirlangan yoki kompaniya qarorlariga ta'sir qiladigan har qanday odam yoki guruh. Bu nafaqat egasi yoki xodimlar — balki mijozlar, yetkazib beruvchilar, davlat va hatto mahalliy jamoa ham kiradi.",
+        "Oddiy tilda nima bu? Stakeholder — bu kompaniyaning qarorlaridan ta’sirlangan yoki kompaniya qarorlariga ta’sir qiladigan har qanday odam yoki guruh. Bu nafaqat egasi yoki xodimlar — balki mijozlar, yetkazib beruvchilar, davlat va hatto mahalliy jamoa ham kiradi.",
         "Qanday ishlaydi? Xalqaro biznes dasturlari (Cambridge 9609 va IB) barcha manfaatdor tomonlarni ikki katta guruhga bo‘ladi: Ichki (Internal Stakeholders) — biznesning ichida ishlaydiganlar: Egalar/Aksiyadorlar (Owners), Menejerlar (Managers) va Oddiy xodimlar (Employees); Tashqi (External Stakeholders) — tashqaridan bog‘langanlar: Mijozlar (Customers), Yetkazib beruvchilar (Suppliers), Banklar/Kreditorlar (Lenders), Davlat (Government) va Mahalliy jamoa (Local Community).",
-        "Hayotiy misol: Korzinka yangi filial ochganda — mijozlar (yaqin atrofda qulay do‘kon paydo bo‘ladi), xodimlar (yangi ish o‘rinlari), mahalliy jamoa (ko‘cha trafigi ortadi, lekin yangi ish o‘rni ham paydo bo‘ladi), bank (agar filial kredit hisobiga qurilsa, kreditni o‘z vaqtida to‘lashini kuzatadi) — barchasi turli darajada ta'sirlanadi.",
+        "Hayotiy misol: Korzinka yangi filial ochganda — mijozlar (yaqin atrofda qulay do‘kon paydo bo‘ladi), xodimlar (yangi ish o‘rinlari), mahalliy jamoa (ko‘cha trafigi ortadi, lekin yangi ish o‘rni ham paydo bo‘ladi), bank (agar filial kredit hisobiga qurilsa, kreditni o‘z vaqtida to‘lashini kuzatadi) — barchasi turli darajada ta’sirlanadi.",
         "Nega muhim? Eng ko‘p adashiladigan joy — Shareholder (Aksiyador) bilan Stakeholder’ni tenglashtirish. Shareholder — faqat kompaniya ulushiga ega odam. Har bir aksiyador — stakeholder, lekin har bir stakeholder aksiyador emas (masalan, mijoz hech qanday ulushga ega bo‘lmasa-da, u ham stakeholder)."
       ]
     },
@@ -57,7 +57,7 @@
     {
       "heading": "Qisqacha Taqqoslash",
       "table": {
-        "headers": ["Harf / Atama", "Ma'nosi", "Misol"],
+        "headers": ["Harf / Atama", "Ma’nosi", "Misol"],
         "rows": [
           ["S", "Specific (Aniq)", "\"Savdoni oshirish\" emas, \"Chilonzor filialida tushlik paytidagi savdoni oshirish\"."],
           ["M", "Measurable (O‘lchanadigan)", "Raqam bo‘lishi shart — \"20% ga oshirish\"."],
@@ -70,7 +70,7 @@
   ],
   "sandbox": { "type": "stakeholder-balance" },
   "takeaways": [
-    "Biznes — muvozanat san'ati: faqat o‘z foydasini o‘ylab, mijoz yoki ishchini norozi qilgan kompaniya uzoqqa bormaydi.",
+    "Biznes — muvozanat san’ati: faqat o‘z foydasini o‘ylab, mijoz yoki ishchini norozi qilgan kompaniya uzoqqa bormaydi.",
     "To‘qnashuvlar tabiiy (Stakeholder Conflict): mijoz arzon narx xohlaydi, egasi esa yuqori foyda — menejerning vazifasi ikkalasi uchun maqbul o‘rta yo‘lni topish.",
     "Raqamsiz maqsad — shunchaki orzu: har bir biznes reja SMART (aniq, o‘lchanadigan va muddatli) bo‘lishi shart."
   ],
@@ -79,7 +79,7 @@
     "bullets": [
       { "term": "Mission Statement (Missiya)", "body": "Kompaniyaning bugungi kunda nega mavjudligi va kimga qanday qiymat berishi (\"O‘zbekistondagi har bir oilaga qulay va hamyonbop xarid tajribasini taqdim etish\")." },
       { "term": "Vision Statement (Vizyon)", "body": "Kompaniyaning 5-10 yildan keyin qayerga yetib borishini ko‘rsatuvchi uzoq muddatli manzil." },
-      { "term": "CSR (Corporate Social Responsibility)", "body": "Kompaniyaning qonun talab qilganidan ham ko‘proq darajada jamiyat va atrof-muhit oldidagi axloqiy mas'uliyatni o‘z zimmasiga olishi." }
+      { "term": "CSR (Corporate Social Responsibility)", "body": "Kompaniyaning qonun talab qilganidan ham ko‘proq darajada jamiyat va atrof-muhit oldidagi axloqiy mas’uliyatni o‘z zimmasiga olishi." }
     ]
   }
 }

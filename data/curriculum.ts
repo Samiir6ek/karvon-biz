@@ -212,6 +212,10 @@ export const tracks: Track[] = [
         syllabus: "Cambridge AS Topic 5 / IB 3.7",
         published: true,
         readingTime: "4 daqiqa",
+        translations: {
+          ru: { title: "Почему даже многолюдное кафе в Ташкенте может обанкротиться?" },
+          en: { title: "Why can even a packed Tashkent café go bankrupt?" },
+        },
       },
       {
         id: "2.2",
@@ -229,6 +233,10 @@ export const tracks: Track[] = [
         syllabus: "Cambridge Topic 5 / IB 3.3",
         published: true,
         readingTime: "4 daqiqa",
+        translations: {
+          ru: { title: "Волшебное число, которое каждый продавец обязан знать в первую очередь" },
+          en: { title: "The magic number every seller needs to know first" },
+        },
       },
       {
         id: "2.3",
@@ -246,6 +254,10 @@ export const tracks: Track[] = [
         syllabus: "Cambridge 10.1-10.2 / IB 3.4-3.6",
         published: true,
         readingTime: "4 daqiqa",
+        translations: {
+          ru: { title: "Как прочитать 2 секретных отчёта любой компании за 3 минуты" },
+          en: { title: "How to read any company's 2 secret reports in 3 minutes" },
+        },
       },
       {
         id: "2.4",
@@ -261,6 +273,10 @@ export const tracks: Track[] = [
         syllabus: "Lean Startup",
         published: true,
         readingTime: "4 daqiqa",
+        translations: {
+          ru: { title: "Почему число загрузок приложения вводит в заблуждение?" },
+          en: { title: "Why does app download count lie to you?" },
+        },
       },
       {
         id: "2.5",
@@ -278,6 +294,10 @@ export const tracks: Track[] = [
         syllabus: "Cambridge 1.1.2, 5.2, 10.3 / IB 3.2, 3.8",
         published: true,
         readingTime: "4 daqiqa",
+        translations: {
+          ru: { title: "Открыть новый филиал или вложить деньги в альтернативный проект / недвижимость?" },
+          en: { title: "Open a new branch, or put the money into an alternative project / real estate?" },
+        },
       },
     ],
   },
@@ -310,6 +330,10 @@ export const tracks: Track[] = [
         ],
         syllabus: "Cambridge 3.1-3.2 / IB 4.3-4.4",
         published: true,
+        translations: {
+          ru: { title: "Почему клиенты говорят одно в опросе, а делают другое на кассе?" },
+          en: { title: "Why do customers say one thing in a survey and do another at the till?" },
+        },
       },
       {
         id: "3.2",
@@ -325,6 +349,10 @@ export const tracks: Track[] = [
         ],
         syllabus: "Cambridge Topic 3, 8.2 / IB 4.5",
         published: true,
+        translations: {
+          ru: { title: "Как компании на самом деле устанавливают цену — вместо того чтобы угадывать?" },
+          en: { title: "How do companies actually set a price, instead of just guessing?" },
+        },
       },
       {
         id: "3.3",
@@ -339,6 +367,10 @@ export const tracks: Track[] = [
         ],
         syllabus: "YC / Cambridge 3.3",
         published: true,
+        translations: {
+          ru: { title: "Откуда берутся первые 100 платящих клиентов?" },
+          en: { title: "Where do the first 100 paying customers come from?" },
+        },
       },
       {
         id: "3.4",
@@ -354,6 +386,10 @@ export const tracks: Track[] = [
         ],
         syllabus: "YC Growth",
         published: true,
+        translations: {
+          ru: { title: "Почему покупка рекламы для слабого продукта убивает компанию?" },
+          en: { title: "Why does buying ads for a weak product kill the company?" },
+        },
       },
       {
         id: "3.5",
@@ -368,6 +404,10 @@ export const tracks: Track[] = [
         ],
         syllabus: "Cambridge Topic 3, 8.2 / IB 4.2, 4.5",
         published: true,
+        translations: {
+          ru: { title: "Как бренды выживают, когда их продукт устаревает?" },
+          en: { title: "How do brands survive once their product gets old?" },
+        },
       },
     ],
   },

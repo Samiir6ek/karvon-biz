@@ -16,15 +16,15 @@
       "heading": "Market-Oriented vs. Product-Oriented — Qaysi Tomondan Boshlash Kerak?",
       "paragraphs": [
         "Oddiy tilda nima bu? Xalqaro biznes dasturlari kompaniyalarni ikki turga ajratadi: Product-Oriented (Mahsulotga yo‘naltirilgan) — avval o‘ziga yoqqan narsani yasaydi, keyin \"Endi buni kimga sotsam ekan?\" deb o‘ylaydi. Market-Oriented (Bozorga yo‘naltirilgan) — avval mijozning og‘rig‘i va byudjetini o‘rganadi, keyin aynan shunga mos mahsulot yaratadi.",
-        "Qanday ishlaydi? Product-Oriented yondashuv — muhandis yoki ijodkorning o‘z g‘oyasiga oshiq bo‘lib, bozor signalini e'tiborsiz qoldirishi natijasida yuzaga keladi. Market-Oriented yondashuv esa — avval kichik tadqiqot o‘tkazib, keyin mahsulotni shakllantiradi, bu esa 1.3-darsdagi Customer Discovery mantig‘ining tabiiy davomi.",
+        "Qanday ishlaydi? Product-Oriented yondashuv — muhandis yoki ijodkorning o‘z g‘oyasiga oshiq bo‘lib, bozor signalini e’tiborsiz qoldirishi natijasida yuzaga keladi. Market-Oriented yondashuv esa — avval kichik tadqiqot o‘tkazib, keyin mahsulotni shakllantiradi, bu esa 1.3-darsdagi Customer Discovery mantig‘ining tabiiy davomi.",
         "Hayotiy misol: Agar dizayner \"Men chiroyli, noyob dizaynli stul yasadim\" deb, uni qanchaga va kimga sotishni keyin o‘ylasa — bu Product-Oriented. Agar u avval \"Ofis xodimlari orqa og‘rig‘idan shikoyat qilmoqda, ular qanday stulga va qancha pul to‘lashga tayyor?\" deb so‘rab, keyin shunga mos stul yasasa — bu Market-Oriented.",
         "Nega muhim? Eng ko‘p adashiladigan joy — \"mahsulotim juda sifatli, demak u albatta sotiladi\" deb o‘ylash. Sifat yetarli emas — mahsulot aniq, real mijoz ehtiyojiga javob berishi kerak."
       ]
     },
     {
-      "heading": "Primary va Secondary Research — Ikki Xil Ma'lumot Manbasi",
+      "heading": "Primary va Secondary Research — Ikki Xil Ma’lumot Manbasi",
       "paragraphs": [
-        "Oddiy tilda nima bu? Bozor tadqiqoti ikki usulda olib boriladi: Primary Research (Birlamchi tadqiqot) — o‘zingiz yangi, hali hech kimda bo‘lmagan ma'lumot yig‘asiz. Secondary Research (Ikkilamchi tadqiqot) — allaqachon boshqalar tomonidan to‘plangan tayyor statistikadan foydalanasiz.",
+        "Oddiy tilda nima bu? Bozor tadqiqoti ikki usulda olib boriladi: Primary Research (Birlamchi tadqiqot) — o‘zingiz yangi, hali hech kimda bo‘lmagan ma’lumot yig‘asiz. Secondary Research (Ikkilamchi tadqiqot) — allaqachon boshqalar tomonidan to‘plangan tayyor statistikadan foydalanasiz.",
         "Qanday ishlaydi? Primary Research — kassadagi real cheklarni kuzatish, mijozlar bilan suhbat, kuzatuv yoki A/B narx testi orqali amalga oshiriladi; bu qimmatroq va ko‘proq vaqt talab qiladi, lekin aynan sizning biznesingiz uchun aniq javob beradi. Secondary Research — Stat.uz hisobotlari, O‘zbekiston Markaziy banki inflyatsiya ko‘rsatkichlari yoki raqobatchilarning ochiq narxlarini o‘rganish orqali amalga oshiriladi; bu tezroq va arzonroq, lekin umumiy bozor haqida, sizning aniq mijozingiz haqida emas.",
         "Hayotiy misol: Masalan, tasavvur qiling, yangi kafe ochmoqchi bo‘lgan tadbirkor avval Stat.uz’dan hududdagi o‘rtacha daromad darajasini o‘rganadi (Secondary Research), so‘ng o‘sha hududda 50 kishiga kichik so‘rovnoma o‘tkazib, ular qaysi taomga qancha pul to‘lashga tayyorligini so‘raydi (Primary Research).",
         "Nega muhim? Faqat Secondary Research’ga tayanish xavfli — chunki umumiy statistika sizning aniq mahallangizdagi, aniq mijozingizning xatti-harakatini aks ettirmasligi mumkin. Ikkisini birga qo‘llash eng ishonchli natija beradi."
@@ -42,9 +42,9 @@
     {
       "heading": "Price Elasticity of Demand (PED) — Narx Sezgirligi",
       "paragraphs": [
-        "Oddiy tilda nima bu? PED (Talabning Narx Egiluvchanligi) — narx o‘zgarganda, mijozlarning sotib olish miqdori qancha o‘zgarishini ko‘rsatuvchi ko‘rsatkich. Ba'zi mahsulotlar narxga juda sezgir (kichik narx o‘zgarishi katta talab o‘zgarishiga olib keladi), ba'zilari esa deyarli sezgir emas.",
+        "Oddiy tilda nima bu? PED (Talabning Narx Egiluvchanligi) — narx o‘zgarganda, mijozlarning sotib olish miqdori qancha o‘zgarishini ko‘rsatuvchi ko‘rsatkich. Ba’zi mahsulotlar narxga juda sezgir (kichik narx o‘zgarishi katta talab o‘zgarishiga olib keladi), ba’zilari esa deyarli sezgir emas.",
         "Qanday ishlaydi / Formula: PED = (% da talab miqdori o‘zgarishi) / (% da narx o‘zgarishi). Agar natijaning mutlaq qiymati |PED| > 1 bo‘lsa — bu Price Elastic (Narxga Sezgir): narxni tushirish umumiy tushumni oshiradi, chunki ko‘proq odam sotib ola boshlaydi. Agar |PED| < 1 bo‘lsa — bu Price Inelastic (Narxga Sezgir Emas): narxni oshirish umumiy tushumni oshiradi, chunki talab unchalik kamaymaydi.",
-        "Hayotiy misol: Agar qimmat kofe narxi 10% oshganda, sotuv 20% kamaysa — PED = −20%/10% = −2 (mutlaq qiymatda 2, ya'ni |PED| > 1, Elastic). Agar non narxi 10% oshganda, sotuv faqat 2% kamaysa — PED = −2%/10% = −0.2 (|PED| < 1, Inelastic).",
+        "Hayotiy misol: Agar qimmat kofe narxi 10% oshganda, sotuv 20% kamaysa — PED = −20%/10% = −2 (mutlaq qiymatda 2, ya’ni |PED| > 1, Elastic). Agar non narxi 10% oshganda, sotuv faqat 2% kamaysa — PED = −2%/10% = −0.2 (|PED| < 1, Inelastic).",
         "Nega muhim? Narx oshirish hamma joyda ishlamaydi: raqobatchisi ko‘p va o‘rinbosari oson topiladigan sohada (Elastic) narx oshirish tushumni tushirib yuboradi; noyob yoki hayotiy zarur mahsulotda (Inelastic) esa narx oshirish foydani keskin oshiradi. O‘z mahsulotingiz qaysi toifaga tegishli ekanini bilmasdan narx o‘zgartirish — katta xavf."
       ]
     },
@@ -57,10 +57,10 @@
     {
       "heading": "Qisqacha Taqqoslash",
       "table": {
-        "headers": ["Atama", "Ma'nosi", "Asosiy Xavf"],
+        "headers": ["Atama", "Ma’nosi", "Asosiy Xavf"],
         "rows": [
-          ["Primary Research", "O‘zingiz to‘playdigan yangi ma'lumot", "Qimmat va vaqt talab qiladi"],
-          ["Secondary Research", "Tayyor statistik ma'lumotlar", "Sizning aniq mijozingizni aks ettirmasligi mumkin"],
+          ["Primary Research", "O‘zingiz to‘playdigan yangi ma’lumot", "Qimmat va vaqt talab qiladi"],
+          ["Secondary Research", "Tayyor statistik ma’lumotlar", "Sizning aniq mijozingizni aks ettirmasligi mumkin"],
           ["Sampling Bias", "Noto‘g‘ri tanlangan tadqiqot guruhi", "Butun bozorni noto‘g‘ri aks ettirish"],
           ["PED (Elastic, |PED|>1)", "Narxga sezgir talab", "Narx oshirish tushumni kamaytiradi"],
           ["PED (Inelastic, |PED|<1)", "Narxga sezgir bo‘lmagan talab", "Narx oshirish mijozni yo‘qotmasdan foydani oshiradi"]

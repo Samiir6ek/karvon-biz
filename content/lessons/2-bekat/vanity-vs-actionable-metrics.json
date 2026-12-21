@@ -25,9 +25,9 @@
       "heading": "Actionable Metrics — Harakatga Undovchi Ko‘rsatkichlar",
       "paragraphs": [
         "Oddiy tilda nima bu? Actionable Metrics — bu kompaniyaga aniq, to‘g‘ri qaror qabul qilishga yordam beradigan raqamlar: takroriy xaridlar foizi, mijozlarning qolish darajasi (Retention), o‘rtacha haftalik faollik.",
-        "Qanday ishlaydi / 3 A's Qoidasi: Har bir yaxshi ko‘rsatkich uchta shartga javob berishi kerak: Actionable (harakatga undaydigan — agar raqam o‘zgarsa, siz aniq nima qilishni bilasiz), Accessible (hamma jamoa a'zosi tushunadigan, murakkab emas) va Auditable (tekshirish mumkin — manipulyatsiya qilib bo‘lmaydigan, haqiqiy manbadan olingan).",
+        "Qanday ishlaydi / 3 A's Qoidasi: Har bir yaxshi ko‘rsatkich uchta shartga javob berishi kerak: Actionable (harakatga undaydigan — agar raqam o‘zgarsa, siz aniq nima qilishni bilasiz), Accessible (hamma jamoa a’zosi tushunadigan, murakkab emas) va Auditable (tekshirish mumkin — manipulyatsiya qilib bo‘lmaydigan, haqiqiy manbadan olingan).",
         "Hayotiy misol: \"Foydalanuvchilarimizning 60 foizi har hafta kamida 3 marta buyurtma beradi\" — bu Actionable Metric, chunki agar bu raqam pasaysa, jamoa darhol \"nega mijozlar kamroq qaytmoqda\" deb tekshirishni boshlaydi va aniq harakat qiladi.",
-        "Nega muhim? Layk va yuklanishlar bilan ijara to‘lanmaydi — faqat real, takroriy xarid qiluvchi mijozlar kompaniyaga barqaror daromad keltiradi. Har doim Actionable Metrics’ga e'tibor qarating."
+        "Nega muhim? Layk va yuklanishlar bilan ijara to‘lanmaydi — faqat real, takroriy xarid qiluvchi mijozlar kompaniyaga barqaror daromad keltiradi. Har doim Actionable Metrics’ga e’tibor qarating."
       ]
     },
     {
@@ -43,7 +43,7 @@
       "heading": "Pivoting — Yo‘nalishni Jasorat Bilan O‘zgartirish",
       "paragraphs": [
         "Oddiy tilda nima bu? Pivot — kompaniya mahsulotni to‘g‘ri o‘lchayotgan, yaxshilayotgan, lekin raqamlar baribir o‘smayotganini ko‘rganda, strategik yo‘nalishni keskin o‘zgartirish qarori. Bu — mag‘lubiyat emas, aqlli tadbirkorning eng kuchli qurollaridan biri.",
-        "Qanday ishlaydi? Pivot — Build-Measure-Learn (1.3-darsda o‘rgangan) aylanishining tabiiy natijasi: agar \"Learn\" bosqichida ma'lumotlar joriy g‘oya ishlamayotganini ko‘rsatsa, jamoa butun mahsulotni tashlab yubormasdan, uning asosiy qismini saqlab qolib, yo‘nalishni o‘zgartiradi.",
+        "Qanday ishlaydi? Pivot — Build-Measure-Learn (1.3-darsda o‘rgangan) aylanishining tabiiy natijasi: agar \"Learn\" bosqichida ma’lumotlar joriy g‘oya ishlamayotganini ko‘rsatsa, jamoa butun mahsulotni tashlab yubormasdan, uning asosiy qismini saqlab qolib, yo‘nalishni o‘zgartiradi.",
         "Hayotiy misol: YouTube dastlab video-tanishuv sayti sifatida boshlangan, lekin odamlar undan har xil videolarni ulashish uchun foydalanayotganini ko‘rgach, to‘liq video platformaga Pivot qilgan. Instagram esa Burbn nomli murakkab ilovadan faqat rasm va filtrlar qismini qoldirib Pivot qilgan.",
         "Nega muhim? Pivot qilish qarorini faqat Actionable Metrics asosida qabul qilish kerak, Vanity Metrics asosida emas — aks holda jamoa \"ko‘p yuklab olinyapti\" degan yolg‘on tasalli bilan muammoli yo‘nalishda davom etib ketaveradi."
       ]
@@ -51,7 +51,7 @@
     {
       "heading": "Real Kompaniya Tahlili: Uzum Market’ning O‘sish Mantig‘i",
       "paragraphs": [
-        "Masalan, tasavvur qiling, Uzum Market bozorga kirgan dastlabki oylarda shunchaki ilova yuklab olishlar soniga emas, balki takroriy buyurtmalar foizi va GMV (Gross Merchandise Value — platforma orqali sotilgan umumiy tovar aylanmasi) ko‘rsatkichlariga alohida e'tibor qaratgan deb taxmin qilish mumkin. Chunki bitta foydalanuvchi ilovani yuklab olib, faqat bir marta kichik xarid qilib, keyin hech qachon qaytmasa — bu yuzaki o‘sish ko‘rsatadi, lekin uzoq muddatli marketplace biznes-modelini (1.2-darsda o‘rganilgan) qo‘llab-quvvatlay olmaydi. Haqiqiy, barqaror o‘sish faqat mijozlar qaytib kelib, muntazam xarid qilganda yuzaga keladi."
+        "Masalan, tasavvur qiling, Uzum Market bozorga kirgan dastlabki oylarda shunchaki ilova yuklab olishlar soniga emas, balki takroriy buyurtmalar foizi va GMV (Gross Merchandise Value — platforma orqali sotilgan umumiy tovar aylanmasi) ko‘rsatkichlariga alohida e’tibor qaratgan deb taxmin qilish mumkin. Chunki bitta foydalanuvchi ilovani yuklab olib, faqat bir marta kichik xarid qilib, keyin hech qachon qaytmasa — bu yuzaki o‘sish ko‘rsatadi, lekin uzoq muddatli marketplace biznes-modelini (1.2-darsda o‘rganilgan) qo‘llab-quvvatlay olmaydi. Haqiqiy, barqaror o‘sish faqat mijozlar qaytib kelib, muntazam xarid qilganda yuzaga keladi."
       ]
     },
     {

@@ -58,11 +58,11 @@ const jsonLd = {
     {
       "@type": "EducationalOrganization",
       name: "Karvon",
-      alternateName: ["karvon-biz.uz", "Karvon Biznes Ta'limi"],
+      alternateName: ["karvon-biz.uz", "Karvon Biznes Ta’limi"],
       url: "https://www.karvon-biz.uz",
       logo: "https://www.karvon-biz.uz/icon-192x192.png",
       description:
-        "O‘zbek tilidagi bepul xalqaro biznes ta'limi platformasi — Cambridge A-Level (9609) va IB Business standartlari asosidagi 25 ta dars, 5 ta Bekat, kalkulyatorlar va real kompaniyalar tahlili.",
+        "O‘zbek tilidagi bepul xalqaro biznes ta’limi platformasi — Cambridge A-Level (9609) va IB Business standartlari asosidagi 25 ta dars, 5 ta Bekat, kalkulyatorlar va real kompaniyalar tahlili.",
       inLanguage: "uz",
       areaServed: { "@type": "Country", name: "Uzbekistan" },
       sameAs: ["https://t.me/karvon_biz", "https://www.instagram.com/karvon.biz/"],
@@ -73,7 +73,7 @@ const jsonLd = {
       url: "https://www.karvon-biz.uz",
       inLanguage: "uz",
       description:
-        "Bilim bilan boshlangan yo‘l — o‘zbek o‘quvchilari uchun bepul biznes va menejment ta'limi.",
+        "Bilim bilan boshlangan yo‘l — o‘zbek o‘quvchilari uchun bepul biznes va menejment ta’limi.",
     },
   ],
 };

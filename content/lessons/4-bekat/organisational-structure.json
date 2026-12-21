@@ -2,31 +2,31 @@
   "lessonId": "4.4",
   "hook": [
     "Kompaniya 5 kishidan iborat bo‘lganda hammasi bir xonada o‘tiradi va qarorlar 5 daqiqada qabul qilinadi. Lekin kompaniya o‘sib, xodimlar soni 500 yoki 5 000 kishiga yetganda (masalan, Artel yoki yirik banklar), bitta oddiy qaror uchun 6 ta bo‘lim boshlig‘ining imzosi kerak bo‘lib qoladi va oddiy ish 3 haftaga cho‘ziladi!",
-    "Amazon asoschisi Jeff Bezos bu muammoni hal qilish uchun mashhur \"Ikki Pitsa Qoidasi\" (Two-Pizza Rule) ni joriy qilgan: \"Agar bitta jamoani kechki ovqatda ikkita katta pitsa bilan to‘ydirib bo‘lmasa — demak, u jamoa haddan tashqari kattalashib ketgan!\" Jamoa kattalashgani sari muloqot sekinlashadi va mas'uliyat yo‘qoladi."
+    "Amazon asoschisi Jeff Bezos bu muammoni hal qilish uchun mashhur \"Ikki Pitsa Qoidasi\" (Two-Pizza Rule) ni joriy qilgan: \"Agar bitta jamoani kechki ovqatda ikkita katta pitsa bilan to‘ydirib bo‘lmasa — demak, u jamoa haddan tashqari kattalashib ketgan!\" Jamoa kattalashgani sari muloqot sekinlashadi va mas’uliyat yo‘qoladi."
   ],
   "sections": [
     {
       "heading": "Muammo va Kontekst",
       "paragraphs": [
         "Kichik kompaniyada tashkiliy tuzilma haqida o‘ylashning hojati yo‘q — hamma hamma bilan to‘g‘ridan-to‘g‘ri gaplashadi. Lekin kompaniya o‘sgani sari, \"kim kimga hisobot beradi\" va \"kim nimaga qaror qabul qilish huquqiga ega\" degan savollarga aniq javob bo‘lmasa, xaos boshlanadi: ikki xodim bir xil vazifani bajaradi, boshqa bir muhim vazifani esa hech kim bajarmaydi.",
-        "Bugun biz tashkiliy tuzilmaning asosiy tushunchalarini — Tall va Flat tuzilmalar, Nazorat Doirasi, Vakolat Berish va Delayering — chuqur o‘rganamiz, shunda kompaniya o‘sgan sari uning tezligi va mas'uliyati qanday o‘zgarishini tushunasiz."
+        "Bugun biz tashkiliy tuzilmaning asosiy tushunchalarini — Tall va Flat tuzilmalar, Nazorat Doirasi, Vakolat Berish va Delayering — chuqur o‘rganamiz, shunda kompaniya o‘sgan sari uning tezligi va mas’uliyati qanday o‘zgarishini tushunasiz."
       ]
     },
     {
       "heading": "Tall vs. Flat Structure — Baland yoki Tekis Piramida",
       "paragraphs": [
         "Oddiy tilda nima bu? Har bir kompaniyaning tashkiliy tuzilmasi piramida shaklida tasvirlanishi mumkin. Tall Structure (Baland Tuzilma) — ko‘p boshqaruv pog‘onasiga (ierarxiya darajasiga) ega, har bir rahbar ostida nisbatan kam odam bo‘ladi. Flat Structure (Tekis Tuzilma) — kam pog‘onaga ega, har bir rahbar ostida ko‘proq odam ishlaydi.",
-        "Qanday ishlaydi? Tall Structure’da buyruq yuqoridan pastga ko‘p bosqichdan o‘tadi — bu qat'iy nazorat beradi, lekin axborot har bir pog‘onada biroz \"buzilishi\" mumkin (xuddi \"buzilgan telefon\" o‘yinidek). Flat Structure’da buyruq tezroq yetib boradi va xodimlar ko‘proq mustaqillikka ega bo‘ladi, lekin bitta rahbar ko‘proq odamni nazorat qilishi kerak bo‘lgani uchun, har biriga ozroq individual e'tibor beradi.",
-        "Hayotiy misol: Yirik davlat banki yoki an'anaviy yirik korxona odatda Tall Structure’ga ega — direktor, uning o‘rinbosarlari, bo‘lim boshliqlari, kichik guruh boshliqlari va oddiy xodimlar kabi ko‘p pog‘ona. Kichik, tez o‘sayotgan IT-startap esa odatda Flat Structure’ga ega — asoschi va unga to‘g‘ridan-to‘g‘ri hisobot beruvchi 8–10 ta dasturchi, oraliq pog‘onasiz.",
-        "Nega muhim? Zanjirni qisqa tuting: mijoz bilan gaplashayotgan xodimdan rahbargacha bo‘lgan masofa (Chain of Command) qancha qisqa bo‘lsa, kompaniya bozor o‘zgarishlariga shuncha tez moslashadi, chunki muhim ma'lumot tezroq yetib boradi va qaror tezroq qabul qilinadi."
+        "Qanday ishlaydi? Tall Structure’da buyruq yuqoridan pastga ko‘p bosqichdan o‘tadi — bu qat’iy nazorat beradi, lekin axborot har bir pog‘onada biroz \"buzilishi\" mumkin (xuddi \"buzilgan telefon\" o‘yinidek). Flat Structure’da buyruq tezroq yetib boradi va xodimlar ko‘proq mustaqillikka ega bo‘ladi, lekin bitta rahbar ko‘proq odamni nazorat qilishi kerak bo‘lgani uchun, har biriga ozroq individual e’tibor beradi.",
+        "Hayotiy misol: Yirik davlat banki yoki an’anaviy yirik korxona odatda Tall Structure’ga ega — direktor, uning o‘rinbosarlari, bo‘lim boshliqlari, kichik guruh boshliqlari va oddiy xodimlar kabi ko‘p pog‘ona. Kichik, tez o‘sayotgan IT-startap esa odatda Flat Structure’ga ega — asoschi va unga to‘g‘ridan-to‘g‘ri hisobot beruvchi 8–10 ta dasturchi, oraliq pog‘onasiz.",
+        "Nega muhim? Zanjirni qisqa tuting: mijoz bilan gaplashayotgan xodimdan rahbargacha bo‘lgan masofa (Chain of Command) qancha qisqa bo‘lsa, kompaniya bozor o‘zgarishlariga shuncha tez moslashadi, chunki muhim ma’lumot tezroq yetib boradi va qaror tezroq qabul qilinadi."
       ]
     },
     {
       "heading": "Span of Control — Nazorat Doirasi",
       "paragraphs": [
         "Oddiy tilda nima bu? Span of Control — bitta rahbarga to‘g‘ridan-to‘g‘ri bo‘ysunadigan (hisobot beradigan) xodimlar soni.",
-        "Qanday ishlaydi? Narrow Span (Tor Nazorat Doirasi) — rahbarga 3–5 kishi bo‘ysunadi, bu qat'iy, batafsil nazorat imkonini beradi, lekin ko‘proq rahbarlik pog‘onasi talab qiladi (Tall Structure’ga olib keladi). Wide Span (Keng Nazorat Doirasi) — rahbarga 10–15 kishi bo‘ysunadi, bu ko‘proq mustaqillik beradi, lekin rahbar har bir xodimga kamroq vaqt ajrata oladi (Flat Structure’ga olib keladi).",
-        "Hayotiy misol: Jarrohlik bo‘limi boshlig‘i odatda Narrow Span bilan ishlaydi (3–4 ta yordamchi shifokor, har biriga chuqur e'tibor kerak, xato hayot-mamot masalasi). Call-markaz menejeri esa Wide Span bilan ishlashi mumkin (15–20 ta operator, vazifalar o‘xshash va standartlashtirilgan).",
+        "Qanday ishlaydi? Narrow Span (Tor Nazorat Doirasi) — rahbarga 3–5 kishi bo‘ysunadi, bu qat’iy, batafsil nazorat imkonini beradi, lekin ko‘proq rahbarlik pog‘onasi talab qiladi (Tall Structure’ga olib keladi). Wide Span (Keng Nazorat Doirasi) — rahbarga 10–15 kishi bo‘ysunadi, bu ko‘proq mustaqillik beradi, lekin rahbar har bir xodimga kamroq vaqt ajrata oladi (Flat Structure’ga olib keladi).",
+        "Hayotiy misol: Jarrohlik bo‘limi boshlig‘i odatda Narrow Span bilan ishlaydi (3–4 ta yordamchi shifokor, har biriga chuqur e’tibor kerak, xato hayot-mamot masalasi). Call-markaz menejeri esa Wide Span bilan ishlashi mumkin (15–20 ta operator, vazifalar o‘xshash va standartlashtirilgan).",
         "Nega muhim? Noto‘g‘ri Span of Control tanlash samaradorlikka zarar yetkazadi: murakkab, nazorat talab qiluvchi ishda Wide Span tanlash sifat tushishiga olib keladi; oddiy, takrorlanuvchi ishda esa Narrow Span — ortiqcha, foydasiz rahbarlik xarajati yaratadi."
       ]
     },
@@ -34,7 +34,7 @@
       "heading": "Delegation — Vakolat Berish",
       "paragraphs": [
         "Oddiy tilda nima bu? Delegation — menejerning muayyan vazifa va qaror qabul qilish huquqini (Authority) o‘ziga bo‘ysunuvchi xodimga topshirishi.",
-        "Qanday ishlaydi? Rahbar vazifani va uni bajarish huquqini (Authority) xodimga beradi, lekin yakuniy javobgarlik (Accountability) baribir rahbarda qoladi — ya'ni agar vazifa noto‘g‘ri bajarilsa, rahbar baribir javobgar bo‘ladi, hatto u shaxsan ishni bajarmagan bo‘lsa ham.",
+        "Qanday ishlaydi? Rahbar vazifani va uni bajarish huquqini (Authority) xodimga beradi, lekin yakuniy javobgarlik (Accountability) baribir rahbarda qoladi — ya’ni agar vazifa noto‘g‘ri bajarilsa, rahbar baribir javobgar bo‘ladi, hatto u shaxsan ishni bajarmagan bo‘lsa ham.",
         "Hayotiy misol: Masalan, tasavvur qiling, do‘kon egasi yangi mahsulot assortimentini tanlash huquqini filial menejeriga topshiradi (Delegation). Agar menejer noto‘g‘ri assortiment tanlasa va savdo tushib ketsa, oxir-oqibatda egasi ham bu natija uchun javobgar hisoblanadi — chunki u shu menejerni tanlagan va unga shu vakolatni bergan.",
         "Nega muhim? Hamma ishni o‘zingiz qilmang: asoschi har bir mayda detalni o‘zi hal qilaversa, kompaniya asoschining 24 soatlik vaqtidan kattaroq o‘sa olmaydi. Vakolat berish — kompaniyaning asoschidan mustaqil o‘sishi uchun yagona yo‘l."
       ]
@@ -43,7 +43,7 @@
       "heading": "Delayering — Pog‘onalarni Olib Tashlash",
       "paragraphs": [
         "Oddiy tilda nima bu? Delayering — xarajatlarni kamaytirish va muloqotni tezlashtirish maqsadida o‘rta bo‘g‘in menejerlari qatlamini tashkiliy tuzilmadan olib tashlash jarayoni.",
-        "Qanday ishlaydi? Vaqt o‘tishi bilan ko‘plab kompaniyalar ortiqcha ko‘p boshqaruv pog‘onasiga ega bo‘lib qoladi — ba'zi o‘rta menejerlar faqat ma'lumotni yuqoridan pastga, pastdan yuqoriga \"uzatish\" vazifasini bajaradi, real qiymat qo‘shmaydi. Delayering jarayonida bunday pog‘onalar olib tashlanadi, Span of Control esa kengaytiriladi (qolgan menejerlar ko‘proq odamni nazorat qila boshlaydi).",
+        "Qanday ishlaydi? Vaqt o‘tishi bilan ko‘plab kompaniyalar ortiqcha ko‘p boshqaruv pog‘onasiga ega bo‘lib qoladi — ba’zi o‘rta menejerlar faqat ma’lumotni yuqoridan pastga, pastdan yuqoriga \"uzatish\" vazifasini bajaradi, real qiymat qo‘shmaydi. Delayering jarayonida bunday pog‘onalar olib tashlanadi, Span of Control esa kengaytiriladi (qolgan menejerlar ko‘proq odamni nazorat qila boshlaydi).",
         "Hayotiy misol: Masalan, tasavvur qiling, yirik kompaniya \"bo‘lim boshlig‘i\" va \"katta menejer\" o‘rtasidagi \"kichik menejer\" lavozimini butunlay bekor qiladi, bo‘lim boshlig‘i endi to‘g‘ridan-to‘g‘ri barcha xodimlarga rahbarlik qiladi — bu Delayering.",
         "Nega muhim? Delayering xarajatlarni kamaytiradi va qarorlarni tezlashtiradi, lekin agar noto‘g‘ri bajarilsa, qolgan menejerlarning ish yuki haddan tashqari oshib ketishi va muhim nazorat yo‘qolib qolishi mumkin — shuning uchun bu qaror ehtiyotkorlik bilan rejalashtirilishi kerak."
       ]
@@ -51,16 +51,16 @@
     {
       "heading": "Real Kompaniya Tahlili: Korzinka va Markazlashgan Qarorlar",
       "paragraphs": [
-        "Korzinka kabi ko‘p filialli chakana savdo tarmog‘ida Centralised (Markazlashgan) va Decentralised (Markazlashmagan) qarorlarning aralashmasi qo‘llaniladi: narxlar va asosiy mahsulot assortimenti odatda markazdan (bosh ofisdan) belgilanadi — bu barcha filiallarda bir xil tajriba va brend izchilligini ta'minlaydi. Lekin mahalliy sotuv joylashuvi, ayrim mavsumiy mahsulotlarni tanlash yoki mahalliy aksiyalar kabi qarorlar filial menejeriga (Decentralised) berilishi mumkin — chunki filial menejeri o‘z hududidagi mijozlarni markazdagi menejerdan ko‘ra yaxshiroq biladi."
+        "Korzinka kabi ko‘p filialli chakana savdo tarmog‘ida Centralised (Markazlashgan) va Decentralised (Markazlashmagan) qarorlarning aralashmasi qo‘llaniladi: narxlar va asosiy mahsulot assortimenti odatda markazdan (bosh ofisdan) belgilanadi — bu barcha filiallarda bir xil tajriba va brend izchilligini ta’minlaydi. Lekin mahalliy sotuv joylashuvi, ayrim mavsumiy mahsulotlarni tanlash yoki mahalliy aksiyalar kabi qarorlar filial menejeriga (Decentralised) berilishi mumkin — chunki filial menejeri o‘z hududidagi mijozlarni markazdagi menejerdan ko‘ra yaxshiroq biladi."
       ]
     },
     {
       "heading": "Qisqacha Taqqoslash",
       "table": {
-        "headers": ["Tushuncha", "Oddiy Ma'nosi", "Amaliy Ta'siri"],
+        "headers": ["Tushuncha", "Oddiy Ma’nosi", "Amaliy Ta’siri"],
         "rows": [
           ["Buyruq zanjiri (Chain of Command)", "Yuqoridan pastga buyruq va hisobot o‘tadigan pog‘onalar soni.", "Pog‘onalar qancha ko‘p bo‘lsa, axborot shuncha buzilib (\"buzilgan telefon\") yetib boradi."],
-          ["Nazorat doirasi (Span of Control)", "Bitta rahbarga to‘g‘ridan-to‘g‘ri bo‘ysunadigan xodimlar soni.", "Tor (Narrow): 3-5 kishi (qat'iy nazorat). Keng (Wide): 10-15 kishi (ko‘proq mustaqillik)."],
+          ["Nazorat doirasi (Span of Control)", "Bitta rahbarga to‘g‘ridan-to‘g‘ri bo‘ysunadigan xodimlar soni.", "Tor (Narrow): 3-5 kishi (qat’iy nazorat). Keng (Wide): 10-15 kishi (ko‘proq mustaqillik)."],
           ["Vakolat berish (Delegation)", "Menejerning muayyan vazifa va qaror qabul qilish huquqini xodimga topshirishi.", "Muhim: rahbar vazifani topshirishi mumkin, lekin yakuniy javobgarlik (Accountability) baribir rahbarda qoladi!"],
           ["Markazlashgan vs. Markazlashmagan", "Qarorlarni faqat bosh ofis qabul qiladimi (Centralised) yoki hududiy filiallar ham mustaqilmi (Decentralised)?", "Masalan, Korzinka filiallarida narxlar markazdan belgilanadi, lekin mahalliy sotuv joylashuvi filial menejeriga berilishi mumkin."]
         ]
@@ -69,7 +69,7 @@
   ],
   "sandbox": { "type": "hierarchy-speed" },
   "takeaways": [
-    "Ko‘p xodim = ko‘p natija degani emas: aniq vazifa va mas'uliyat (Organisational Chart) bo‘lmasa, yangi odamlar bir-biriga xalaqit bera boshlaydi.",
+    "Ko‘p xodim = ko‘p natija degani emas: aniq vazifa va mas’uliyat (Organisational Chart) bo‘lmasa, yangi odamlar bir-biriga xalaqit bera boshlaydi.",
     "Hamma ishni o‘zingiz qilmang (Delegation): asoschi har bir mayda detalni o‘zi hal qilaversa, kompaniya asoschining 24 soatlik vaqtidan kattaroq o‘sa olmaydi.",
     "Zanjirni qisqa tuting: mijoz bilan gaplashayotgan xodimdan rahbargacha bo‘lgan masofa qancha qisqa bo‘lsa, kompaniya bozor o‘zgarishlariga shuncha tez moslashadi."
   ],

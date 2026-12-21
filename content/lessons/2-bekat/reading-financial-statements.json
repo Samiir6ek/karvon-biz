@@ -1,7 +1,7 @@
 {
   "lessonId": "2.3",
   "hook": [
-    "O‘zbekistonda Payme, Click va yirik aksiyadorlik jamiyatlari har chorakda o‘z moliyaviy natijalarini ochiq e'lon qiladi. Ko‘pchilik bu raqamlarni ko‘rib, \"Bu faqat buxgalterlar uchun\" deb o‘tib ketadi.",
+    "O‘zbekistonda Payme, Click va yirik aksiyadorlik jamiyatlari har chorakda o‘z moliyaviy natijalarini ochiq e’lon qiladi. Ko‘pchilik bu raqamlarni ko‘rib, \"Bu faqat buxgalterlar uchun\" deb o‘tib ketadi.",
     "Aslida esa investorlar va bankirlar istalgan kompaniyaning sog‘lig‘ini tekshirish uchun atigi ikkita asosiy hujjatga qaraydi: Foyda va Zararlar Hisoboti va Buxgalteriya Balansi. Bugun shu ikkita \"sirli\" hujjatni 3 daqiqada o‘qishni o‘rganamiz."
   ],
   "sections": [
@@ -15,7 +15,7 @@
     {
       "heading": "Income Statement (2-shakl) — Kompaniyaning Bir Yillik Videosi",
       "paragraphs": [
-        "Oddiy tilda nima bu? Income Statement — bu ma'lum bir davr (odatda bir yil yoki bir chorak) davomida kompaniyaga qancha pul kirgani, qanchasi xarajatga ketgani va oxir-oqibat qancha sof foyda qolganini ko‘rsatuvchi hisobot. Uni \"video\" deb atash mumkin, chunki u vaqt davomidagi harakatni ko‘rsatadi — xuddi 1.1-darsdagi Revenue va Added Value tushunchalarining kengaytirilgan, to‘liq versiyasi kabi.",
+        "Oddiy tilda nima bu? Income Statement — bu ma’lum bir davr (odatda bir yil yoki bir chorak) davomida kompaniyaga qancha pul kirgani, qanchasi xarajatga ketgani va oxir-oqibat qancha sof foyda qolganini ko‘rsatuvchi hisobot. Uni \"video\" deb atash mumkin, chunki u vaqt davomidagi harakatni ko‘rsatadi — xuddi 1.1-darsdagi Revenue va Added Value tushunchalarining kengaytirilgan, to‘liq versiyasi kabi.",
         "Qanday ishlaydi? Hisobot yuqoridan pastga qarab \"qatlama-qatlama\" xarajatlarni ayirib boradi: avval Revenue (Tushum) yoziladi, undan Cost of Sales (Sotilgan tovar tannarxi) ayirilib Gross Profit (Yalpi Foyda) topiladi, undan Overheads (ijaralar, oyliklar, marketing) ayirilib Operating Profit (Operatsion Foyda) topiladi, so‘ng soliq va foizlar ayirilib Net Profit (Sof Foyda) qoladi.",
         "Hayotiy misol (UZS raqamlari bilan): Masalan, tasavvur qiling, kichik kompaniya yiliga 500 000 000 so‘m Revenue qildi. Cost of Sales — 200 000 000 so‘m, demak Gross Profit = 300 000 000 so‘m. Overheads (ijara, oylik, marketing) — 220 000 000 so‘m, demak Operating Profit = 80 000 000 so‘m. Soliq va boshqa xarajatlardan keyin Net Profit — taxminan 60 000 000 so‘m qoladi.",
         "Nega muhim? Eng ko‘p adashiladigan joy — faqat Revenue’ga (yuqori qatorga) qarab \"kompaniya katta\" deb xulosa chiqarish. Har doim eng pastki qatorga — Net Profit’ga — qarash kerak, chunki aynan shu raqam kompaniyaning real natijasini ko‘rsatadi."
@@ -25,13 +25,13 @@
       "heading": "Balance Sheet (1-shakl) — Bitta Kundagi Fotosurat",
       "paragraphs": [
         "Oddiy tilda nima bu? Balance Sheet — Income Statement’dan farqli o‘laroq, davr emas, balki aniq bitta sana (masalan, 31-dekabr holatiga) uchun kompaniyaning moliyaviy holatini ko‘rsatadigan hisobot. Uni \"fotosurat\" deb atash mumkin, chunki u shu bir lahzada kompaniyada nima borligini \"muzlatib\" ko‘rsatadi.",
-        "Qanday ishlaydi? Balance Sheet uchta asosiy qismdan iborat: Assets (Aktivlar) — kompaniyaga tegishli barcha narsa (bino, uskuna, kassadagi pul, ombordagi tovar); Liabilities (Majburiyatlar/Qarzlar) — kompaniya boshqalarga qarzdor bo‘lgan summa (bank krediti, yetkazib beruvchilarga qarz); Equity (Egalar Kapitali) — Assets’dan Liabilities’ni ayirganda qolgan, ya'ni egalarga haqiqatda tegishli sof qiymat. Nomidan ko‘rinib turibdiki, bu hisobot har doim \"muvozanatlashgan\" bo‘lishi shart: Assets = Liabilities + Equity.",
+        "Qanday ishlaydi? Balance Sheet uchta asosiy qismdan iborat: Assets (Aktivlar) — kompaniyaga tegishli barcha narsa (bino, uskuna, kassadagi pul, ombordagi tovar); Liabilities (Majburiyatlar/Qarzlar) — kompaniya boshqalarga qarzdor bo‘lgan summa (bank krediti, yetkazib beruvchilarga qarz); Equity (Egalar Kapitali) — Assets’dan Liabilities’ni ayirganda qolgan, ya’ni egalarga haqiqatda tegishli sof qiymat. Nomidan ko‘rinib turibdiki, bu hisobot har doim \"muvozanatlashgan\" bo‘lishi shart: Assets = Liabilities + Equity.",
         "Hayotiy misol (UZS raqamlari bilan): Masalan, tasavvur qiling, kompaniyaning Assets’i (bino, uskuna, kassa, ombordagi tovar) jami 1 000 000 000 so‘mni tashkil qiladi. Uning bank krediti va boshqa qarzlari (Liabilities) — 400 000 000 so‘m. Demak, Equity = 1 000 000 000 − 400 000 000 = 600 000 000 so‘m — bu egalarga haqiqatda tegishli sof boylik.",
         "Nega muhim? Income Statement kompaniya \"qancha foyda topdi\" deydi, lekin Balance Sheet esa \"kompaniya haqiqatda qancha boy va qancha qarzdor\" deydi. Juda yaxshi foyda ko‘rsatayotgan kompaniya ham, agar uning qarzlari aktivlaridan oshib ketsa, moliyaviy jihatdan zaif bo‘lishi mumkin."
       ]
     },
     {
-      "heading": "Profit Margins — Raqamlarni Solishtirish San'ati",
+      "heading": "Profit Margins — Raqamlarni Solishtirish San’ati",
       "paragraphs": [
         "Oddiy tilda nima bu? Xom raqamlar aldamchi bo‘lishi mumkin: 1 milliard so‘m foyda kichik kafe uchun mo‘jiza, lekin 100 milliard so‘m tushum qilgan bank uchun juda kam. Shuning uchun mutaxassislar xom raqamlar o‘rniga foizli nisbatlarga — Profit Margin’larga — qaraydi.",
         "Qanday ishlaydi / Formula: Gross Profit Margin = Yalpi Foyda / Tushum × 100% — mahsulotning o‘zini qanchalik qimmatga sota olayotganingizni ko‘rsatadi. Net Profit Margin = Sof Foyda / Tushum × 100% — soliqlar, oylik va reklamadan keyin har 100 so‘m tushumdan cho‘ntakda necha so‘m qolganini ko‘rsatadi.",
@@ -43,7 +43,7 @@
       "heading": "Liquidity va ROCE — Omon Qolish va Samaradorlik",
       "paragraphs": [
         "Oddiy tilda nima bu? Liquidity (Likvidlik) — kompaniyaning yaqin kelajakdagi (odatda 1 yil ichidagi) qisqa muddatli qarzlarini to‘lay olish qobiliyati. ROCE (Return on Capital Employed) esa — kompaniya jalb qilgan jami kapitaldan necha foiz daromad olayotganini ko‘rsatuvchi samaradorlik ko‘rsatkichi.",
-        "Qanday ishlaydi / Formula: Current Ratio = Qisqa muddatli aktivlar / Qisqa muddatli qarzlar — sog‘lom me'yor odatda 1.5 dan 2.0 gacha. ROCE = Operating Profit / Capital Employed × 100% — bu kompaniya qarzga yoki investorlardan olgan har bir so‘mdan qanchalik samarali foyda yaratayotganini ko‘rsatadi.",
+        "Qanday ishlaydi / Formula: Current Ratio = Qisqa muddatli aktivlar / Qisqa muddatli qarzlar — sog‘lom me’yor odatda 1.5 dan 2.0 gacha. ROCE = Operating Profit / Capital Employed × 100% — bu kompaniya qarzga yoki investorlardan olgan har bir so‘mdan qanchalik samarali foyda yaratayotganini ko‘rsatadi.",
         "Hayotiy misol: Agar kompaniyaning qisqa muddatli aktivlari 300 000 000 so‘m, qisqa muddatli qarzlari esa 150 000 000 so‘m bo‘lsa, Current Ratio = 300/150 = 2.0 — bu sog‘lom ko‘rsatkich. Agar bu nisbat 0.8 bo‘lsa, kompaniya yaqin muddatdagi qarzlarini to‘lashga qiynalishi mumkin.",
         "Nega muhim? Likvidlik — omon qolish sharti: Current Ratio 1.0 dan pastga tushsa, kompaniya qisqa muddatli qarzlarini to‘lashga qiynaladi, hatto uzoq muddatda foydali bo‘lsa ham."
       ]
@@ -51,7 +51,7 @@
     {
       "heading": "Real Kompaniya Tahlili: Fintex Kompaniyalari",
       "paragraphs": [
-        "Payme va Click kabi moliyaviy texnologiya kompaniyalari uchun moliyaviy hisobotlarni o‘qish ayniqsa muhim, chunki ular millionlab foydalanuvchining pul mablag‘lari bilan ishlaydi. Masalan, tasavvur qiling, bunday kompaniya o‘z Balance Sheet’ida katta miqdordagi \"mijozlar hisobidagi mablag‘lar\" (Liabilities sifatida) ko‘rsatishi kerak — chunki bu pul kompaniyaning o‘zinikiga emas, foydalanuvchilarga tegishli. Agar bunday kompaniyaning Liquidity ko‘rsatkichi past bo‘lsa, bu foydalanuvchilar o‘z pulini olishda qiynalishi mumkinligidan dalolat beradi — shuning uchun fintex sohasida likvidlik tahlili oddiy savdo kompaniyasiga qaraganda ancha qat'iyroq nazorat qilinadi."
+        "Payme va Click kabi moliyaviy texnologiya kompaniyalari uchun moliyaviy hisobotlarni o‘qish ayniqsa muhim, chunki ular millionlab foydalanuvchining pul mablag‘lari bilan ishlaydi. Masalan, tasavvur qiling, bunday kompaniya o‘z Balance Sheet’ida katta miqdordagi \"mijozlar hisobidagi mablag‘lar\" (Liabilities sifatida) ko‘rsatishi kerak — chunki bu pul kompaniyaning o‘zinikiga emas, foydalanuvchilarga tegishli. Agar bunday kompaniyaning Liquidity ko‘rsatkichi past bo‘lsa, bu foydalanuvchilar o‘z pulini olishda qiynalishi mumkinligidan dalolat beradi — shuning uchun fintex sohasida likvidlik tahlili oddiy savdo kompaniyasiga qaraganda ancha qat’iyroq nazorat qilinadi."
       ]
     },
     {
@@ -61,7 +61,7 @@
         "rows": [
           ["Yalpi Foyda Marjasi (Gross Profit Margin)", "Yalpi foyda / Tushum × 100%", "Mahsulotning o‘zini qanchalik qimmatga sota olayotganingizni ko‘rsatadi (IT kompaniyalarda 70–80%, supermarketlarda 15–25%)."],
           ["Sof Foyda Marjasi (Net Profit Margin)", "Sof foyda / Tushum × 100%", "Soliqlar, oylik va reklamadan keyin har 100 so‘m tushumdan cho‘ntakda necha so‘m qolganini ko‘rsatadi."],
-          ["Joriy Likvidlik (Current Ratio)", "Qisqa muddatli aktivlar / Qisqa muddatli qarzlar", "Kompaniya yaqin 1 yil ichidagi qarzlarini to‘lay oladimi? Sog‘lom me'yor: 1.5 dan 2.0 gacha."]
+          ["Joriy Likvidlik (Current Ratio)", "Qisqa muddatli aktivlar / Qisqa muddatli qarzlar", "Kompaniya yaqin 1 yil ichidagi qarzlarini to‘lay oladimi? Sog‘lom me’yor: 1.5 dan 2.0 gacha."]
         ]
       }
     }
@@ -76,7 +76,7 @@
     "heading": "Xalqaro imtihon terminologiyasi (Cambridge 9609 Topics 10.1-10.2 & IB 3.4-3.6)",
     "bullets": [
       { "term": "ROCE = Operating Profit / Capital Employed × 100%", "body": "Kompaniya jalb qilgan jami kapitaldan necha foiz daromad olayotganini ko‘rsatuvchi eng muhim samaradorlik ko‘rsatkichi (Return on Capital Employed)." },
-      { "term": "Acid-Test Ratio (Tezkor likvidlik)", "body": "Joriy aktivlardan ombordagi tovarlarni (Inventory) ayirib hisoblanadigan qat'iy to‘lov qobiliyati ko‘rsatkichi, chunki tovarni darhol naqd pulga aylantirish qiyin." },
+      { "term": "Acid-Test Ratio (Tezkor likvidlik)", "body": "Joriy aktivlardan ombordagi tovarlarni (Inventory) ayirib hisoblanadigan qat’iy to‘lov qobiliyati ko‘rsatkichi, chunki tovarni darhol naqd pulga aylantirish qiyin." },
       { "term": "O‘zbekiston BHMS bog‘liqligi", "body": "O‘zbekiston Milliy Buxgalteriya Standartlariga ko‘ra 1-shakl (Buxgalteriya balansi) va 2-shakl (Moliyaviy natijalar to‘g‘risida hisobot) har bir MChJ va AJ uchun asosiy moliyaviy hisobotlardir." }
     ]
   }

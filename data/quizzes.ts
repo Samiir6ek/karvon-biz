@@ -56,7 +56,7 @@ export const quizzes: Quiz[] = [
         ],
         correctIndex: 2,
         explanation:
-          "Mom Test — kelajakdagi va'dalar emas, mijozning o‘tmishdagi real xatti-harakati va pul sarflashi haqida so‘rash kerak, chunki so‘zlar aldashi mumkin.",
+          "Mom Test — kelajakdagi va’dalar emas, mijozning o‘tmishdagi real xatti-harakati va pul sarflashi haqida so‘rash kerak, chunki so‘zlar aldashi mumkin.",
       },
       {
         prompt:
@@ -199,7 +199,7 @@ export const quizzes: Quiz[] = [
       },
       {
         prompt:
-          "Kompaniyaning ma'lum bir kundagi aktivlari va majburiyatlarini ko‘rsatadigan hisobot qaysi?",
+          "Kompaniyaning ma’lum bir kundagi aktivlari va majburiyatlarini ko‘rsatadigan hisobot qaysi?",
         options: [
           "Income Statement (2-shakl)",
           "Pul oqimi hisoboti (Cash Flow Statement)",
@@ -208,7 +208,7 @@ export const quizzes: Quiz[] = [
         ],
         correctIndex: 2,
         explanation:
-          "Balance Sheet (1-shakl) — bitta sanadagi aktivlar, majburiyatlar va kapitalning suratini ko‘rsatadi; Income Statement esa ma'lum davrdagi foyda-zararni ko‘rsatadi.",
+          "Balance Sheet (1-shakl) — bitta sanadagi aktivlar, majburiyatlar va kapitalning suratini ko‘rsatadi; Income Statement esa ma’lum davrdagi foyda-zararni ko‘rsatadi.",
       },
       {
         prompt: "Quyidagilardan qaysi biri Vanity Metric (aldamchi ko‘rsatkich) hisoblanadi?",
@@ -231,6 +231,112 @@ export const quizzes: Quiz[] = [
           "Opportunity Cost — eng yaxshi tashlab yuborilgan muqobil variantning qiymati; bu yerda yo‘qotilgan 5% farq (15%−10%) muqobil xarajat hisoblanadi.",
       },
     ],
+    translations: {
+      ru: {
+        title: "Тест по 2-Бекату — Деньги и математика выживания",
+        questions: [
+          {
+            prompt:
+              "Почему кафе, показавшее на бумаге 30 млн сум прибыли, может не найти денег в кассе?",
+            options: [
+              "Бухгалтер ошибся в расчётах",
+              "Клиенты платят с задержкой, а расходы оплачиваются наличными уже сегодня — проблема денежного потока",
+              "Прибыль никогда не превращается в наличные",
+              "Налоговая служба заблокировала деньги",
+            ],
+            explanation:
+              "Прибыль и денежный поток — не одно и то же: даже если в отчёте есть прибыль, при задержке поступления денег цикл оборотного капитала удлиняется, и компания может не суметь оплатить сегодняшние расходы.",
+          },
+          {
+            prompt:
+              "Если аренда и зарплата составляют 15 млн сум в месяц, а вклад с единицы товара (Contribution per Unit) — 100 000 сум, при каком объёме продаж наступает точка безубыточности?",
+            options: ["100 штук", "150 штук", "15 штук", "1 500 штук"],
+            explanation:
+              "Точка безубыточности = Постоянные затраты / Вклад с единицы = 15 000 000 / 100 000 = 150 штук.",
+          },
+          {
+            prompt: "Какой отчёт показывает активы и обязательства компании на конкретную дату?",
+            options: [
+              "Отчёт о прибылях и убытках (2-shakl)",
+              "Отчёт о движении денежных средств",
+              "Баланс (1-shakl)",
+              "Бюджетный прогноз",
+            ],
+            explanation:
+              "Баланс (1-shakl) показывает снимок активов, обязательств и капитала на одну дату; Income Statement показывает прибыль/убыток за период.",
+          },
+          {
+            prompt: "Какой из следующих показателей является Vanity Metric (показателем тщеславия)?",
+            options: [
+              "Общее число загрузок приложения",
+              "Удержание клиентов за 3 месяца (Retention)",
+              "Пожизненная ценность одного клиента (LTV)",
+              "Число активных платящих клиентов в месяц",
+            ],
+            explanation:
+              "Общее число загрузок выглядит красиво, но ничего не говорит о реальном использовании или оплате — это Vanity Metric. Retention и активные пользователи — Actionable Metric, так как отражают реальный результат бизнеса.",
+          },
+          {
+            prompt:
+              "Как называется отказ от альтернативы с доходностью 15% ради вложения 200 млн сум в проект с доходностью 10%?",
+            options: ["Чистая прибыль", "Opportunity Cost (альтернативная стоимость)", "Точка безубыточности", "Оборотный капитал"],
+            explanation:
+              "Opportunity Cost — ценность лучшей упущенной альтернативы; здесь упущенная разница в 5% (15%−10%) и есть альтернативная стоимость.",
+          },
+        ],
+      },
+      en: {
+        title: "Bekat 2 Quiz — Money and the Math of Survival",
+        questions: [
+          {
+            prompt: "Why might a café that shows 30M UZS of profit on paper find no money in the till?",
+            options: [
+              "The accountant miscalculated",
+              "Customers pay late while expenses are paid in cash today — a cash flow problem",
+              "Profit never turns into cash",
+              "The tax office froze the money",
+            ],
+            explanation:
+              "Profit and cash flow aren't the same: even if a report shows profit, if cash collection is delayed the working capital cycle stretches out, and the company may not be able to pay today's expenses.",
+          },
+          {
+            prompt:
+              "If rent and salaries are 15M UZS a month and the contribution per unit is 100,000 UZS, at what sales volume does the business break even?",
+            options: ["100 units", "150 units", "15 units", "1,500 units"],
+            explanation: "Break-even = Fixed costs / Contribution per unit = 15,000,000 / 100,000 = 150 units.",
+          },
+          {
+            prompt: "Which report shows a company's assets and liabilities on one specific date?",
+            options: [
+              "Income Statement",
+              "Cash Flow Statement",
+              "Balance Sheet",
+              "Budget Forecast",
+            ],
+            explanation:
+              "The Balance Sheet is a snapshot of assets, liabilities, and equity on one date; the Income Statement shows profit/loss over a period.",
+          },
+          {
+            prompt: "Which of the following is a Vanity Metric?",
+            options: [
+              "Total app downloads",
+              "3-month customer retention",
+              "Customer Lifetime Value (LTV)",
+              "Monthly active paying customers",
+            ],
+            explanation:
+              "Total downloads looks impressive but says nothing about real usage or payment — that's a Vanity Metric. Retention and active users are Actionable Metrics, since they reflect real business outcomes.",
+          },
+          {
+            prompt:
+              "What is it called when you give up a 15%-return alternative to invest 200M UZS in a project returning only 10%?",
+            options: ["Net profit", "Opportunity Cost", "Break-Even Point", "Working Capital"],
+            explanation:
+              "Opportunity Cost is the value of the best alternative given up; here, the lost 5% difference (15%−10%) is the opportunity cost.",
+          },
+        ],
+      },
+    },
   },
   {
     trackId: 3,
@@ -289,6 +395,112 @@ export const quizzes: Quiz[] = [
           "Glocalisation (Global + Local) — global brend kuchini saqlab, mahsulotni mahalliy bozor talabiga moslashtirish.",
       },
     ],
+    translations: {
+      ru: {
+        title: "Тест по 3-Бекату — Поиск клиентов и секреты ценообразования",
+        questions: [
+          {
+            prompt: "Если цена выросла на 10%, а спрос упал на 25%, каков спрос на этот продукт?",
+            options: [
+              "Неэластичный (Inelastic, PED < 1)",
+              "Эластичный (Elastic, PED > 1)",
+              "Спрос не меняется",
+              "Это пример Sampling Bias",
+            ],
+            explanation:
+              "PED = %ΔКоличество / %ΔЦена = −25% / 10% = −2.5. Поскольку |PED| > 1, спрос очень чувствителен к цене — Price Elastic.",
+          },
+          {
+            prompt: "Рост цены Yandex Go во время дождя — пример какой ценовой стратегии?",
+            options: [
+              "Цена проникновения (Penetration Pricing)",
+              "Снятие сливок (Price Skimming)",
+              "Себестоимость + наценка (Cost-Plus Pricing)",
+              "Динамическое ценообразование (Dynamic Pricing)",
+            ],
+            explanation:
+              "Dynamic Pricing — изменение цены в реальном времени в зависимости от спроса и предложения, например в дождь или в часы пик.",
+          },
+          {
+            prompt:
+              "Каким минимум должно быть соотношение пожизненной ценности клиента (LTV) к стоимости его привлечения (CAC) перед тем, как тратить деньги на рекламу?",
+            options: ["LTV = CAC (1x)", "LTV должна быть минимум в 3 раза больше CAC", "CAC должна быть больше LTV", "Это соотношение не важно"],
+            explanation:
+              "Международный стандарт для стартапов: если LTV не превышает CAC минимум в 3 раза, расходы на рекламу не окупаются, и компания теряет деньги на каждом клиенте.",
+          },
+          {
+            prompt:
+              "Как в BCG Matrix называются продукты со стабильным, высоким рыночным сегментом, приносящие много наличных денег?",
+            options: ["Звёзды (Stars)", "Собаки (Dogs)", "Дойные коровы (Cash Cows)", "Вопросительные знаки (Question Marks)"],
+            explanation:
+              "Cash Cows — низкий рост рынка, но высокая доля: приносят стабильные деньги, которые инвестируются в Stars.",
+          },
+          {
+            prompt: "Как называется адаптация продукта глобального бренда под местную культуру и спрос?",
+            options: [
+              "Стандартизация (Standardisation)",
+              "Glocalisation",
+              "Глубокое проникновение на рынок (Market Penetration)",
+              "Ценовая дискриминация (Price Discrimination)",
+            ],
+            explanation:
+              "Glocalisation (Global + Local) — сохранение силы глобального бренда при адаптации продукта под требования местного рынка.",
+          },
+        ],
+      },
+      en: {
+        title: "Bekat 3 Quiz — Finding Customers and Pricing Secrets",
+        questions: [
+          {
+            prompt: "If price rises 10% and demand falls 25%, what kind of demand does this product have?",
+            options: [
+              "Inelastic (PED < 1)",
+              "Elastic (PED > 1)",
+              "Demand doesn't change",
+              "This is an example of Sampling Bias",
+            ],
+            explanation:
+              "PED = %ΔQuantity / %ΔPrice = −25% / 10% = −2.5. Since |PED| > 1, demand is very sensitive to price — Price Elastic.",
+          },
+          {
+            prompt: "Yandex Go's price rising during a rainstorm is an example of which pricing strategy?",
+            options: [
+              "Penetration Pricing",
+              "Price Skimming",
+              "Cost-Plus Pricing",
+              "Dynamic Pricing",
+            ],
+            explanation:
+              "Dynamic Pricing changes price in real time based on supply and demand, such as during rain or peak hours.",
+          },
+          {
+            prompt:
+              "What's the minimum recommended ratio of Customer Lifetime Value (LTV) to Customer Acquisition Cost (CAC) before spending on ads?",
+            options: ["LTV = CAC (1x)", "LTV should be at least 3x CAC", "CAC should be greater than LTV", "The ratio doesn't matter"],
+            explanation:
+              "The international startup standard: if LTV isn't at least 3x CAC, ad spend doesn't pay off and the company loses money on every customer.",
+          },
+          {
+            prompt:
+              "In the BCG Matrix, what are stable, high-market-share products that generate lots of cash called?",
+            options: ["Stars", "Dogs", "Cash Cows", "Question Marks"],
+            explanation:
+              "Cash Cows have low market growth but high market share: they reliably generate cash, which is invested into Stars.",
+          },
+          {
+            prompt: "What is adapting a global brand's product to local culture and demand called?",
+            options: [
+              "Standardisation",
+              "Glocalisation",
+              "Market Penetration",
+              "Price Discrimination",
+            ],
+            explanation:
+              "Glocalisation (Global + Local) keeps the global brand's strength while adapting the product to local market needs.",
+          },
+        ],
+      },
+    },
   },
   {
     trackId: 4,
@@ -362,7 +574,7 @@ export const quizzes: Quiz[] = [
           "Focus/Niche strategiyasi — butun bozor bilan kurashish o‘rniga, tor va aniq segmentga ixtisoslashib, u yerda yetakchi bo‘lish.",
       },
       {
-        prompt: "Apple ekotizimidan boshqa brendga o‘tishda mijoz ma'lumotlari va qulayligini yo‘qotishi qaysi himoya ustunligi (Moat)?",
+        prompt: "Apple ekotizimidan boshqa brendga o‘tishda mijoz ma’lumotlari va qulayligini yo‘qotishi qaysi himoya ustunligi (Moat)?",
         options: [
           "Miqyos tejamkorligi (Economies of Scale)",
           "Tarmoq effekti (Network Effects)",
@@ -371,7 +583,7 @@ export const quizzes: Quiz[] = [
         ],
         correctIndex: 2,
         explanation:
-          "Switching Costs — mijoz boshqa tizimga o‘tganda vaqt, ma'lumot yoki qulaylikni yo‘qotishi, bu uni brendga \"bog‘lab\" qo‘yadi.",
+          "Switching Costs — mijoz boshqa tizimga o‘tganda vaqt, ma’lumot yoki qulaylikni yo‘qotishi, bu uni brendga \"bog‘lab\" qo‘yadi.",
       },
       {
         prompt:
@@ -408,7 +620,7 @@ export const quizzes: Quiz[] = [
         ],
         correctIndex: 2,
         explanation:
-          "PESTLE — siyosiy (Political), iqtisodiy (Economic), ijtimoiy (Social), texnologik (Technological), huquqiy (Legal) va ekologik (Environmental) omillarni tahlil qilib, kompaniyaga ta'sir qiluvchi tashqi muhitni baholash vositasi.",
+          "PESTLE — siyosiy (Political), iqtisodiy (Economic), ijtimoiy (Social), texnologik (Technological), huquqiy (Legal) va ekologik (Environmental) omillarni tahlil qilib, kompaniyaga ta’sir qiluvchi tashqi muhitni baholash vositasi.",
       },
     ],
   },

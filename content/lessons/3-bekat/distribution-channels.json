@@ -42,7 +42,7 @@
     {
       "heading": "Chakana Do‘konlar (Retail) Kanali",
       "paragraphs": [
-        "Oddiy tilda nima bu? Retail Channel — mahsulot zavoddan ulgurji distribyutor orqali chakana do‘konlarga, undan esa oxirgi mijozga yetib boradigan an'anaviy, uzun zanjir.",
+        "Oddiy tilda nima bu? Retail Channel — mahsulot zavoddan ulgurji distribyutor orqali chakana do‘konlarga, undan esa oxirgi mijozga yetib boradigan an’anaviy, uzun zanjir.",
         "Qanday ishlaydi? Bu zanjir katta hajmda mahsulotni keng hududga (butun shahar yoki mamlakat bo‘ylab) tarqatish imkonini beradi, lekin har bir bosqich (ulgurji, do‘kon) o‘z ustamasini qo‘shadi va to‘lov ko‘pincha Nasiya (kechiktirilgan to‘lov) asosida bo‘ladi.",
         "Hayotiy misol: Masalan, tasavvur qiling, mahalliy ishlab chiqaruvchi non mahsulotlarini to‘g‘ridan-to‘g‘ri har bir uyga emas, balki ulgurji bazaga, u orqali esa yuzlab mahallaviy do‘konlarga yetkazadi — har bir do‘kon o‘z navbatida kichik ustama qo‘yib, oxirgi xaridorga sotadi.",
         "Nega muhim? Bu kanal katta hajmda tarqatish imkonini bersa-da, pul kechikib qaytadi (Nasiya) va har bir bosqichdagi ustama yakuniy narxni oshiradi, bu esa Elastic (PED yuqori) mahsulotlar uchun xavfli bo‘lishi mumkin."
@@ -52,7 +52,7 @@
       "heading": "Omnichannel Distribution — Hamma Kanalni Birlashtirish",
       "paragraphs": [
         "Oddiy tilda nima bu? Omnichannel Distribution — mijozga ham oflayn do‘kon, ham mobil ilova, ham Telegram bot orqali uzluksiz, yagona xarid tajribasini taqdim etish.",
-        "Qanday ishlaydi? Mijoz qaysi kanal orqali murojaat qilishidan qat'i nazar (sayt, ilova, jismoniy do‘kon), u bir xil narx, bir xil mahsulot assortimenti va bir xil sodiqlik dasturidan foydalana oladi.",
+        "Qanday ishlaydi? Mijoz qaysi kanal orqali murojaat qilishidan qat’i nazar (sayt, ilova, jismoniy do‘kon), u bir xil narx, bir xil mahsulot assortimenti va bir xil sodiqlik dasturidan foydalana oladi.",
         "Hayotiy misol: Korzinka va Uzum kabi kompaniyalar mijozga ham jismoniy do‘konda, ham mobil ilovada, ham Telegram orqali xarid qilish imkonini beradi — mijoz qayerda qulay bo‘lsa, o‘sha yerdan foydalanadi, lekin tajriba bir xil sifatli bo‘lishi kerak.",
         "Nega muhim? Faqat bitta kanalga tayangan kompaniya o‘z mijozlarining katta qismini yo‘qotishi mumkin — chunki turli mijoz turli kanalni afzal ko‘radi."
       ]
@@ -84,7 +84,7 @@
   "proBox": {
     "heading": "Xalqaro Imtihon Terminologiyasi (Cambridge 9609 Topic 3.3 & IB 4.5 Place)",
     "bullets": [
-      { "term": "Zero-Level Channel (Direct)", "body": "Ishlab chiqaruvchidan to‘g‘ridan-to‘g‘ri iste'molchiga sotish (vositachilarsiz — yuqori nazorat va to‘liq marja)." },
+      { "term": "Zero-Level Channel (Direct)", "body": "Ishlab chiqaruvchidan to‘g‘ridan-to‘g‘ri iste’molchiga sotish (vositachilarsiz — yuqori nazorat va to‘liq marja)." },
       { "term": "One-Level & Two-Level Channels", "body": "Chakana sotuvchilar (Retailers) va ulgurji distribyutorlar (Wholesalers) orqali keng hududga tarqatish." },
       { "term": "Omnichannel Distribution", "body": "Mijozga ham oflayn do‘kon, ham mobil ilova, ham Telegram bot orqali uzluksiz yagona xarid tajribasini taqdim etish (masalan, Korzinka va Uzum)." }
     ]

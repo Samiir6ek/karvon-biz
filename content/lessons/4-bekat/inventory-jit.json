@@ -13,9 +13,9 @@
       ]
     },
     {
-      "heading": "Inventory Management — Zaxirani Boshqarish San'ati",
+      "heading": "Inventory Management — Zaxirani Boshqarish San’ati",
       "paragraphs": [
-        "Oddiy tilda nima bu? Inventory Management — kompaniyaning xomashyo, yarim tayyor va tayyor mahsulot zaxiralarini qanday miqdorda va qachon saqlashini boshqarish jarayoni. Bu — \"qancha tovar olib kelish kerak\" degan oddiy savoldek tuyulsa-da, aslida kompaniyaning naqd pulga bevosita ta'sir qiladigan strategik qaror.",
+        "Oddiy tilda nima bu? Inventory Management — kompaniyaning xomashyo, yarim tayyor va tayyor mahsulot zaxiralarini qanday miqdorda va qachon saqlashini boshqarish jarayoni. Bu — \"qancha tovar olib kelish kerak\" degan oddiy savoldek tuyulsa-da, aslida kompaniyaning naqd pulga bevosita ta’sir qiladigan strategik qaror.",
         "Qanday ishlaydi? Har bir ombordagi tovar birligi — bu allaqachon sarflangan, lekin hali qaytmagan pul. Kompaniya juda ko‘p zaxira saqlasa, pul tovarga \"muzlab\" qoladi (2.1-darsdagi Working Capital Cycle’ni eslang). Juda kam zaxira saqlasa esa, talab kutilganidan oshganda mahsulot tugab, mijozlar boshqa joyga ketib qolishi mumkin.",
         "Hayotiy misol (UZS raqamlari bilan): Masalan, tasavvur qiling, kichik do‘kon omborida 50 000 000 so‘mlik sotilmagan tovar 3 oydan beri yotibdi. Bu — 50 000 000 so‘m naqd pul, boshqa foydali ishga (masalan, yangi filial yoki marketingga) ishlatilishi mumkin bo‘lgan pul, hozircha \"qotib\" turibdi.",
         "Nega muhim? Ombordagi tovar — bu muzlatilgan naqd pul: sotilmay yotgan har bir quti tovar sizning aylanma mablag‘ingizni yeydi, hatto u \"mening mulkim\" bo‘lsa ham, uni darhol boshqa xarajatlarga (ijara, oylik) ishlatib bo‘lmaydi."
@@ -25,7 +25,7 @@
       "heading": "Just-in-Time (JIT) — Ayni Vaqtida Yetkazib Berish",
       "paragraphs": [
         "Oddiy tilda nima bu? Just-in-Time (JIT) — xomashyo yoki tovarni kerak bo‘lgan aniq paytga yaqin, minimal zaxira bilan yetkazib olish tizimi, bu Toyota tomonidan ixtiro qilingan.",
-        "Qanday ishlaydi? An'anaviy usulda kompaniya oylar oldindan katta partiyada xomashyo sotib olib, omborda saqlaydi. JIT’da esa yetkazib beruvchi bilan shu qadar yaqin hamkorlik o‘rnatiladiki, xomashyo aynan kerak bo‘lgan kuni yoki hatto soatida yetib keladi — ombor deyarli kerak bo‘lmaydi.",
+        "Qanday ishlaydi? An’anaviy usulda kompaniya oylar oldindan katta partiyada xomashyo sotib olib, omborda saqlaydi. JIT’da esa yetkazib beruvchi bilan shu qadar yaqin hamkorlik o‘rnatiladiki, xomashyo aynan kerak bo‘lgan kuni yoki hatto soatida yetib keladi — ombor deyarli kerak bo‘lmaydi.",
         "Hayotiy misol: Toyota zavodida avtomobil detallari konveyerga o‘rnatilishidan bir necha soat oldingina yetkazib beruvchi mashinasidan tushiriladi — zavodda haftalab turadigan katta ombor umuman yo‘q. Bu Toyota’ga ombor ijarasi va \"muzlagan\" pulni tejash imkonini berdi.",
         "Nega muhim? JIT uchun ishonchli hamkor shart: Just-in-Time tizimi pulni tejaydi, lekin yetkazib beruvchi 1 kun kechiksa, savdo yoki ishlab chiqarish butunlay to‘xtab qoladi — chunki \"zaxira yostig‘i\" yo‘q. Shuning uchun O‘zbekistonda bu tizimni qo‘llamoqchi bo‘lgan kompaniyalar kamida 2 ta zaxira yetkazib beruvchi ushlab turishi tavsiya etiladi."
       ]
@@ -34,8 +34,8 @@
       "heading": "Outsourcing — Asosiy Bo‘lmagan Ishni Tashqariga Berish",
       "paragraphs": [
         "Oddiy tilda nima bu? Outsourcing (Autsorsing) — kompaniya o‘zi bajarishi mumkin bo‘lgan, lekin asosiy biznesining markazi bo‘lmagan ishlarni (masalan, kuryerlik, buxgalteriya, SMM yoki qadoqlashni) boshqa ixtisoslashgan tashqi kompaniyaga topshirishi.",
-        "Qanday ishlaydi? Bu kompaniyaga o‘z xodimlarini yollash, uskuna sotib olish va ularni boshqarish xarajatlaridan qochish, va o‘rniga o‘z asosiy kuchiga (Core Competence) e'tibor qaratish imkonini beradi.",
-        "Hayotiy misol: Masalan, tasavvur qiling, kichik kiyim brendi o‘z kuryerlar jamoasini yollash va mashinalarni ta'minlash o‘rniga, Yandex Delivery yoki Uzum logistikasidan foydalanadi — bu doimiy oylik va mashina sotib olish xarajatidan qochish imkonini beradi.",
+        "Qanday ishlaydi? Bu kompaniyaga o‘z xodimlarini yollash, uskuna sotib olish va ularni boshqarish xarajatlaridan qochish, va o‘rniga o‘z asosiy kuchiga (Core Competence) e’tibor qaratish imkonini beradi.",
+        "Hayotiy misol: Masalan, tasavvur qiling, kichik kiyim brendi o‘z kuryerlar jamoasini yollash va mashinalarni ta’minlash o‘rniga, Yandex Delivery yoki Uzum logistikasidan foydalanadi — bu doimiy oylik va mashina sotib olish xarajatidan qochish imkonini beradi.",
         "Nega muhim? Asosiy ustunlikni autsorsing qilmang: buxgalteriya yoki yetkazib berishni tashqariga berish mumkin, lekin kompaniyangizning asosiy siri va sifat nazoratini (masalan, taomning maxsus retseptini) hech qachon birovga topshirmang — bu sizning raqobatdosh ustunligingiz."
       ]
     },
@@ -51,7 +51,7 @@
     {
       "heading": "Real Kompaniya Tahlili: Uzum Market’ning FBS/FBO Modeli",
       "paragraphs": [
-        "Uzum Market’ning aqlli yechimi shundaki, u yuz minglab tovarning hammasini o‘z puliga sotib olib, o‘z omborida saqlamaydi — bu amalda imkonsiz bo‘lardi (haddan tashqari katta zaxira xarajati). Buning o‘rniga, minglab mustaqil sotuvchilar o‘z tovarini FBS (Fulfilled by Seller — sotuvchi o‘zi saqlab, o‘zi jo‘natadi) yoki FBO (Fulfilled by Operator — Uzum omborida saqlanadi, Uzum jo‘natadi) modeli orqali taqdim etadi. Bu — Outsourcing mantig‘ining teskari tomoni: Uzum zaxira saqlash xavfini sotuvchilarga (yoki o‘zining ixtisoslashgan ombor infratuzilmasiga) taqsimlab, faqat logistika va platforma texnologiyasiga — o‘zining asosiy kuchiga — e'tibor qaratadi."
+        "Uzum Market’ning aqlli yechimi shundaki, u yuz minglab tovarning hammasini o‘z puliga sotib olib, o‘z omborida saqlamaydi — bu amalda imkonsiz bo‘lardi (haddan tashqari katta zaxira xarajati). Buning o‘rniga, minglab mustaqil sotuvchilar o‘z tovarini FBS (Fulfilled by Seller — sotuvchi o‘zi saqlab, o‘zi jo‘natadi) yoki FBO (Fulfilled by Operator — Uzum omborida saqlanadi, Uzum jo‘natadi) modeli orqali taqdim etadi. Bu — Outsourcing mantig‘ining teskari tomoni: Uzum zaxira saqlash xavfini sotuvchilarga (yoki o‘zining ixtisoslashgan ombor infratuzilmasiga) taqsimlab, faqat logistika va platforma texnologiyasiga — o‘zining asosiy kuchiga — e’tibor qaratadi."
       ]
     },
     {

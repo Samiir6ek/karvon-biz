@@ -2,38 +2,38 @@
   "lessonId": "4.5",
   "hook": [
     "Tasavvur qiling, bir kompaniya eng yaxshi dasturchisi yoki sotuvchisining oyligini 8 million so‘mdan 11 million so‘mga oshirdi. Birinchi oyda xodim juda xursand bo‘lib, g‘ayrat bilan ishlaydi. Ikkinchi oyda bu summa uning yangi odatiy xarajatlariga (kredit, ijara, telefon) singib ketadi. 60 kundan keyin esa xodim yana eski kayfiyatiga qaytadi!",
-    "Psixolog Frederik Gersberg (Herzberg's Two-Factor Theory) minglab ishchilarni o‘rganib, kutilmagan xulosaga kelgan: yaxshi oylik va toza ofis xodimning noroziligini yo‘qotadi, lekin uzoq muddatli ichki yonish (Motivation) bermaydi. Haqiqiy motivatsiyani e'tirof, o‘sish imkoniyati va mas'uliyat beradi."
+    "Psixolog Frederik Gersberg (Herzberg's Two-Factor Theory) minglab ishchilarni o‘rganib, kutilmagan xulosaga kelgan: yaxshi oylik va toza ofis xodimning noroziligini yo‘qotadi, lekin uzoq muddatli ichki yonish (Motivation) bermaydi. Haqiqiy motivatsiyani e’tirof, o‘sish imkoniyati va mas’uliyat beradi."
   ],
   "sections": [
     {
       "heading": "Muammo va Kontekst",
       "paragraphs": [
-        "Ko‘pchilik rahbar \"xodimni qoniqtirish uchun shunchaki ko‘proq pul to‘lash kerak\" deb o‘ylaydi. Ammo yuqoridagi misol ko‘rsatganidek, pul — kuchli, lekin cheklangan vositadir: u darhol ta'sir qiladi, lekin tezda \"odatiy holat\"ga aylanadi va samarasi so‘nadi.",
+        "Ko‘pchilik rahbar \"xodimni qoniqtirish uchun shunchaki ko‘proq pul to‘lash kerak\" deb o‘ylaydi. Ammo yuqoridagi misol ko‘rsatganidek, pul — kuchli, lekin cheklangan vositadir: u darhol ta’sir qiladi, lekin tezda \"odatiy holat\"ga aylanadi va samarasi so‘nadi.",
         "Bugun biz inson ehtiyojlarining ikkita yirik nazariyasini — Maslow Piramidasi va Herzberg’ning Ikki Omil Nazariyasini — hamda moliyaviy va nomoliyaviy rag‘batlantirish usullarini, va turli vaziyatda qanday rahbarlik uslubi kerakligini chuqur o‘rganamiz."
       ]
     },
     {
       "heading": "Maslow's Hierarchy of Needs — Ehtiyojlar Piramidasi",
       "paragraphs": [
-        "Oddiy tilda nima bu? Maslow’ning nazariyasiga ko‘ra, inson ehtiyojlari besh pog‘onali piramida shaklida joylashgan, va pastki pog‘ona qondirilmaguncha, yuqori pog‘ona odamni haqiqiy ma'noda motivatsiya qila olmaydi.",
-        "Qanday ishlaydi? Besh pog‘ona quyidan yuqoriga: 1) Fiziologik (oylik — ovqat, uy-joy uchun yetarli pul) → 2) Xavfsizlik (barqaror ish shartnomasi, kelajakka ishonch) → 3) Ijtimoiy (jamoaga tegishlilik hissi, yaxshi munosabatlar) → 4) Hurmat va e'tirof (Esteem — yutuqlar uchun maqtov, martaba o‘sishi) → 5) O‘z salohiyatini to‘liq ro‘yobga chiqarish (Self-Actualisation — ijodiy erkinlik, eng yuqori maqsadga erishish).",
-        "Hayotiy misol: Agar xodim o‘z oyligidan uyiga yetarli pul olib bora olmasa (1-pog‘ona qondirilmagan), unga \"ijodiy loyihada ishtirok etish imkoniyati\" (5-pog‘ona) haqida gapirish befoyda — u avvalo asosiy ehtiyojini qondirishni xohlaydi. Lekin oylik yetarli bo‘lgan xodim uchun endi faqat yana ko‘proq pul emas, balki e'tirof va o‘sish imkoniyati asosiy motivatsiya manbaiga aylanadi.",
+        "Oddiy tilda nima bu? Maslow’ning nazariyasiga ko‘ra, inson ehtiyojlari besh pog‘onali piramida shaklida joylashgan, va pastki pog‘ona qondirilmaguncha, yuqori pog‘ona odamni haqiqiy ma’noda motivatsiya qila olmaydi.",
+        "Qanday ishlaydi? Besh pog‘ona quyidan yuqoriga: 1) Fiziologik (oylik — ovqat, uy-joy uchun yetarli pul) → 2) Xavfsizlik (barqaror ish shartnomasi, kelajakka ishonch) → 3) Ijtimoiy (jamoaga tegishlilik hissi, yaxshi munosabatlar) → 4) Hurmat va e’tirof (Esteem — yutuqlar uchun maqtov, martaba o‘sishi) → 5) O‘z salohiyatini to‘liq ro‘yobga chiqarish (Self-Actualisation — ijodiy erkinlik, eng yuqori maqsadga erishish).",
+        "Hayotiy misol: Agar xodim o‘z oyligidan uyiga yetarli pul olib bora olmasa (1-pog‘ona qondirilmagan), unga \"ijodiy loyihada ishtirok etish imkoniyati\" (5-pog‘ona) haqida gapirish befoyda — u avvalo asosiy ehtiyojini qondirishni xohlaydi. Lekin oylik yetarli bo‘lgan xodim uchun endi faqat yana ko‘proq pul emas, balki e’tirof va o‘sish imkoniyati asosiy motivatsiya manbaiga aylanadi.",
         "Nega muhim? Bir pog‘ona qondirilmaguncha keyingi pog‘ona motivatsiya bermaydi — shuning uchun rahbar avvalo xodimning qaysi pog‘onada turganini tushunishi, keyin unga mos rag‘batni tanlashi kerak."
       ]
     },
     {
       "heading": "Herzberg's Two-Factor Theory — Ikki Omil Nazariyasi",
       "paragraphs": [
-        "Oddiy tilda nima bu? Herzberg nazariyasiga ko‘ra, ishdagi omillar ikki mutlaqo boshqa guruhga bo‘linadi: Hygiene Factors (Gigiena Omillari) — ularning yo‘qligi norozilik keltiradi, lekin mavjudligi uzoq muddatli motivatsiya bermaydi (masalan, oylik, ofis sharoiti, ish xavfsizligi). Motivators (Motivatsiya Omillari) — ularning mavjudligi chinakam, ichki yonishni uyg‘otadi (masalan, e'tirof, mas'uliyat, o‘sish imkoniyati, ishning o‘zidan mazmun topish).",
-        "Qanday ishlaydi? Bu ikki guruh bir-biridan mustaqil ishlaydi: Hygiene Factors’ni yaxshilash (masalan, oylikni oshirish) faqat noroziliqni yo‘qotadi — xodim \"xafa bo‘lmaydi\", lekin bu uni avtomatik ravishda g‘ayrat bilan ishlashga undamaydi. Faqat Motivators orqali (masalan, xodimga yangi mas'uliyatli loyiha berish, uning hissasini ommaviy e'tirof etish) haqiqiy, ichki motivatsiya yaratish mumkin.",
+        "Oddiy tilda nima bu? Herzberg nazariyasiga ko‘ra, ishdagi omillar ikki mutlaqo boshqa guruhga bo‘linadi: Hygiene Factors (Gigiena Omillari) — ularning yo‘qligi norozilik keltiradi, lekin mavjudligi uzoq muddatli motivatsiya bermaydi (masalan, oylik, ofis sharoiti, ish xavfsizligi). Motivators (Motivatsiya Omillari) — ularning mavjudligi chinakam, ichki yonishni uyg‘otadi (masalan, e’tirof, mas’uliyat, o‘sish imkoniyati, ishning o‘zidan mazmun topish).",
+        "Qanday ishlaydi? Bu ikki guruh bir-biridan mustaqil ishlaydi: Hygiene Factors’ni yaxshilash (masalan, oylikni oshirish) faqat noroziliqni yo‘qotadi — xodim \"xafa bo‘lmaydi\", lekin bu uni avtomatik ravishda g‘ayrat bilan ishlashga undamaydi. Faqat Motivators orqali (masalan, xodimga yangi mas’uliyatli loyiha berish, uning hissasini ommaviy e’tirof etish) haqiqiy, ichki motivatsiya yaratish mumkin.",
         "Hayotiy misol: Yuqoridagi dasturchi misoli — oylik oshirilishi (Hygiene Factor) 60 kundan keyin \"odatiy holat\"ga aylandi va motivatsiya so‘ndi. Agar o‘sha kompaniya oylik oshirish o‘rniga unga yangi, qiziqarli loyihaning yetakchisi bo‘lish imkoniyatini (Motivator) bergan bo‘lsa, bu motivatsiya ancha uzoqroq davom etishi mumkin edi.",
-        "Nega muhim? Pul — poydevor, tom emas: adolatli oylik xodimni ishda ushlab turadi (noroziliqni oldini oladi), lekin uni chin dildan yonib ishlashga e'tirof, hurmat va o‘sish undaydi. Faqat Hygiene Factors’ga pul sarflab, Motivators’ni unutgan kompaniya — xodimlarini \"norozi emas, lekin ham g‘ayratsiz\" holatda ushlab turadi."
+        "Nega muhim? Pul — poydevor, tom emas: adolatli oylik xodimni ishda ushlab turadi (noroziliqni oldini oladi), lekin uni chin dildan yonib ishlashga e’tirof, hurmat va o‘sish undaydi. Faqat Hygiene Factors’ga pul sarflab, Motivators’ni unutgan kompaniya — xodimlarini \"norozi emas, lekin ham g‘ayratsiz\" holatda ushlab turadi."
       ]
     },
     {
       "heading": "Financial vs. Non-Financial Incentives — Moliyaviy va Nomoliyaviy Rag‘batlar",
       "paragraphs": [
-        "Oddiy tilda nima bu? Financial Incentives (Moliyaviy Rag‘batlar) — pul orqali berilgan rag‘bat (KPI/Bonus, Komissiya, Profit Sharing). Non-Financial Incentives (Nomoliyaviy Rag‘batlar) — pulsiz, lekin psixologik jihatdan qimmatli rag‘bat (Job Enrichment — ishni boyitish, Empowerment — vakolat berish, ommaviy e'tirof).",
+        "Oddiy tilda nima bu? Financial Incentives (Moliyaviy Rag‘batlar) — pul orqali berilgan rag‘bat (KPI/Bonus, Komissiya, Profit Sharing). Non-Financial Incentives (Nomoliyaviy Rag‘batlar) — pulsiz, lekin psixologik jihatdan qimmatli rag‘bat (Job Enrichment — ishni boyitish, Empowerment — vakolat berish, ommaviy e’tirof).",
         "Qanday ishlaydi? Moliyaviy rag‘bat natijani aniq raqamda o‘lchash mumkin bo‘lgan ishlarda (masalan, sotuv bo‘limida — qancha mahsulot sotilgani) eng yaxshi ishlaydi, chunki \"ko‘proq sotsang, ko‘proq olasan\" tushunarli va to‘g‘ridan-to‘g‘ri bog‘liq. Nomoliyaviy rag‘bat esa ijodiy, IT va boshqaruv lavozimlarida — ayniqsa xodim asosiy moddiy ehtiyojlarini qoplab bo‘lganda (Maslow piramidasining yuqori pog‘onalarida) — ko‘proq samara beradi.",
         "Hayotiy misol: Artel kabi yirik korxona minglab muhandis va ishchini boshqarishda ikkala usulni birgalikda qo‘llaydi: ishlab chiqarish ishchilariga ko‘pincha bajargan ish hajmiga bog‘liq bonus (Financial), muhandislarga esa yangi loyihalarda yetakchilik qilish imkoniyati va kasbiy o‘sish (Non-Financial) taklif qilinadi.",
         "Nega muhim? Shablonli ishdan qoching (Job Enrichment): xodimga faqat buyruqni bajaruvchi robotdek emas, balki fikri qadrlanadigan hamkor sifatida qarang — bu uzoq muddatda yuqori Labour Turnover (xodimlarning ishdan ketish darajasi) muammosining oldini oladi."
@@ -45,7 +45,7 @@
         "Oddiy tilda nima bu? Rahbarlik uslubi — menejerning qarorlarni qanday qabul qilishi va jamoani qanday boshqarishi. Uch asosiy uslub mavjud: Autocratic (Avtokratik) — rahbar hamma qarorni yolg‘iz o‘zi qabul qiladi. Democratic (Demokratik) — rahbar qaror qabul qilishdan oldin jamoa fikrini tinglaydi. Laissez-Faire (Erkin) — rahbar maqsadni aytadi va jamoaga to‘liq erkinlik beradi.",
         "Qanday ishlaydi? Har bir uslub o‘ziga xos vaziyatda samarali: Autocratic — favqulodda vaziyatlarda yoki yangi, tajribasiz ishchilar bilan foydali (tez va aniq ko‘rsatma kerak). Democratic — IT va ijodiy jamoalarda eng yuqori motivatsiya beradi (xodimlar o‘z fikri hisobga olinganini his qiladi). Laissez-Faire — faqat o‘ta tajribali va o‘zini-o‘zi boshqara oladigan mutaxassislar bilan ishlaydi (ortiqcha nazorat ularni cheklab qo‘yishi mumkin).",
         "Hayotiy misol: Masalan, tasavvur qiling, yong‘in yoki boshqa favqulodda holatda kompaniya rahbari Autocratic uslubda tezda qaror qabul qiladi — bahslashishga vaqt yo‘q. Yangi mahsulot dizaynini ishlab chiqishda esa Democratic uslub — jamoaning turli g‘oyalarini yig‘ib, eng yaxshisini tanlash — ko‘proq innovatsion natija beradi.",
-        "Nega muhim? Vaziyatga qarab rahbarlik qiling: inqiroz paytida qat'iy (Autocratic), yangi mahsulot yaratayotganda esa maslahatlashuvchi (Democratic) rahbar bo‘ling — bitta uslubga qattiq yopishib olish, noto‘g‘ri vaziyatda ishlatilsa, jamoani yo sekinlashtiradi, yo demotivatsiya qiladi."
+        "Nega muhim? Vaziyatga qarab rahbarlik qiling: inqiroz paytida qat’iy (Autocratic), yangi mahsulot yaratayotganda esa maslahatlashuvchi (Democratic) rahbar bo‘ling — bitta uslubga qattiq yopishib olish, noto‘g‘ri vaziyatda ishlatilsa, jamoani yo sekinlashtiradi, yo demotivatsiya qiladi."
       ]
     },
     {
@@ -60,21 +60,21 @@
         "headers": ["Toifa", "Usullar", "Qachon Eng Yaxshi Ishlaydi?"],
         "rows": [
           ["Moliyaviy rag‘bat", "KPI / Bonus, Komissiya, Profit Sharing.", "Sotuv bo‘limi va natijani aniq raqamda o‘lchash mumkin bo‘lgan ishlarda."],
-          ["Nomoliyaviy rag‘bat", "Job Enrichment, Empowerment, Ommaviy e'tirof.", "Ijodiy, IT va boshqaruv lavozimlarida — ayniqsa xodim asosiy moddiy ehtiyojlarini qoplab bo‘lganda (Maslow piramidasi)."]
+          ["Nomoliyaviy rag‘bat", "Job Enrichment, Empowerment, Ommaviy e’tirof.", "Ijodiy, IT va boshqaruv lavozimlarida — ayniqsa xodim asosiy moddiy ehtiyojlarini qoplab bo‘lganda (Maslow piramidasi)."]
         ]
       }
     }
   ],
   "sandbox": { "type": "motivation-diagnosis" },
   "takeaways": [
-    "Pul — poydevor, tom emas (Herzberg): adolatli oylik xodimni ishda ushlab turadi, lekin uni chin dildan yonib ishlashga e'tirof, hurmat va o‘sish undaydi.",
+    "Pul — poydevor, tom emas (Herzberg): adolatli oylik xodimni ishda ushlab turadi, lekin uni chin dildan yonib ishlashga e’tirof, hurmat va o‘sish undaydi.",
     "Shablonli ishdan qoching (Job Enrichment): xodimga faqat buyruqni bajaruvchi robotdek emas, balki fikri qadrlanadigan hamkor sifatida qarang.",
-    "Vaziyatga qarab rahbarlik qiling: inqiroz paytida qat'iy (Autocratic), yangi mahsulot yaratayotganda esa maslahatlashuvchi (Democratic) rahbar bo‘ling."
+    "Vaziyatga qarab rahbarlik qiling: inqiroz paytida qat’iy (Autocratic), yangi mahsulot yaratayotganda esa maslahatlashuvchi (Democratic) rahbar bo‘ling."
   ],
   "proBox": {
     "heading": "Xalqaro Imtihon Terminologiyasi (Cambridge 9609 Topics 2.3-2.4 & IB 2.3-2.4)",
     "bullets": [
-      { "term": "Maslow's Hierarchy of Needs", "body": "Inson ehtiyojlari 5 pog‘onada rivojlanadi: 1) Fiziologik (oylik) → 2) Xavfsizlik (barqaror shartnoma) → 3) Ijtimoiy (jamoa) → 4) Hurmat va e'tirof (Esteem) → 5) O‘z salohiyatini to‘liq ro‘yobga chiqarish (Self-Actualisation). Bir pog‘ona qondirilmaguncha keyingi pog‘ona motivatsiya bermaydi." },
+      { "term": "Maslow's Hierarchy of Needs", "body": "Inson ehtiyojlari 5 pog‘onada rivojlanadi: 1) Fiziologik (oylik) → 2) Xavfsizlik (barqaror shartnoma) → 3) Ijtimoiy (jamoa) → 4) Hurmat va e’tirof (Esteem) → 5) O‘z salohiyatini to‘liq ro‘yobga chiqarish (Self-Actualisation). Bir pog‘ona qondirilmaguncha keyingi pog‘ona motivatsiya bermaydi." },
       { "term": "Labour Turnover", "body": "Bir yil ichida kompaniyani tark etgan xodimlar ulushi (Number of Staff Leaving / Total Number of Staff × 100). Yuqori qo‘nimsizlik yangi xodimlarni o‘qitish xarajatlarini oshiradi." }
     ]
   }

@@ -15,8 +15,8 @@
     {
       "heading": "Profit (Foyda) — Hisob-kitob Daftaridagi Raqam",
       "paragraphs": [
-        "Oddiy tilda nima bu? Profit — bu ma'lum bir davr (oy, chorak, yil) uchun jami Revenue (tushum) dan jami xarajatlarni ayirib hisoblangan buxgalteriya ko‘rsatkichi. Bu — qog‘ozdagi, hisob-kitob daftaridagi raqam.",
-        "Qanday ishlaydi? Profit hisoblanganda, savdo naqd yoki nasiya (kreditga) qilinganidan qat'i nazar, u \"sotilgan\" deb hisobga olinadi. Ya'ni mijoz hali pul to‘lamagan bo‘lsa ham, shartnoma imzolangan va mahsulot yetkazilgan kuniyoq bu Revenue sifatida yozib qo‘yiladi.",
+        "Oddiy tilda nima bu? Profit — bu ma’lum bir davr (oy, chorak, yil) uchun jami Revenue (tushum) dan jami xarajatlarni ayirib hisoblangan buxgalteriya ko‘rsatkichi. Bu — qog‘ozdagi, hisob-kitob daftaridagi raqam.",
+        "Qanday ishlaydi? Profit hisoblanganda, savdo naqd yoki nasiya (kreditga) qilinganidan qat’i nazar, u \"sotilgan\" deb hisobga olinadi. Ya’ni mijoz hali pul to‘lamagan bo‘lsa ham, shartnoma imzolangan va mahsulot yetkazilgan kuniyoq bu Revenue sifatida yozib qo‘yiladi.",
         "Hayotiy misol (UZS raqamlari bilan): Kafe birinchi oyda 100 million so‘mlik buyurtma qabul qildi (shundan 50 million so‘mi korporativ mijozlardan, 45 kunlik nasiyaga), xarajatlar 70 million so‘m bo‘ldi. Hisob-kitobda: Profit = 100 000 000 − 70 000 000 = 30 000 000 so‘m.",
         "Nega muhim? Eng ko‘p adashiladigan joy — \"30 million so‘m foyda qildim, demak kassamda shuncha pul bor\" deb o‘ylash. Aslida bu 30 million so‘mning 15 millioni hali mijoz hisobida, bank hisobingizda emas — chunki korporativ mijozlarning yarim puli hali kelmagan."
       ]
@@ -24,8 +24,8 @@
     {
       "heading": "Cash Flow (Pul Oqimi) — Kassadagi Real Pul",
       "paragraphs": [
-        "Oddiy tilda nima bu? Cash Flow — bu ma'lum davrda bank hisobingizga yoki kassangizga real kirib kelgan va undan real chiqib ketgan naqd pul harakati. Bu — hisobot emas, bu — bugun kassangizdagi haqiqiy raqam.",
-        "Qanday ishlaydi / Formula: Net Cash Flow (Sof Pul Oqimi) = Cash Inflows (Kassaga kirgan real pul) − Cash Outflows (Kassadan chiqqan real pul). E'tibor bering: bu yerda \"nasiyaga sotilgan, lekin hali to‘lanmagan\" summalar kiritilmaydi — faqat real harakat qilgan pul hisoblanadi.",
+        "Oddiy tilda nima bu? Cash Flow — bu ma’lum davrda bank hisobingizga yoki kassangizga real kirib kelgan va undan real chiqib ketgan naqd pul harakati. Bu — hisobot emas, bu — bugun kassangizdagi haqiqiy raqam.",
+        "Qanday ishlaydi / Formula: Net Cash Flow (Sof Pul Oqimi) = Cash Inflows (Kassaga kirgan real pul) − Cash Outflows (Kassadan chiqqan real pul). E’tibor bering: bu yerda \"nasiyaga sotilgan, lekin hali to‘lanmagan\" summalar kiritilmaydi — faqat real harakat qilgan pul hisoblanadi.",
         "Hayotiy misol (UZS raqamlari bilan): Xuddi shu kafe oyida real ravishda kassaga 50 million so‘m kirdi (naqd mijozlardan), chiqim esa 70 million so‘m bo‘ldi (xomashyo, ijara, oylik — barchasi bugun naqd to‘langan). Net Cash Flow = 50 000 000 − 70 000 000 = −20 000 000 so‘m. Demak, qog‘ozda 30 million so‘m foyda bo‘lsa-da, kassada aslida 20 million so‘m kamomad bor!",
         "Nega muhim? Oylik maosh, ijara va yetkazib beruvchilarga faqat real naqd pul bilan to‘lanadi — \"kelajakda keladigan foyda\" bilan emas. Shuning uchun Cash Flow — kompaniyaning bugun omon qolish-qolmasligini ko‘rsatadigan eng muhim ko‘rsatkich."
       ]
@@ -33,10 +33,10 @@
     {
       "heading": "Working Capital Cycle (Aylanma Mablag‘ Sikli)",
       "paragraphs": [
-        "Oddiy tilda nima bu? Biznesda pul doim bir doira ichida aylanadi: Naqd pul → Xomashyo/Tovar sotib olinadi → Mijozga (ko‘pincha nasiyaga) sotiladi → Qaytib naqd pul sifatida keladi. Bu doiraning nomi — Working Capital Cycle, ya'ni pulning biznes ichida \"bir marta aylanib chiqish vaqti\".",
+        "Oddiy tilda nima bu? Biznesda pul doim bir doira ichida aylanadi: Naqd pul → Xomashyo/Tovar sotib olinadi → Mijozga (ko‘pincha nasiyaga) sotiladi → Qaytib naqd pul sifatida keladi. Bu doiraning nomi — Working Capital Cycle, ya’ni pulning biznes ichida \"bir marta aylanib chiqish vaqti\".",
         "Qanday ishlaydi? Agar bu doira juda sekin aylansa (mijozlar kech to‘laydi, tovar omborda uzoq yotadi), biznes bo‘g‘ilib qoladi — chunki yangi xomashyo sotib olish uchun pul hali \"aylanishda\" bo‘ladi. Siklni tezlashtirishning uchta asosiy richagi bor: mijozlardan tezroq pul yig‘ish (Debtor Days’ni kamaytirish), tovarni omborda kamroq ushlab turish (Inventory Days’ni kamaytirish) va yetkazib beruvchilarga to‘lovni (qonuniy ravishda) biroz kechiktirish (Creditor Days’ni oshirish).",
-        "Hayotiy misol: Korzinka sikli juda qisqa — xaridordan pul darhol keladi (Debtor Days ≈ 0), tovar tez sotiladi, yetkazib beruvchiga esa 30–60 kundan keyin to‘lanadi (Creditor Days katta). Natijada Korzinka’ning sikli deyarli \"manfiy\" — ya'ni u pulni sarflashdan oldin undan foydalanib ulguradi. Bizning kafening sikli esa teskari: xomashyoga bugun naqd to‘laydi, korporativ mijozdan pulni 45 kundan keyin oladi.",
-        "Nega muhim? Eng ko‘p adashiladigan joy — bu siklni e'tiborsiz qoldirish. Ikkita bir xil foydali kompaniyadan biri sikli qisqa bo‘lgani uchun gullab-yashnashi, ikkinchisi esa sikli uzun bo‘lgani uchun bankrot bo‘lishi mumkin."
+        "Hayotiy misol: Korzinka sikli juda qisqa — xaridordan pul darhol keladi (Debtor Days ≈ 0), tovar tez sotiladi, yetkazib beruvchiga esa 30–60 kundan keyin to‘lanadi (Creditor Days katta). Natijada Korzinka’ning sikli deyarli \"manfiy\" — ya’ni u pulni sarflashdan oldin undan foydalanib ulguradi. Bizning kafening sikli esa teskari: xomashyoga bugun naqd to‘laydi, korporativ mijozdan pulni 45 kundan keyin oladi.",
+        "Nega muhim? Eng ko‘p adashiladigan joy — bu siklni e’tiborsiz qoldirish. Ikkita bir xil foydali kompaniyadan biri sikli qisqa bo‘lgani uchun gullab-yashnashi, ikkinchisi esa sikli uzun bo‘lgani uchun bankrot bo‘lishi mumkin."
       ]
     },
     {
@@ -44,7 +44,7 @@
       "paragraphs": [
         "Oddiy tilda nima bu? Overtrading — bu kompaniya o‘z moliyaviy imkoniyatidan tezroq o‘sishga urinishi natijasida yuzaga keladigan kassa muammosi. Bu — \"yomon biznes\" emas, aksincha, ko‘pincha juda \"yaxshi\" ko‘rinadigan, buyurtmalar yomg‘irdek yog‘ilayotgan davrda sodir bo‘ladi.",
         "Qanday ishlaydi? Buyurtmalar keskin ko‘paysa, kompaniya ko‘proq xomashyo sotib olishga majbur bo‘ladi — bu pulni bugun, naqd talab qiladi. Ammo yangi mijozlardan pul (ayniqsa nasiyaga sotilgan bo‘lsa) faqat keyinroq qaytadi. Shu \"oraliq\" davrda kompaniya xomashyoga ko‘proq pul tikkan, lekin hali hech narsa qaytmagan holatda qoladi.",
-        "Hayotiy misol (UZS raqamlari bilan): Masalan, tasavvur qiling, bizning kafega birdan 5 ta yangi korporativ mijoz murojaat qildi, buyurtmalar hajmi 2 barobar oshdi. Xursandchilikdan kafe egasi darhol qo‘shimcha xomashyoga 60 million so‘m sarfladi — ammo yangi mijozlarning puli 45 kundan keyin, ya'ni keyingi oyda keladi. Shu bir oy ichida kafe kassasi butunlay quriydi.",
+        "Hayotiy misol (UZS raqamlari bilan): Masalan, tasavvur qiling, bizning kafega birdan 5 ta yangi korporativ mijoz murojaat qildi, buyurtmalar hajmi 2 barobar oshdi. Xursandchilikdan kafe egasi darhol qo‘shimcha xomashyoga 60 million so‘m sarfladi — ammo yangi mijozlarning puli 45 kundan keyin, ya’ni keyingi oyda keladi. Shu bir oy ichida kafe kassasi butunlay quriydi.",
         "Nega muhim? Bu — o‘sishdan qo‘rqish kerak degani emas, balki o‘sishni moliyalashtirish rejasi bilan birga rejalashtirish kerak degani. Tez o‘sayotgan kompaniya ko‘pincha bank krediti yoki qisqa muddatli overdraft orqali shu \"oraliq\" davrni yopib turishi kerak bo‘ladi."
       ]
     },
@@ -59,7 +59,7 @@
       "table": {
         "headers": ["Atama", "Nimani Ko‘rsatadi?", "Qachon Hisoblanadi?"],
         "rows": [
-          ["Profit (Foyda)", "Hisob-kitob daftaridagi Revenue − Xarajatlar farqi", "Savdo amalga oshirilganda (naqd yoki nasiya bo‘lishidan qat'i nazar)"],
+          ["Profit (Foyda)", "Hisob-kitob daftaridagi Revenue − Xarajatlar farqi", "Savdo amalga oshirilganda (naqd yoki nasiya bo‘lishidan qat’i nazar)"],
           ["Cash Flow (Pul Oqimi)", "Kassadagi real naqd pul harakati", "Pul haqiqatda hisobga kirganda yoki undan chiqqanda"],
           ["Working Capital Cycle", "Pulning biznes ichida bir marta \"aylanib chiqish\" vaqti", "Xomashyo xaridi → sotuv → pul qaytishi davomida"]
         ]
@@ -87,7 +87,7 @@
     "heading": "Xalqaro imtihon terminologiyasi (Cambridge 9609 AS Topic 5 & IB Business Management 3.7)",
     "bullets": [
       { "term": "Working Capital = Current Assets − Current Liabilities", "body": "Kundalik xarajatlarni qoplash uchun zarur bo‘lgan mablag‘ (Aylanma kapital)." },
-      { "term": "Net Cash Flow (Sof pul oqimi)", "body": "Ma'lum bir davrda kassaga kirgan jami pul (Cash Inflows) va chiqib ketgan jami pul (Cash Outflows) o‘rtasidagi farq." },
+      { "term": "Net Cash Flow (Sof pul oqimi)", "body": "Ma’lum bir davrda kassaga kirgan jami pul (Cash Inflows) va chiqib ketgan jami pul (Cash Outflows) o‘rtasidagi farq." },
       { "term": "Imtihon tuzog‘i", "body": "Cash Flow Forecast (pul oqimi prognozi) da amortizatsiya (Depreciation) kiritilmaydi, chunki unda real naqd pul harakati bo‘lmaydi." }
     ]
   }

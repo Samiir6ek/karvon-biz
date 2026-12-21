@@ -2,7 +2,7 @@
   "lessonId": "5.2",
   "hook": [
     "O‘zbekistonda bitta kafe zo‘r ishlab ketsa, 3 oydan keyin o‘sha ko‘chada xuddi shunaqa 5 ta kafe ochiladi. Yangi o‘quv markazi ochilsa, ertasi kuni yonida nusxasi paydo bo‘ladi. Nega? Chunki bu bizneslarda himoya devori (Competitive Moat) yo‘q!",
-    "Uorren Baffet biznesni o‘rta asr qal'asiga o‘xshatadi: qal'a qanchalik boy bo‘lsa, unga hujum qiluvchilar shunchalik ko‘p bo‘ladi. Qal'ani saqlab qolish uchun uning atrofida timsohlar suzib yuradigan chuqur suvli xandaq (Moat) bo‘lishi kerak."
+    "Uorren Baffet biznesni o‘rta asr qal’asiga o‘xshatadi: qal’a qanchalik boy bo‘lsa, unga hujum qiluvchilar shunchalik ko‘p bo‘ladi. Qal’ani saqlab qolish uchun uning atrofida timsohlar suzib yuradigan chuqur suvli xandaq (Moat) bo‘lishi kerak."
   ],
   "sections": [
     {
@@ -15,9 +15,9 @@
     {
       "heading": "Switching Costs — O‘tish Xarajati",
       "paragraphs": [
-        "Oddiy tilda nima bu? Switching Costs — mijoz bir kompaniyadan raqobatchisiga o‘tganda yo‘qotadigan vaqt, ma'lumot yoki pul. Bu xarajat qancha yuqori bo‘lsa, mijoz shuncha ko‘p \"yopishib\" qoladi, hatto raqobatchi arzonroq yoki yaxshiroq bo‘lsa ham.",
+        "Oddiy tilda nima bu? Switching Costs — mijoz bir kompaniyadan raqobatchisiga o‘tganda yo‘qotadigan vaqt, ma’lumot yoki pul. Bu xarajat qancha yuqori bo‘lsa, mijoz shuncha ko‘p \"yopishib\" qoladi, hatto raqobatchi arzonroq yoki yaxshiroq bo‘lsa ham.",
         "Qanday ishlaydi? Kompaniya mijozni atayin \"ushlab qolish\" uchun emas, balki o‘z mahsulotlari va xizmatlarini bir-biriga chambarchas bog‘lab (ekotizim yaratib) ishlaydi — natijada mijoz uchun faqat bitta xizmatdan voz kechish butun tizimdan voz kechish bilan barobar bo‘lib qoladi.",
-        "Hayotiy misol: Apple ekotizimi — iPhone, AirPods va MacBook bir-biri bilan juda qulay ishlaydi (masalan, bitta tugma bosib fayllarni uzatish). Agar foydalanuvchi Android’ga o‘tsa, bu qulayliklarning ko‘pini yo‘qotadi — bu psixologik va amaliy Switching Cost. Xuddi shunday, 1C kabi buxgalteriya dasturidan boshqa dasturga o‘tish — barcha moliyaviy ma'lumotlarni qayta kiritish va xodimlarni qayta o‘qitishni talab qiladi.",
+        "Hayotiy misol: Apple ekotizimi — iPhone, AirPods va MacBook bir-biri bilan juda qulay ishlaydi (masalan, bitta tugma bosib fayllarni uzatish). Agar foydalanuvchi Android’ga o‘tsa, bu qulayliklarning ko‘pini yo‘qotadi — bu psixologik va amaliy Switching Cost. Xuddi shunday, 1C kabi buxgalteriya dasturidan boshqa dasturga o‘tish — barcha moliyaviy ma’lumotlarni qayta kiritish va xodimlarni qayta o‘qitishni talab qiladi.",
         "Nega muhim? Mijozni qulaylik bilan bog‘lang: mijozga shunchalik qulay xizmat va tarix yaratingki, boshqa joyga o‘tish unga og‘irlik qilsin — bu raqobatchining eng arzon narx taklifini ham samarasiz qilib qo‘yadi."
       ]
     },
@@ -51,7 +51,7 @@
     {
       "heading": "Real Kompaniya Tahlili: Bir Nechta Moat’ning Birgalikda Ishlashi",
       "paragraphs": [
-        "Eng kuchli kompaniyalar ko‘pincha bitta emas, bir nechta Moat’ni birgalikda quradi. Masalan, tasavvur qiling, Uzum ekotizimi faqat Network Effects’ga (marketpleys) tayanmasdan, balki Switching Costs ham yaratadi: agar foydalanuvchi Uzum’da bank hisobi, nasiya tarixi va xarid tarixiga ega bo‘lsa, boshqa platformaga o‘tish unga noqulay bo‘lib qoladi — chunki u butun moliyaviy va xarid tarixini qaytadan boshlashi kerak bo‘ladi. Bu ikki Moat’ning birgalikda ishlashi — faqat bitta Moat’ga ega raqobatchidan ancha kuchliroq himoyani ta'minlaydi."
+        "Eng kuchli kompaniyalar ko‘pincha bitta emas, bir nechta Moat’ni birgalikda quradi. Masalan, tasavvur qiling, Uzum ekotizimi faqat Network Effects’ga (marketpleys) tayanmasdan, balki Switching Costs ham yaratadi: agar foydalanuvchi Uzum’da bank hisobi, nasiya tarixi va xarid tarixiga ega bo‘lsa, boshqa platformaga o‘tish unga noqulay bo‘lib qoladi — chunki u butun moliyaviy va xarid tarixini qaytadan boshlashi kerak bo‘ladi. Bu ikki Moat’ning birgalikda ishlashi — faqat bitta Moat’ga ega raqobatchidan ancha kuchliroq himoyani ta’minlaydi."
       ]
     },
     {
@@ -59,7 +59,7 @@
       "table": {
         "headers": ["Ustunlik (Power)", "Real Hayotdagi Mexanizmi", "O‘zbekiston va Jahon Misoli"],
         "rows": [
-          ["O‘tish xarajati (Switching Costs)", "Mijoz boshqa kompaniyaga o‘tishi uchun vaqt, ma'lumot yoki pul yo‘qotadi.", "Apple ekotizimi (iPhone + AirPods + MacBook — Androidga o‘tish noqulay) yoki 1C buxgalteriya dasturi."],
+          ["O‘tish xarajati (Switching Costs)", "Mijoz boshqa kompaniyaga o‘tishi uchun vaqt, ma’lumot yoki pul yo‘qotadi.", "Apple ekotizimi (iPhone + AirPods + MacBook — Androidga o‘tish noqulay) yoki 1C buxgalteriya dasturi."],
           ["Qarshi pozitsiya (Counter-Positioning)", "Yangi kompaniya shunday model tanlaydiki, eski gigant undan nusxa ko‘chirsa o‘z foydasini o‘ldiradi.", "Netflix (obuna) vs. Blockbuster (kechikkan kassetalar jarimasidan milliardlab pul topardi — jarimani bekor qila olmadi)."],
           ["Miqyos tejamkorligi (Economies of Scale)", "Ishlab chiqarish hajmi oshgani sari bitta mahsulotning tannarxi pasayadi.", "Artel yiliga millionlab texnika chiqargani uchun butlovchi qismlarni kichik sexlardan 30% arzon sotib oladi."],
           ["Tarmoq effekti (Network Effects)", "Har bir yangi sotuvchi va xaridor platformani barcha uchun foydaliroq qiladi.", "Uzum Market — eng ko‘p xaridor shu yerda bo‘lgani uchun barcha sotuvchilar shu yerga keladi."]

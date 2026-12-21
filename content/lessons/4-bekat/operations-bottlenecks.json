@@ -9,7 +9,7 @@
       "heading": "Muammo va Kontekst",
       "paragraphs": [
         "Har bir ishlab chiqarish jarayoni — bu bir-biriga bog‘langan bosqichlar zanjiri: xomashyo kelishi, tayyorlash, pishirish, qadoqlash, mijozga yetkazish. Ko‘pchilik tadbirkor \"nega ko‘proq pul ishlay olmayapman\" deb o‘ylab, eng ko‘rinadigan bosqichni (masalan, oshxonani) yaxshilashga pul sarflaydi, holbuki haqiqiy muammo butunlay boshqa, ko‘rinmasroq bosqichda (masalan, kassada) bo‘lishi mumkin.",
-        "Operatsion menejmentda (Wharton Operations va Cambridge 9609) butun tizimning tezligini cheklab turgan eng sekin bo‘g‘in \"Tor joy\" (Bottleneck) deyiladi. Zanjirning mustahkamligi uning eng kuchsiz halqasi bilan o‘lchanadi. Bugun biz ishlab chiqarish usullarini, Bottleneck’ni topish va yo‘qotishni, hamda murakkab loyihalarni tezlashtirish san'atini o‘rganamiz."
+        "Operatsion menejmentda (Wharton Operations va Cambridge 9609) butun tizimning tezligini cheklab turgan eng sekin bo‘g‘in \"Tor joy\" (Bottleneck) deyiladi. Zanjirning mustahkamligi uning eng kuchsiz halqasi bilan o‘lchanadi. Bugun biz ishlab chiqarish usullarini, Bottleneck’ni topish va yo‘qotishni, hamda murakkab loyihalarni tezlashtirish san’atini o‘rganamiz."
       ]
     },
     {
@@ -44,8 +44,8 @@
       "paragraphs": [
         "Oddiy tilda nima bu? Critical Path Analysis — murakkab loyihani (masalan, yangi filial ochish yoki yangi mahsulot ishlab chiqarish) eng qisqa muddatda tugatish uchun vazifalar ketma-ketligini rejalashtirish usuli.",
         "Qanday ishlaydi? Loyihadagi barcha vazifalar ikki toifaga bo‘linadi: Critical Path (Kritik yo‘l) dagi vazifalar — ular ketma-ket, bir-biriga bog‘liq bo‘lib, ulardan birortasi 1 kunga kechiksa, butun loyiha 1 kunga kechikadi (Zero Float — \"bo‘sh vaqt\" yo‘q). Boshqa vazifalar esa bir-biriga bog‘liq bo‘lmagani uchun parallel (bir vaqtda) bajarilishi mumkin.",
-        "Hayotiy misol: Masalan, tasavvur qiling, yangi filial ochish uchun \"ta'mirlash ishlari\" va \"uskunalarni sotib olish\" ketma-ket emas, balki bir vaqtning o‘zida (parallel) bajarilishi mumkin — bu loyihani ancha tezlashtiradi. Lekin \"ijara shartnomasini imzolash\" dan keyin \"ta'mirlashni boshlash\" kelishi shart — bu ikkisi Critical Path’ning bir qismi.",
-        "Nega muhim? Vazifalarni parallel bajarish: loyihani tezlashtirish uchun bir-biriga bog‘liq bo‘lmagan ishlarni navbatma-navbat emas, bir vaqtning o‘zida bajarish kerak. Critical Path’dagi vazifalarga esa alohida e'tibor va qo‘shimcha resurs ajratish — loyihani muddatidan oldin tugatishning asosiy kaliti."
+        "Hayotiy misol: Masalan, tasavvur qiling, yangi filial ochish uchun \"ta’mirlash ishlari\" va \"uskunalarni sotib olish\" ketma-ket emas, balki bir vaqtning o‘zida (parallel) bajarilishi mumkin — bu loyihani ancha tezlashtiradi. Lekin \"ijara shartnomasini imzolash\" dan keyin \"ta’mirlashni boshlash\" kelishi shart — bu ikkisi Critical Path’ning bir qismi.",
+        "Nega muhim? Vazifalarni parallel bajarish: loyihani tezlashtirish uchun bir-biriga bog‘liq bo‘lmagan ishlarni navbatma-navbat emas, bir vaqtning o‘zida bajarish kerak. Critical Path’dagi vazifalarga esa alohida e’tibor va qo‘shimcha resurs ajratish — loyihani muddatidan oldin tugatishning asosiy kaliti."
       ]
     },
     {
