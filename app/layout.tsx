@@ -7,6 +7,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { UzbekIkatMedallions } from "@/components/UzbekPatterns";
 import { Analytics } from "@/components/analytics/Analytics";
+import { LanguageProvider } from "@/lib/i18n";
 
 const jakarta = Plus_Jakarta_Sans({
   variable: "--font-jakarta",
@@ -88,15 +89,17 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        <div className="relative min-h-screen w-full overflow-x-clip bg-[#FAF6F0]">
-          <UzbekIkatMedallions side="left" className="z-0 opacity-75" />
-          <UzbekIkatMedallions side="right" className="z-0 opacity-75" />
-          <div className="relative z-10 flex min-h-screen flex-col">
-            <Navbar />
-            <main className="relative z-10 flex-1">{children}</main>
-            <Footer />
+        <LanguageProvider>
+          <div className="relative min-h-screen w-full overflow-x-clip bg-[#FAF6F0]">
+            <UzbekIkatMedallions side="left" className="z-0 opacity-75" />
+            <UzbekIkatMedallions side="right" className="z-0 opacity-75" />
+            <div className="relative z-10 flex min-h-screen flex-col">
+              <Navbar />
+              <main className="relative z-10 flex-1">{children}</main>
+              <Footer />
+            </div>
           </div>
-        </div>
+        </LanguageProvider>
         <Analytics />
         <VercelAnalytics />
         <Script

@@ -5,10 +5,19 @@ export type QuizQuestion = {
   explanation: string;
 };
 
+export type QuizTranslation = {
+  title: string;
+  questions: { prompt: string; options: string[]; explanation: string }[];
+};
+
 export type Quiz = {
   trackId: number;
   title: string;
   questions: QuizQuestion[];
+  translations?: {
+    ru?: QuizTranslation;
+    en?: QuizTranslation;
+  };
 };
 
 export const quizzes: Quiz[] = [
@@ -65,6 +74,103 @@ export const quizzes: Quiz[] = [
           "M — Measurable: maqsad aniq raqam yoki foiz bilan o‘lchanishi kerak (masalan, \"6 oyda 20% ko‘proq savdo\").",
       },
     ],
+    translations: {
+      ru: {
+        title: "Тест по 1-Бекату — Бизнес и его среда",
+        questions: [
+          {
+            prompt:
+              "Кондитерская использовала сырьё (муку, яйца, сахар) на 8 000 сум и продала торт за 30 000 сум. Аренда магазина и зарплата рабочего составляют 7 000 сум на каждый торт. Чему равна добавленная стоимость (Added Value)?",
+            options: ["22 000 сум", "15 000 сум", "30 000 сум", "8 000 сум"],
+            explanation:
+              "Added Value = Цена продажи – Стоимость сырья = 30 000 – 8 000 = 22 000 сум. Аренда и зарплата (7 000 сум) не вычитаются по этой формуле — поэтому Added Value ≠ Чистая прибыль!",
+          },
+          {
+            prompt: "На какой денежный двигатель на самом деле опираются Yandex Go и Uzum Market?",
+            options: [
+              "Модель подписки (Subscription)",
+              "Себестоимость + наценка (Cost-Plus)",
+              "Посредническая платформа (Marketplace) и сетевой эффект",
+              "Индивидуальная услуга (Job Production)",
+            ],
+            explanation:
+              "Обе компании — это платформа, соединяющая покупателя и продавца/водителя: чем больше пользователей, тем выше качество сервиса (Network Effects).",
+          },
+          {
+            prompt:
+              "Согласно правилу проверки клиента реальностью (Mom Test), что нужно спрашивать у клиента?",
+            options: [
+              "Купит ли он этот продукт в будущем",
+              "Понравилась ли ему идея продукта",
+              "Как он решал эту проблему в прошлом и сколько денег на это тратил",
+              "Сколько, по его мнению, должен стоить продукт",
+            ],
+            explanation:
+              "Mom Test — нужно спрашивать не про будущие обещания, а про реальное прошлое поведение и траты клиента, потому что слова могут обманывать.",
+          },
+          {
+            prompt:
+              "Какая правовая форма является отдельным от владельца юридическим лицом и защищает личное имущество от долгов?",
+            options: ["ИП", "ООО — ограниченная ответственность", "Простое товарищество", "Некоммерческая организация"],
+            explanation:
+              "ООО (Limited Liability) — даже если компания в долгах, личный дом или машина владельца не изымаются, под риском только капитал, вложенный в компанию.",
+          },
+          {
+            prompt: "Что означает буква «М» в SMART-целях?",
+            options: ["Мотивационная", "Материальная", "Measurable — измеримая в цифрах", "Многозначная"],
+            explanation:
+              "M — Measurable: цель должна измеряться конкретной цифрой или процентом (например, «рост продаж на 20% за 6 месяцев»).",
+          },
+        ],
+      },
+      en: {
+        title: "Bekat 1 Quiz — Business and its Environment",
+        questions: [
+          {
+            prompt:
+              "A bakery used 8,000 UZS worth of raw materials (flour, eggs, sugar) and sold the cake for 30,000 UZS. Rent and wages come to 7,000 UZS per cake. What is the Added Value?",
+            options: ["22,000 UZS", "15,000 UZS", "30,000 UZS", "8,000 UZS"],
+            explanation:
+              "Added Value = Selling price – Cost of raw materials = 30,000 – 8,000 = 22,000 UZS. Rent and wages (7,000 UZS) are not subtracted in this formula — which is why Added Value ≠ Net Profit!",
+          },
+          {
+            prompt: "What revenue engine do Yandex Go and Uzum Market actually rely on?",
+            options: [
+              "Subscription model",
+              "Cost-Plus pricing",
+              "Marketplace platform and network effects",
+              "One-off job production",
+            ],
+            explanation:
+              "Both are platforms connecting a buyer with a seller/driver — the more users join, the better the service gets (Network Effects).",
+          },
+          {
+            prompt: "According to the Mom Test, what should you ask a customer?",
+            options: [
+              "Whether they would buy this product in the future",
+              "Whether they liked the product idea",
+              "How they solved this problem in the past and how much they spent",
+              "What price they think is fair",
+            ],
+            explanation:
+              "The Mom Test is about the customer's real past behavior and spending, not future promises — because words can be misleading.",
+          },
+          {
+            prompt:
+              "Which legal structure is a separate legal entity from its owner and protects personal assets from business debt?",
+            options: ["Sole proprietorship", "LLC — Limited Liability", "General partnership", "Non-profit organization"],
+            explanation:
+              "An LLC (Limited Liability) means that even if the company is in debt, the owner's personal house or car can't be seized — only the capital invested in the company is at risk.",
+          },
+          {
+            prompt: "What does the \"M\" in SMART objectives stand for?",
+            options: ["Motivational", "Monetary", "Measurable", "Meaningful"],
+            explanation:
+              "M — Measurable: the objective must be measurable with a specific number or percentage (e.g. \"20% more sales in 6 months\").",
+          },
+        ],
+      },
+    },
   },
   {
     trackId: 2,

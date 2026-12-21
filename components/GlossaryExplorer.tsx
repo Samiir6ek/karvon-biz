@@ -1,9 +1,10 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { Search } from "lucide-react";
 import glossary from "@/data/glossary.json";
 import { track } from "@/lib/analytics/track";
+import { useLanguage } from "@/lib/i18n";
 
 type Entry = {
   id: string;
@@ -15,7 +16,8 @@ type Entry = {
   lessonIds: string[];
 };
 
-export function GlossaryExplorer() {
+export function GlossaryExplorer({ headerDivider }: { headerDivider?: ReactNode }) {
+  const { t } = useLanguage();
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState<string>("Barchasi");
   const entries = glossary as Entry[];
@@ -64,6 +66,14 @@ export function GlossaryExplorer() {
 
   return (
     <div>
+      <div className="mb-8 text-center">
+        <h1 className="font-heading text-3xl font-extrabold text-(--color-slate)">
+          {t.glossary.heading}
+        </h1>
+        <p className="mx-auto mt-2 max-w-md text-(--color-slate)/60">{t.glossary.description}</p>
+      </div>
+      {headerDivider && <div className="mb-8">{headerDivider}</div>}
+
       <div className="relative mb-8">
         <Search
           size={18}
@@ -72,7 +82,7 @@ export function GlossaryExplorer() {
         <input
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="Atama qidirish..."
+          placeholder={t.glossary.searchPlaceholder}
           className="w-full rounded-full border border-(--color-hairline) bg-white py-3 pl-11 pr-4 text-sm outline-none focus:border-(--color-teal)"
         />
       </div>
@@ -88,13 +98,13 @@ export function GlossaryExplorer() {
                 : "bg-(--color-teal)/10 text-(--color-teal) hover:bg-(--color-teal)/20"
             }`}
           >
-            {c}
+            {c === "Barchasi" ? t.glossary.all : c}
           </button>
         ))}
       </div>
 
       {grouped.length === 0 && (
-        <p className="text-center text-(--color-slate)/50">Hech narsa topilmadi.</p>
+        <p className="text-center text-(--color-slate)/50">{t.glossary.noResults}</p>
       )}
 
       <div className="flex flex-col gap-8">

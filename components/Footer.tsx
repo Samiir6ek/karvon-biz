@@ -4,35 +4,41 @@ import Link from "next/link";
 import { KarvonLogo } from "./KarvonLogo";
 import { track } from "@/lib/analytics/track";
 import { NewsletterSignup } from "./NewsletterSignup";
+import { useLanguage } from "@/lib/i18n";
 
 export function Footer() {
+  const { t } = useLanguage();
+
   return (
     <footer className="bg-[#0F172A] px-6 py-10 text-slate-300">
       <div className="mx-auto mb-8 flex max-w-6xl justify-center border-b border-white/10 pb-8">
         <div className="w-full max-w-md">
-          <NewsletterSignup source="footer" dark />
+          <NewsletterSignup
+            source="footer"
+            dark
+            title={t.footer.newsletterTitleFooter}
+            description={t.footer.newsletterDescription}
+          />
         </div>
       </div>
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 sm:flex-row">
         <div className="flex flex-col items-center gap-1 sm:items-start">
           <KarvonLogo light />
-          <p className="text-sm text-slate-400">
-            © 2026 Karvon. Barcha huquqlar himoyalangan.
-          </p>
+          <p className="text-sm text-slate-400">© 2026 Karvon. {t.footer.rights}</p>
         </div>
 
         <div className="flex flex-wrap items-center justify-center gap-4 text-sm font-medium text-slate-300">
           <Link href="/library" className="transition-colors hover:text-white">
-            5 Bekat
+            {t.nav.lessons}
           </Link>
           <Link href="/stories" className="transition-colors hover:text-white">
-            Hafta Hikoyasi
+            {t.nav.stories}
           </Link>
           <Link href="/tools" className="transition-colors hover:text-white">
-            Kalkulyatorlar
+            {t.nav.tools}
           </Link>
           <Link href="/glossary" className="transition-colors hover:text-white">
-            Lug‘at
+            {t.nav.glossary}
           </Link>
         </div>
 

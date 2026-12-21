@@ -4,6 +4,7 @@ import { useState } from "react";
 import { CheckCircle2, XCircle, RotateCcw } from "lucide-react";
 import { markQuizPassed } from "@/lib/progress";
 import type { Quiz } from "@/data/quizzes";
+import { useLanguage } from "@/lib/i18n";
 
 const PASS_THRESHOLD = 4;
 
@@ -18,9 +19,18 @@ export function BekatQuiz({
   const [answers, setAnswers] = useState<number[]>([]);
   const [selected, setSelected] = useState<number | null>(null);
   const [finished, setFinished] = useState(false);
+  const { language, t } = useLanguage();
 
-  const question = quiz.questions[step];
-  const total = quiz.questions.length;
+  const translated = language !== "uz" ? quiz.translations?.[language] : undefined;
+  const title = translated?.title ?? quiz.title;
+  const questions = quiz.questions.map((q, i) => ({
+    ...q,
+    prompt: translated?.questions[i]?.prompt ?? q.prompt,
+    options: translated?.questions[i]?.options ?? q.options,
+    explanation: translated?.questions[i]?.explanation ?? q.explanation,
+  }));
+  const question = questions[step];
+  const total = questions.length;
 
   function handleSelect(optionIndex: number) {
     if (selected !== null) return;
@@ -38,7 +48,7 @@ export function BekatQuiz({
     } else {
       setFinished(true);
       const score = nextAnswers.filter(
-        (a, i) => a === quiz.questions[i].correctIndex
+        (a, i) => a === questions[i].correctIndex
       ).length;
       if (score >= PASS_THRESHOLD) {
         markQuizPassed(quiz.trackId, score);
@@ -55,14 +65,14 @@ export function BekatQuiz({
 
   if (finished) {
     const score = answers.filter(
-      (a, i) => a === quiz.questions[i].correctIndex
+      (a, i) => a === questions[i].correctIndex
     ).length;
     const passed = score >= PASS_THRESHOLD;
 
     return (
       <div className="flex flex-col gap-5 rounded-2xl border border-(--color-hairline) bg-white p-6">
         <div className="flex items-center justify-between">
-          <h3 className="font-heading font-bold text-(--color-slate)">{quiz.title}</h3>
+          <h3 className="font-heading font-bold text-(--color-slate)">{title}</h3>
           <span className="rounded-full bg-(--color-amber)/10 px-3 py-1 font-numeric text-sm font-bold text-(--color-amber)">
             {score}/{total}
           </span>
@@ -70,32 +80,29 @@ export function BekatQuiz({
 
         {passed ? (
           <div className="flex flex-col gap-3 rounded-xl bg-(--color-teal)/10 p-4 text-sm text-(--color-teal)">
-            <p className="font-semibold">
-              Tabriklaymiz! Siz sinovdan o‘tdingiz — sertifikat endi ochiq.
-            </p>
+            <p className="font-semibold">{t.quiz.passedTitle}</p>
             <div className="flex flex-wrap gap-3">
               <button
                 onClick={() => onPassed(score)}
                 className="flex w-fit items-center gap-2 rounded-full bg-(--color-teal) px-4 py-2 text-sm font-semibold text-white"
               >
-                <CheckCircle2 size={15} /> Sertifikatni ko‘rish
+                <CheckCircle2 size={15} /> {t.quiz.viewCertificate}
               </button>
               <button
                 onClick={handleRetry}
                 className="flex w-fit items-center gap-2 rounded-full border border-(--color-hairline) bg-white px-4 py-2 text-sm font-semibold text-(--color-slate)"
               >
-                <RotateCcw size={15} /> Sinovni qayta topshirish
+                <RotateCcw size={15} /> {t.quiz.retakeQuiz}
               </button>
             </div>
           </div>
         ) : (
           <div className="flex flex-col gap-4">
             <p className="text-sm font-semibold text-(--color-slate)/80">
-              {PASS_THRESHOLD}/{total} dan kam ball — sertifikat uchun qaytadan urinib
-              ko‘ring. Xato javoblar:
+              {PASS_THRESHOLD}/{total} {t.quiz.failedPrefix}
             </p>
             <div className="flex flex-col gap-3">
-              {quiz.questions.map((q, i) =>
+              {questions.map((q, i) =>
                 answers[i] !== q.correctIndex ? (
                   <div
                     key={i}
@@ -111,7 +118,7 @@ export function BekatQuiz({
               onClick={handleRetry}
               className="flex w-fit items-center gap-2 rounded-full bg-(--color-teal) px-4 py-2 text-sm font-semibold text-white"
             >
-              <RotateCcw size={15} /> Qayta urinish
+              <RotateCcw size={15} /> {t.quiz.retry}
             </button>
           </div>
         )}
@@ -122,9 +129,9 @@ export function BekatQuiz({
   return (
     <div className="flex flex-col gap-5 rounded-2xl border border-(--color-hairline) bg-white p-6">
       <div className="flex items-center justify-between">
-        <h3 className="font-heading font-bold text-(--color-slate)">{quiz.title}</h3>
+        <h3 className="font-heading font-bold text-(--color-slate)">{title}</h3>
         <div className="flex gap-1.5">
-          {quiz.questions.map((_, i) => (
+          {questions.map((_, i) => (
             <span
               key={i}
               className={`h-2 w-2 rounded-full ${
@@ -181,7 +188,7 @@ export function BekatQuiz({
             onClick={handleNext}
             className="flex w-fit items-center gap-2 rounded-full bg-(--color-teal) px-4 py-2 text-sm font-semibold text-white"
           >
-            {step + 1 < total ? "Keyingi savol" : "Natijani ko‘rish"}
+            {step + 1 < total ? t.quiz.nextQuestion : t.quiz.seeResult}
           </button>
         </div>
       )}

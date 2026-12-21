@@ -4,8 +4,11 @@ import { useState } from "react";
 import { MoneySlider } from "@/components/ui/MoneySlider";
 import { DonutChart } from "@/components/charts/DonutChart";
 import { formatUzs } from "@/lib/format";
+import { useLanguage } from "@/lib/i18n";
 
 export function BreakEvenCalculator() {
+  const { t } = useLanguage();
+  const c = t.calculators.breakEven;
   const [rent, setRent] = useState(6000000);
   const [salaries, setSalaries] = useState(9000000);
   const [sellingPrice, setSellingPrice] = useState(35000);
@@ -21,7 +24,7 @@ export function BreakEvenCalculator() {
     <div className="grid gap-8 sm:grid-cols-2">
       <div className="flex flex-col gap-6">
         <MoneySlider
-          label="Oylik ijara (Rent)"
+          label={c.rent}
           value={rent}
           min={0}
           max={30000000}
@@ -29,7 +32,7 @@ export function BreakEvenCalculator() {
           onChange={setRent}
         />
         <MoneySlider
-          label="Oylik maoshlar (Fixed Salaries)"
+          label={c.salaries}
           value={salaries}
           min={0}
           max={50000000}
@@ -37,7 +40,7 @@ export function BreakEvenCalculator() {
           onChange={setSalaries}
         />
         <MoneySlider
-          label="Sotish narxi (birlik uchun)"
+          label={c.sellingPrice}
           value={sellingPrice}
           min={5000}
           max={150000}
@@ -45,7 +48,7 @@ export function BreakEvenCalculator() {
           onChange={setSellingPrice}
         />
         <MoneySlider
-          label="O‘zgaruvchan xarajat (birlik uchun)"
+          label={c.variableCost}
           value={variableCost}
           min={1000}
           max={100000}
@@ -57,15 +60,15 @@ export function BreakEvenCalculator() {
       <div className="flex flex-col gap-4">
         <div className="grid grid-cols-2 gap-3">
           <div className="rounded-xl bg-(--color-teal)/10 p-3">
-            <p className="text-xs font-semibold text-(--color-teal)">Oylik zararsizlik</p>
+            <p className="text-xs font-semibold text-(--color-teal)">{c.monthlyBreakEven}</p>
             <p className="font-numeric text-lg font-bold text-(--color-teal)">
-              {formatUzs(breakEvenUnitsMonth)} dona
+              {formatUzs(breakEvenUnitsMonth)} {c.units}
             </p>
           </div>
           <div className="rounded-xl bg-(--color-amber)/10 p-3">
-            <p className="text-xs font-semibold text-(--color-amber)">Kunlik zararsizlik</p>
+            <p className="text-xs font-semibold text-(--color-amber)">{c.dailyBreakEven}</p>
             <p className="font-numeric text-lg font-bold text-(--color-amber)">
-              {formatUzs(breakEvenUnitsDay)} dona
+              {formatUzs(breakEvenUnitsDay)} {c.units}
             </p>
           </div>
         </div>
@@ -74,9 +77,9 @@ export function BreakEvenCalculator() {
           <DonutChart
             centerLabel={`${formatUzs(contribution || 0)} so‘m`}
             data={[
-              { label: "Doimiy xarajat (Fixed)", value: fixedCosts, color: "#D97706" },
+              { label: c.fixedCosts, value: fixedCosts, color: "#D97706" },
               {
-                label: "Zararsizlik daromadi",
+                label: c.breakEvenRevenue,
                 value: Math.max(breakEvenRevenue - fixedCosts, 0),
                 color: "#0E7490",
               },
@@ -86,8 +89,8 @@ export function BreakEvenCalculator() {
 
         <p className="rounded-xl bg-(--color-sand) p-3 text-xs text-(--color-slate)/70">
           {contribution <= 0
-            ? "Diqqat: sotish narxi o‘zgaruvchan xarajatdan past — hech qachon zararsizlikka chiqa olmaysiz."
-            : `Har bir dona sotilganda ${formatUzs(contribution)} so‘m contribution to‘planadi. Doimiy xarajatlarni qoplash uchun oyiga kamida ${formatUzs(breakEvenUnitsMonth)} dona sotishingiz kerak.`}
+            ? c.feedbackImpossible
+            : c.feedbackTemplate(formatUzs(contribution), formatUzs(breakEvenUnitsMonth))}
         </p>
       </div>
     </div>
