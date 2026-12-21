@@ -2,25 +2,62 @@
 
 import { useState } from "react";
 import { formatUzs } from "@/lib/format";
+import { useLanguage, type Language } from "@/lib/i18n";
 
 type ProductType = "elastic" | "inelastic";
 
-const PRODUCTS: Record<
-  ProductType,
-  { label: string; sensitivity: number }
-> = {
-  elastic: { label: "Oddiy Kofe / Fast-Food (Elastic)", sensitivity: 1.75 },
-  inelastic: { label: "Kundalik Oziq-ovqat / Dori (Inelastic)", sensitivity: 0.25 },
+const SENSITIVITY: Record<ProductType, number> = { elastic: 1.75, inelastic: 0.25 };
+
+const PRODUCT_LABELS: Record<Language, Record<ProductType, string>> = {
+  uz: { elastic: "Oddiy Kofe / Fast-Food (Elastic)", inelastic: "Kundalik Oziq-ovqat / Dori (Inelastic)" },
+  ru: { elastic: "Обычный кофе / Фастфуд (Elastic)", inelastic: "Товары первой необходимости / Лекарства (Inelastic)" },
+  en: { elastic: "Regular Coffee / Fast Food (Elastic)", inelastic: "Daily Essentials / Medicine (Inelastic)" },
+};
+
+const TEXT = {
+  uz: {
+    prompt: "Narxni o‘zgartirsangiz, tushumingiz ko‘payadimi yoki kamayadimi?",
+    priceChange: "Narx o‘zgarishi",
+    newPrice: "Yangi narx",
+    customers: "Mijozlar soni",
+    peopleSuffix: "kishi",
+    newRevenue: "Yangi tushum",
+    vsBase: (base: string) => `(boshlang‘ich ${base} so‘mga nisbatan)`,
+    currency: "so‘m",
+  },
+  ru: {
+    prompt: "Если изменить цену, выручка вырастет или упадёт?",
+    priceChange: "Изменение цены",
+    newPrice: "Новая цена",
+    customers: "Число клиентов",
+    peopleSuffix: "чел.",
+    newRevenue: "Новая выручка",
+    vsBase: (base: string) => `(по сравнению с начальными ${base} сум)`,
+    currency: "сум",
+  },
+  en: {
+    prompt: "If you change the price, does your revenue go up or down?",
+    priceChange: "Price change",
+    newPrice: "New price",
+    customers: "Number of customers",
+    peopleSuffix: "people",
+    newRevenue: "New revenue",
+    vsBase: (base: string) => `(vs. the original ${base} UZS)`,
+    currency: "UZS",
+  },
 };
 
 const BASE_CUSTOMERS = 1000;
 const BASE_PRICE = 25000;
 
 export function PedSimulator() {
+  const { language } = useLanguage();
+  const c = TEXT[language];
+  const labels = PRODUCT_LABELS[language];
   const [product, setProduct] = useState<ProductType>("elastic");
   const [priceChange, setPriceChange] = useState(20);
 
-  const sensitivity = PRODUCTS[product].sensitivity;
+  const sensitivity = SENSITIVITY[product];
   const newPrice = BASE_PRICE * (1 + priceChange / 100);
   const demandChangePct = -priceChange * sensitivity;
   const newCustomers = Math.max(0, Math.round(BASE_CUSTOMERS * (1 + demandChangePct / 100)));
@@ -30,12 +67,10 @@ export function PedSimulator() {
 
   return (
     <div className="flex flex-col gap-6">
-      <p className="text-sm font-medium text-(--color-slate)/70">
-        Narxni o‘zgartirsangiz, tushumingiz ko‘payadimi yoki kamayadimi?
-      </p>
+      <p className="text-sm font-medium text-(--color-slate)/70">{c.prompt}</p>
 
       <div className="flex gap-2">
-        {(Object.keys(PRODUCTS) as ProductType[]).map((key) => (
+        {(Object.keys(SENSITIVITY) as ProductType[]).map((key) => (
           <button
             key={key}
             onClick={() => setProduct(key)}
@@ -45,16 +80,14 @@ export function PedSimulator() {
                 : "border-(--color-hairline) bg-white text-(--color-slate)/70 hover:border-(--color-teal)/30"
             }`}
           >
-            {PRODUCTS[key].label}
+            {labels[key]}
           </button>
         ))}
       </div>
 
       <div>
         <div className="mb-2 flex items-baseline justify-between">
-          <label className="text-sm font-medium text-(--color-slate)/80">
-            Narx o‘zgarishi
-          </label>
+          <label className="text-sm font-medium text-(--color-slate)/80">{c.priceChange}</label>
           <span className="font-numeric text-sm font-bold text-(--color-teal)">
             {priceChange > 0 ? "+" : ""}
             {priceChange}%
@@ -73,15 +106,15 @@ export function PedSimulator() {
 
       <div className="grid grid-cols-2 gap-3">
         <div className="rounded-xl bg-(--color-sand) p-3">
-          <p className="text-xs font-semibold text-(--color-slate)/50">Yangi narx</p>
+          <p className="text-xs font-semibold text-(--color-slate)/50">{c.newPrice}</p>
           <p className="font-numeric text-sm font-bold text-(--color-slate)">
-            {formatUzs(newPrice)} so‘m
+            {formatUzs(newPrice)} {c.currency}
           </p>
         </div>
         <div className="rounded-xl bg-(--color-sand) p-3">
-          <p className="text-xs font-semibold text-(--color-slate)/50">Mijozlar soni</p>
+          <p className="text-xs font-semibold text-(--color-slate)/50">{c.customers}</p>
           <p className="font-numeric text-sm font-bold text-(--color-slate)">
-            {formatUzs(newCustomers)} kishi
+            {formatUzs(newCustomers)} {c.peopleSuffix}
           </p>
         </div>
       </div>
@@ -92,16 +125,16 @@ export function PedSimulator() {
         <p
           className={`text-xs font-semibold ${revenueDelta >= 0 ? "text-(--color-teal)" : "text-red-600"}`}
         >
-          Yangi tushum
+          {c.newRevenue}
         </p>
         <p
           className={`font-numeric text-xl font-bold ${revenueDelta >= 0 ? "text-(--color-teal)" : "text-red-600"}`}
         >
-          {formatUzs(newRevenue)} so‘m
+          {formatUzs(newRevenue)} {c.currency}
         </p>
         <p className="mt-1 text-xs text-(--color-slate)/60">
           {revenueDelta >= 0 ? "+" : ""}
-          {formatUzs(revenueDelta)} so‘m (boshlang‘ich {formatUzs(baseRevenue)} so‘mga nisbatan)
+          {formatUzs(revenueDelta)} {c.currency} {c.vsBase(formatUzs(baseRevenue))}
         </p>
       </div>
     </div>

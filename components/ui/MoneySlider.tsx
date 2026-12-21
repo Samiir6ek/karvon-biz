@@ -1,6 +1,9 @@
 "use client";
 
 import { formatUzs } from "@/lib/format";
+import { useLanguage } from "@/lib/i18n";
+
+const DEFAULT_CURRENCY = { uz: "so‘m", ru: "сум", en: "UZS" };
 
 export function MoneySlider({
   label,
@@ -9,7 +12,7 @@ export function MoneySlider({
   max,
   step,
   onChange,
-  suffix = "so‘m",
+  suffix,
 }: {
   label: string;
   value: number;
@@ -19,6 +22,9 @@ export function MoneySlider({
   onChange: (v: number) => void;
   suffix?: string;
 }) {
+  const { language } = useLanguage();
+  const resolvedSuffix = suffix ?? DEFAULT_CURRENCY[language];
+
   return (
     <div>
       <div className="mb-2 flex items-baseline justify-between">
@@ -26,7 +32,7 @@ export function MoneySlider({
           {label}
         </label>
         <span className="font-numeric text-sm font-bold text-(--color-teal)">
-          {formatUzs(value)} {suffix}
+          {formatUzs(value)} {resolvedSuffix}
         </span>
       </div>
       <input

@@ -2,6 +2,13 @@
 
 import { useState } from "react";
 import { ChevronDown, GraduationCap } from "lucide-react";
+import { useLanguage } from "@/lib/i18n";
+
+const TITLE = {
+  uz: "A-Level & IB Pro Box — Xalqaro imtihon formulalari",
+  ru: "A-Level и IB Pro Box — международные экзаменационные формулы",
+  en: "A-Level & IB Pro Box — International exam formulas",
+};
 
 export function ProBox({
   heading,
@@ -11,6 +18,7 @@ export function ProBox({
   bullets: { term: string; body: string }[];
 }) {
   const [open, setOpen] = useState(false);
+  const { language } = useLanguage();
 
   return (
     <div className="overflow-hidden rounded-xl border border-(--color-hairline) bg-white">
@@ -21,7 +29,7 @@ export function ProBox({
       >
         <span className="flex items-center gap-2 font-heading text-sm font-bold text-(--color-slate)">
           <GraduationCap size={18} className="text-(--color-amber)" />
-          A-Level &amp; IB Pro Box — Xalqaro imtihon formulalari
+          {TITLE[language]}
         </span>
         <ChevronDown
           size={18}

@@ -4,16 +4,56 @@ import { useId, useState } from "react";
 import { Mail, CheckCircle2 } from "lucide-react";
 import { track } from "@/lib/analytics/track";
 import type { SUBSCRIBE_SOURCES } from "@/lib/subscribe/schema";
+import { useLanguage } from "@/lib/i18n";
 
 type Source = (typeof SUBSCRIBE_SOURCES)[number];
 
 type Status = "idle" | "loading" | "success" | "duplicate" | "error";
 
+const TEXT = {
+  uz: {
+    defaultTitle: "Yangiliklardan xabardor bo‘ling",
+    defaultDescription: "Yangi darslar va foydali maqolalar haqida birinchilardan bo‘lib bilib oling.",
+    emailPlaceholder: "email@misol.uz",
+    namePlaceholder: "Ismingiz (ixtiyoriy)",
+    consent: "Karvon yangiliklarini emailga olishga roziman",
+    sending: "Yuborilmoqda...",
+    subscribe: "Obuna bo‘lish",
+    success: "Rahmat! Obuna bo‘ldingiz.",
+    duplicate: "Bu email allaqachon obuna bo‘lgan.",
+    error: "Xatolik yuz berdi. Birozdan so‘ng qayta urinib ko‘ring.",
+  },
+  ru: {
+    defaultTitle: "Будьте в курсе новостей",
+    defaultDescription: "Узнавайте первыми о новых уроках и полезных статьях.",
+    emailPlaceholder: "email@example.uz",
+    namePlaceholder: "Ваше имя (необязательно)",
+    consent: "Я согласен(на) получать новости Karvon по email",
+    sending: "Отправка...",
+    subscribe: "Подписаться",
+    success: "Спасибо! Вы подписались.",
+    duplicate: "Этот email уже подписан.",
+    error: "Произошла ошибка. Попробуйте ещё раз чуть позже.",
+  },
+  en: {
+    defaultTitle: "Stay up to date",
+    defaultDescription: "Be the first to know about new lessons and useful articles.",
+    emailPlaceholder: "email@example.com",
+    namePlaceholder: "Your name (optional)",
+    consent: "I agree to receive Karvon news by email",
+    sending: "Sending...",
+    subscribe: "Subscribe",
+    success: "Thanks! You're subscribed.",
+    duplicate: "This email is already subscribed.",
+    error: "Something went wrong. Please try again shortly.",
+  },
+};
+
 export function NewsletterSignup({
   source,
   lessonSlug,
-  title = "Yangiliklardan xabardor bo‘ling",
-  description = "Yangi darslar va foydali maqolalar haqida birinchilardan bo‘lib bilib oling.",
+  title,
+  description,
   dark = false,
 }: {
   source: Source;
@@ -22,6 +62,8 @@ export function NewsletterSignup({
   description?: string;
   dark?: boolean;
 }) {
+  const { language } = useLanguage();
+  const c = TEXT[language];
   const [email, setEmail] = useState("");
   const [name, setName] = useState("");
   const [consent, setConsent] = useState(false);
@@ -59,7 +101,7 @@ export function NewsletterSignup({
         className={`flex items-center gap-2 text-sm font-semibold ${dark ? "text-slate-200" : "text-(--color-teal)"}`}
       >
         <CheckCircle2 size={18} />
-        Rahmat! Obuna bo‘ldingiz.
+        {c.success}
       </div>
     );
   }
@@ -68,10 +110,10 @@ export function NewsletterSignup({
     <form onSubmit={handleSubmit} className="flex flex-col gap-3">
       <div>
         <p className={`text-sm font-bold ${dark ? "text-white" : "text-(--color-slate)"}`}>
-          {title}
+          {title ?? c.defaultTitle}
         </p>
         <p className={`mt-1 text-xs ${dark ? "text-slate-400" : "text-(--color-slate)/60"}`}>
-          {description}
+          {description ?? c.defaultDescription}
         </p>
       </div>
 
@@ -81,7 +123,7 @@ export function NewsletterSignup({
           required
           value={email}
           onChange={(e) => setEmail(e.target.value)}
-          placeholder="email@misol.uz"
+          placeholder={c.emailPlaceholder}
           className={`flex-1 rounded-full border px-4 py-2.5 text-sm outline-none ${
             dark
               ? "border-white/15 bg-white/5 text-white placeholder:text-slate-500 focus:border-white/40"
@@ -92,7 +134,7 @@ export function NewsletterSignup({
           type="text"
           value={name}
           onChange={(e) => setName(e.target.value)}
-          placeholder="Ismingiz (ixtiyoriy)"
+          placeholder={c.namePlaceholder}
           className={`flex-1 rounded-full border px-4 py-2.5 text-sm outline-none ${
             dark
               ? "border-white/15 bg-white/5 text-white placeholder:text-slate-500 focus:border-white/40"
@@ -124,7 +166,7 @@ export function NewsletterSignup({
           onChange={(e) => setConsent(e.target.checked)}
           className="mt-0.5"
         />
-        Karvon yangiliklarini emailga olishga roziman
+        {c.consent}
       </label>
 
       <button
@@ -133,19 +175,13 @@ export function NewsletterSignup({
         className="flex items-center justify-center gap-2 self-start rounded-full bg-(--color-teal) px-5 py-2.5 text-sm font-semibold text-white transition-opacity hover:opacity-90 disabled:opacity-50"
       >
         <Mail size={15} />
-        {status === "loading" ? "Yuborilmoqda..." : "Obuna bo‘lish"}
+        {status === "loading" ? c.sending : c.subscribe}
       </button>
 
       {status === "duplicate" && (
-        <p className="text-xs font-semibold text-(--color-amber)">
-          Bu email allaqachon obuna bo‘lgan.
-        </p>
+        <p className="text-xs font-semibold text-(--color-amber)">{c.duplicate}</p>
       )}
-      {status === "error" && (
-        <p className="text-xs font-semibold text-red-500">
-          Xatolik yuz berdi. Birozdan so‘ng qayta urinib ko‘ring.
-        </p>
-      )}
+      {status === "error" && <p className="text-xs font-semibold text-red-500">{c.error}</p>}
     </form>
   );
 }

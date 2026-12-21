@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { Clock } from "lucide-react";
 import { FallbackLanguageBadge } from "@/components/i18n/FallbackLanguageBadge";
-import type { Lesson, Track } from "@/data/curriculum";
+import { getTrackTitle, type Lesson, type Track } from "@/data/curriculum";
 import type { LessonContent } from "@/content/lessons/schema";
 import { getLessonTranslation } from "@/content/lessons/translations";
 import { matchCompany } from "@/data/companies";
@@ -183,7 +183,7 @@ export function LessonPageContent({
       {/* Bottom nav & completion */}
       <LessonCompletion
         lesson={lesson}
-        trackTitle={track.titleUz}
+        trackTitle={getTrackTitle(track, language)}
         trackSize={track.lessons.length}
         nextHref={nextHref}
         isLastInTrack={isLastInTrack}

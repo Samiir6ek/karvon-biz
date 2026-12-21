@@ -18,6 +18,46 @@ import { BekatQuiz } from "./BekatQuiz";
 import { getQuiz } from "@/data/quizzes";
 import { getTrack } from "@/data/curriculum";
 import type { Lesson } from "@/data/curriculum";
+import { useLanguage } from "@/lib/i18n";
+
+const TEXT = {
+  uz: {
+    progress: (done: number, total: number, title: string) =>
+      `${done}/${total} dars yakunlandi — ${title}`,
+    markDone: "Dars yakunlangan (bekor qilish)",
+    markNotDone: "Darsni yakunlash",
+    takeQuiz: (trackId: number) => `${trackId}-Bekat Sinovini Topshirish`,
+    unlockNext: " (Keyingi bekatni ochish)",
+    nextLesson: "Keyingi darsga o‘tish",
+    backToLibrary: "Kutubxonaga qaytish",
+    newsletterTitle: "Yangi darslardan xabardor bo‘ling",
+    newsletterDescription: "Har bir yangi Bekat chiqqanda emailingizga xabar yuboramiz.",
+  },
+  ru: {
+    progress: (done: number, total: number, title: string) =>
+      `${done}/${total} уроков завершено — ${title}`,
+    markDone: "Урок завершён (отменить)",
+    markNotDone: "Завершить урок",
+    takeQuiz: (trackId: number) => `Пройти тест по ${trackId}-Бекату`,
+    unlockNext: " (открыть следующий Бекат)",
+    nextLesson: "К следующему уроку",
+    backToLibrary: "Вернуться в библиотеку",
+    newsletterTitle: "Узнавайте о новых уроках первыми",
+    newsletterDescription: "Мы напишем вам на почту, как только выйдет новый Бекат.",
+  },
+  en: {
+    progress: (done: number, total: number, title: string) =>
+      `${done}/${total} lessons complete — ${title}`,
+    markDone: "Lesson complete (undo)",
+    markNotDone: "Mark lesson complete",
+    takeQuiz: (trackId: number) => `Take the Bekat ${trackId} Quiz`,
+    unlockNext: " (unlocks the next Bekat)",
+    nextLesson: "Next lesson",
+    backToLibrary: "Back to the library",
+    newsletterTitle: "Stay up to date on new lessons",
+    newsletterDescription: "We'll email you the moment a new Bekat goes live.",
+  },
+};
 
 export function LessonCompletion({
   lesson,
@@ -32,6 +72,8 @@ export function LessonCompletion({
   nextHref: string | null;
   isLastInTrack: boolean;
 }) {
+  const { language } = useLanguage();
+  const c = TEXT[language];
   const completed = useCompletedLessons();
   const [showQuiz, setShowQuiz] = useState(false);
   const [showProof, setShowProof] = useState(false);
@@ -81,7 +123,7 @@ export function LessonCompletion({
         />
       </div>
       <p className="font-numeric text-xs font-semibold text-(--color-slate)/50">
-        {doneInTrack}/{trackSize} dars yakunlandi — {trackTitle}
+        {c.progress(doneInTrack, trackSize, trackTitle)}
       </p>
 
       <div className="flex flex-col gap-3 sm:flex-row">
@@ -90,7 +132,7 @@ export function LessonCompletion({
           className="flex flex-1 items-center justify-center gap-2 rounded-full border border-(--color-hairline) bg-white px-5 py-3 text-sm font-semibold text-(--color-slate) transition-colors hover:border-(--color-teal)/40"
         >
           <CheckCircle2 size={16} className={isDone ? "text-(--color-teal)" : undefined} />
-          {isDone ? "Dars yakunlangan (bekor qilish)" : "Darsni yakunlash"}
+          {isDone ? c.markDone : c.markNotDone}
         </button>
 
         {isLastInTrack ? (
@@ -98,8 +140,8 @@ export function LessonCompletion({
             onClick={handleBekatSinovi}
             className="flex flex-1 items-center justify-center gap-2 rounded-full bg-(--color-amber) px-5 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90"
           >
-            {lesson.trackId}-Bekat Sinovini Topshirish
-            {lesson.trackId < 5 ? " (Keyingi bekatni ochish)" : ""}
+            {c.takeQuiz(lesson.trackId)}
+            {lesson.trackId < 5 ? c.unlockNext : ""}
             <ArrowRight size={15} />
           </button>
         ) : nextHref ? (
@@ -108,7 +150,7 @@ export function LessonCompletion({
             onClick={handleAdvanceClick}
             className="flex flex-1 items-center justify-center gap-2 rounded-full bg-(--color-teal) px-5 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90"
           >
-            Keyingi darsga o‘tish <ArrowRight size={15} />
+            {c.nextLesson} <ArrowRight size={15} />
           </Link>
         ) : (
           <Link
@@ -116,7 +158,7 @@ export function LessonCompletion({
             onClick={handleAdvanceClick}
             className="flex flex-1 items-center justify-center gap-2 rounded-full border border-(--color-hairline) bg-white px-5 py-3 text-sm font-semibold text-(--color-slate)"
           >
-            Kutubxonaga qaytish <ArrowRight size={15} />
+            {c.backToLibrary} <ArrowRight size={15} />
           </Link>
         )}
       </div>
@@ -150,8 +192,8 @@ export function LessonCompletion({
         <NewsletterSignup
           source="lesson"
           lessonSlug={lesson.slug}
-          title="Yangi darslardan xabardor bo‘ling"
-          description="Har bir yangi Bekat chiqqanda emailingizga xabar yuboramiz."
+          title={c.newsletterTitle}
+          description={c.newsletterDescription}
         />
       </div>
     </div>

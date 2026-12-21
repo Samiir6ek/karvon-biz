@@ -2,8 +2,51 @@
 
 import { useState } from "react";
 import { formatUzs } from "@/lib/format";
+import { useLanguage } from "@/lib/i18n";
+
+const TEXT = {
+  uz: {
+    prompt: "Qaysi loyiha matematik jihatdan foydaliroq? (Expected Monetary Value — EMV)",
+    variantA: "A-Variant: Yangi mahsulot (Product Development)",
+    variantB: "B-Variant: Yangi sohaga kirish (Diversification)",
+    costReward: (cost: string, reward: string) => `Xarajat ${cost} | Foyda ${reward}`,
+    successProb: "Muvaffaqiyat ehtimoli",
+    emv: "EMV",
+    currency: "so‘m",
+    betterA:
+      "A-variantning kutilayotgan qiymati yuqoriroq — ehtimollik hisobga olinganda u foydaliroq.",
+    betterB:
+      "B-variantning kutilayotgan qiymati yuqoriroq — mukofot katta bo‘lsa ham, ehtimollik buni oqlaydi.",
+  },
+  ru: {
+    prompt: "Какой проект математически выгоднее? (Ожидаемая денежная стоимость — EMV)",
+    variantA: "Вариант A: Новый продукт (Product Development)",
+    variantB: "Вариант B: Выход в новую отрасль (Diversification)",
+    costReward: (cost: string, reward: string) => `Затраты ${cost} | Выигрыш ${reward}`,
+    successProb: "Вероятность успеха",
+    emv: "EMV",
+    currency: "сум",
+    betterA:
+      "У варианта A выше ожидаемая стоимость — с учётом вероятности он выгоднее.",
+    betterB:
+      "У варианта B выше ожидаемая стоимость — хотя выигрыш больше по риску, вероятность это оправдывает.",
+  },
+  en: {
+    prompt: "Which project is mathematically more profitable? (Expected Monetary Value — EMV)",
+    variantA: "Option A: New product (Product Development)",
+    variantB: "Option B: Entering a new industry (Diversification)",
+    costReward: (cost: string, reward: string) => `Cost ${cost} | Reward ${reward}`,
+    successProb: "Probability of success",
+    emv: "EMV",
+    currency: "UZS",
+    betterA: "Option A has the higher expected value — factoring in probability, it's more profitable.",
+    betterB: "Option B has the higher expected value — even with a bigger payoff at stake, the odds justify it.",
+  },
+};
 
 export function DecisionTreeCalculator() {
+  const { language } = useLanguage();
+  const c = TEXT[language];
   const [probA, setProbA] = useState(70);
   const [probB, setProbB] = useState(30);
 
@@ -17,21 +60,17 @@ export function DecisionTreeCalculator() {
 
   return (
     <div className="flex flex-col gap-6">
-      <p className="text-sm font-medium text-(--color-slate)/70">
-        Qaysi loyiha matematik jihatdan foydaliroq? (Expected Monetary Value — EMV)
-      </p>
+      <p className="text-sm font-medium text-(--color-slate)/70">{c.prompt}</p>
 
       <div className="grid gap-4 sm:grid-cols-2">
         <div className="rounded-xl border border-(--color-hairline) bg-white p-4">
-          <p className="text-xs font-semibold text-(--color-slate)/60">
-            A-Variant: Yangi mahsulot (Product Development)
-          </p>
+          <p className="text-xs font-semibold text-(--color-slate)/60">{c.variantA}</p>
           <p className="mt-1 text-[11px] text-(--color-slate)/50">
-            Xarajat {formatUzs(cost)} | Foyda {formatUzs(rewardA)}
+            {c.costReward(formatUzs(cost), formatUzs(rewardA))}
           </p>
           <div className="mt-3">
             <div className="mb-1 flex items-baseline justify-between">
-              <span className="text-xs text-(--color-slate)/60">Muvaffaqiyat ehtimoli</span>
+              <span className="text-xs text-(--color-slate)/60">{c.successProb}</span>
               <span className="font-numeric text-sm font-bold text-(--color-teal)">{probA}%</span>
             </div>
             <input
@@ -45,21 +84,19 @@ export function DecisionTreeCalculator() {
             />
           </div>
           <p className="font-numeric mt-3 text-lg font-bold text-(--color-slate)">
-            EMV: {emvA >= 0 ? "+" : ""}
-            {formatUzs(emvA)} so‘m
+            {c.emv}: {emvA >= 0 ? "+" : ""}
+            {formatUzs(emvA)} {c.currency}
           </p>
         </div>
 
         <div className="rounded-xl border border-(--color-hairline) bg-white p-4">
-          <p className="text-xs font-semibold text-(--color-slate)/60">
-            B-Variant: Yangi sohaga kirish (Diversification)
-          </p>
+          <p className="text-xs font-semibold text-(--color-slate)/60">{c.variantB}</p>
           <p className="mt-1 text-[11px] text-(--color-slate)/50">
-            Xarajat {formatUzs(cost)} | Foyda {formatUzs(rewardB)}
+            {c.costReward(formatUzs(cost), formatUzs(rewardB))}
           </p>
           <div className="mt-3">
             <div className="mb-1 flex items-baseline justify-between">
-              <span className="text-xs text-(--color-slate)/60">Muvaffaqiyat ehtimoli</span>
+              <span className="text-xs text-(--color-slate)/60">{c.successProb}</span>
               <span className="font-numeric text-sm font-bold text-(--color-teal)">{probB}%</span>
             </div>
             <input
@@ -73,16 +110,14 @@ export function DecisionTreeCalculator() {
             />
           </div>
           <p className="font-numeric mt-3 text-lg font-bold text-(--color-slate)">
-            EMV: {emvB >= 0 ? "+" : ""}
-            {formatUzs(emvB)} so‘m
+            {c.emv}: {emvB >= 0 ? "+" : ""}
+            {formatUzs(emvB)} {c.currency}
           </p>
         </div>
       </div>
 
       <p className="rounded-xl bg-(--color-amber)/10 p-3 text-xs text-(--color-amber)">
-        {better === "A"
-          ? "A-variantning kutilayotgan qiymati yuqoriroq — ehtimollik hisobga olinganda u foydaliroq."
-          : "B-variantning kutilayotgan qiymati yuqoriroq — mukofot katta bo‘lsa ham, ehtimollik buni oqlaydi."}
+        {better === "A" ? c.betterA : c.betterB}
       </p>
     </div>
   );

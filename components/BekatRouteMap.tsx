@@ -2,12 +2,20 @@
 
 import Link from "next/link";
 import { CheckCircle2, Lock } from "lucide-react";
-import { tracks, getTrackQuizHref } from "@/data/curriculum";
+import { tracks, getTrackQuizHref, getTrackTitle, getTrackDescription } from "@/data/curriculum";
 import type { Track } from "@/data/curriculum";
 import { trackCompletionCount } from "@/lib/progress";
 import { useCompletedLessons, useBekatLocked } from "@/lib/useProgress";
+import { useLanguage } from "@/lib/i18n";
+
+const LOCKED_NOTE = {
+  uz: "Oldingi bekat sinovidan o‘ting",
+  ru: "Пройдите тест предыдущего Беката",
+  en: "Pass the previous Bekat's quiz",
+};
 
 function BekatCard({ track }: { track: Track }) {
+  const { language } = useLanguage();
   const completed = useCompletedLessons();
   const { locked, prevTrackId } = useBekatLocked(track.id);
   const done = trackCompletionCount(completed, track.id);
@@ -32,11 +40,9 @@ function BekatCard({ track }: { track: Track }) {
           <Lock size={14} className="text-(--color-slate)/30" />
         </div>
         <h3 className="font-heading text-base font-bold leading-snug text-(--color-slate)/60">
-          {track.titleUz}
+          {getTrackTitle(track, language)}
         </h3>
-        <p className="text-xs text-(--color-slate)/40">
-          Oldingi bekat sinovidan o‘ting
-        </p>
+        <p className="text-xs text-(--color-slate)/40">{LOCKED_NOTE[language]}</p>
       </Link>
     );
   }
@@ -55,9 +61,9 @@ function BekatCard({ track }: { track: Track }) {
         {isComplete && <CheckCircle2 size={16} className="text-(--color-teal)" />}
       </div>
       <h3 className="font-heading text-base font-bold leading-snug text-(--color-slate)">
-        {track.titleUz}
+        {getTrackTitle(track, language)}
       </h3>
-      <p className="text-xs text-(--color-slate)/50">{track.subtitleEn}</p>
+      <p className="text-xs text-(--color-slate)/50">{getTrackDescription(track, language)}</p>
       <div className="mt-auto">
         <div className="mb-1.5 h-1.5 w-full overflow-hidden rounded-full bg-(--color-hairline)">
           <div

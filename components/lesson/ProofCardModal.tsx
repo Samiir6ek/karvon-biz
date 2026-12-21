@@ -3,7 +3,78 @@
 import { useEffect, useRef, useState } from "react";
 import { X, Download, ArrowRight, RotateCcw, Share2 } from "lucide-react";
 import Link from "next/link";
-import { getTrack } from "@/data/curriculum";
+import { getTrack, getTrackTitle } from "@/data/curriculum";
+import { useLanguage, type Language } from "@/lib/i18n";
+
+const CARD_TEXT: Record<
+  Language,
+  {
+    tagline: string;
+    completed: string;
+    studentPrefix: string;
+    defaultStudent: string;
+    quizLabel: string;
+    resultLabel: (trackId: number, score: number) => string;
+  }
+> = {
+  uz: {
+    tagline: "XALQARO BIZNES TA’LIMI",
+    completed: "MUVAFFAQIYATLI YAKUNLANDI",
+    studentPrefix: "TALABA",
+    defaultStudent: "Karvon o‘quvchisi",
+    quizLabel: "BEKAT SINOVI",
+    resultLabel: (trackId, score) => `${trackId} / 5 BEKAT  •  ${score}/5 NATIJA`,
+  },
+  ru: {
+    tagline: "МЕЖДУНАРОДНОЕ БИЗНЕС-ОБРАЗОВАНИЕ",
+    completed: "УСПЕШНО ЗАВЕРШЕНО",
+    studentPrefix: "УЧЕНИК",
+    defaultStudent: "Ученик Karvon",
+    quizLabel: "ТЕСТ ПО БЕКАТУ",
+    resultLabel: (trackId, score) => `${trackId} / 5 БЕКАТ  •  ${score}/5 РЕЗУЛЬТАТ`,
+  },
+  en: {
+    tagline: "INTERNATIONAL BUSINESS EDUCATION",
+    completed: "SUCCESSFULLY COMPLETED",
+    studentPrefix: "STUDENT",
+    defaultStudent: "Karvon student",
+    quizLabel: "BEKAT QUIZ",
+    resultLabel: (trackId, score) => `${trackId} / 5 BEKAT  •  ${score}/5 SCORE`,
+  },
+};
+
+const MODAL_TEXT = {
+  uz: {
+    heading: (trackId: number) => `Tabriklaymiz! ${trackId}-Bekat yakunlandi 🎉`,
+    close: "Yopish",
+    namePlaceholder: "Ismingizni kiriting",
+    download: "Kartani yuklab olish (PNG)",
+    share: "Ulashish",
+    shareFileTitle: "Karvon Bekat Kartasi",
+    retake: "Sinovni qayta topshirish",
+    nextBekat: "Keyingi Bekatga O‘tish",
+  },
+  ru: {
+    heading: (trackId: number) => `Поздравляем! Бекат ${trackId} завершён 🎉`,
+    close: "Закрыть",
+    namePlaceholder: "Введите ваше имя",
+    download: "Скачать карточку (PNG)",
+    share: "Поделиться",
+    shareFileTitle: "Карточка Беката Karvon",
+    retake: "Пройти тест заново",
+    nextBekat: "Перейти к следующему Бекату",
+  },
+  en: {
+    heading: (trackId: number) => `Congratulations! Bekat ${trackId} is complete 🎉`,
+    close: "Close",
+    namePlaceholder: "Enter your name",
+    download: "Download card (PNG)",
+    share: "Share",
+    shareFileTitle: "Karvon Bekat Card",
+    retake: "Retake the quiz",
+    nextBekat: "Go to the next Bekat",
+  },
+};
 
 // Single fixed coordinate system shared by the on-screen preview and the
 // PNG exporter, so every element scales identically regardless of modal width.
@@ -275,10 +346,11 @@ async function loadSvgImage(markup: string, key: string): Promise<HTMLImageEleme
 
 async function drawProofCard(
   ctx: CanvasRenderingContext2D,
-  opts: { trackId: number; title: string; score: number; name: string }
+  opts: { trackId: number; title: string; score: number; name: string; language: Language }
 ) {
   await document.fonts.ready;
-  const { trackId, title, score, name } = opts;
+  const { trackId, title, score, name, language } = opts;
+  const t = CARD_TEXT[language];
   const bekatLabel = String(trackId).padStart(2, "0");
   const [logoImg, girihImg] = await Promise.all([
     loadSvgImage(logoSvgMarkup(), "logo-light"),
@@ -354,11 +426,11 @@ async function drawProofCard(
 
   ctx.fillStyle = TEXT_SUBTLE;
   ctx.font = `600 24px ${BODY_FONT}`;
-  drawTrackedText(ctx, "XALQARO BIZNES TA’LIMI", iconX + iconW + 28, iconY + 128, 3, "left");
+  drawTrackedText(ctx, t.tagline, iconX + iconW + 28, iconY + 128, 3, "left");
 
   ctx.fillStyle = GOLD;
   ctx.font = `700 24px ${BODY_FONT}`;
-  drawTrackedText(ctx, "MUVAFFAQIYATLI YAKUNLANDI", contentLeft, 480, 4, "left");
+  drawTrackedText(ctx, t.completed, contentLeft, 480, 4, "left");
 
   ctx.fillStyle = "#FFFFFF";
   ctx.font = `800 68px ${HEADING_FONT}`;
@@ -371,7 +443,7 @@ async function drawProofCard(
 
   drawNamePlate(
     ctx,
-    `TALABA: ${(name.trim() || "Karvon o‘quvchisi").toUpperCase()}`,
+    `${t.studentPrefix}: ${(name.trim() || t.defaultStudent).toUpperCase()}`,
     contentLeft,
     740,
     780,
@@ -382,7 +454,7 @@ async function drawProofCard(
   // --- Right column (centered at x = 1230) ---
   ctx.fillStyle = TEXT_META;
   ctx.font = `600 24px ${BODY_FONT}`;
-  drawTrackedText(ctx, `BEKAT SINOVI  •  ${bekatLabel} / 05`, rightColCx, 135, 4, "center");
+  drawTrackedText(ctx, `${t.quizLabel}  •  ${bekatLabel} / 05`, rightColCx, 135, 4, "center");
 
   const medallionSize = 440;
   ctx.drawImage(
@@ -400,7 +472,7 @@ async function drawProofCard(
   ctx.font = `600 24px ${BODY_FONT}`;
   drawTrackedText(
     ctx,
-    `${trackId} / 5 BEKAT  •  ${score}/5 NATIJA`,
+    t.resultLabel(trackId, score),
     rightColCx,
     medallionBottom + 40 + 14 + 32,
     1.5,
@@ -524,10 +596,14 @@ export function ProofCardModal({
   onRetake?: () => void;
   nextTrackHref?: string;
 }) {
+  const { language } = useLanguage();
+  const t = CARD_TEXT[language];
+  const m = MODAL_TEXT[language];
   const [name, setName] = useState("");
   const [sharing, setSharing] = useState(false);
   const exportCanvasRef = useRef<HTMLCanvasElement | null>(null);
-  const title = getTrack(trackId)?.titleUz ?? trackTitle;
+  const trackObj = getTrack(trackId);
+  const title = trackObj ? getTrackTitle(trackObj, language) : trackTitle;
   const bekatLabel = String(trackId).padStart(2, "0");
   const fullTitle = `${trackId}-Bekat: ${toSentenceCase(title)}`;
 
@@ -567,7 +643,7 @@ export function ProofCardModal({
     const canvas = exportCanvasRef.current;
     const ctx = canvas.getContext("2d");
     if (!ctx) return null;
-    await drawProofCard(ctx, { trackId, title, score, name });
+    await drawProofCard(ctx, { trackId, title, score, name, language });
     return new Promise((resolve) => canvas.toBlob((blob) => resolve(blob), "image/png"));
   }
 
@@ -591,7 +667,7 @@ export function ProofCardModal({
       if (navigator.canShare?.({ files: [file] })) {
         await navigator.share({
           files: [file],
-          title: "Karvon Bekat Kartasi",
+          title: m.shareFileTitle,
         });
       } else {
         await handleDownload();
@@ -611,9 +687,9 @@ export function ProofCardModal({
       <div className="w-full max-w-lg rounded-2xl bg-white p-5">
         <div className="mb-4 flex items-center justify-between">
           <h3 className="font-heading font-bold text-(--color-slate)">
-            Tabriklaymiz! {trackId}-Bekat yakunlandi 🎉
+            {m.heading(trackId)}
           </h3>
-          <button onClick={onClose} aria-label="Yopish">
+          <button onClick={onClose} aria-label={m.close}>
             <X size={20} className="text-(--color-slate)/50" />
           </button>
         </div>
@@ -695,10 +771,10 @@ export function ProofCardModal({
             karvon
           </text>
           <text x={248} y={238} fontFamily={BODY_FONT} fontWeight={600} fontSize={24} fill={TEXT_SUBTLE} style={{ letterSpacing: "3px" }}>
-            XALQARO BIZNES TA’LIMI
+            {t.tagline}
           </text>
           <text x={96} y={480} fontFamily={BODY_FONT} fontWeight={700} fontSize={24} fill={GOLD} style={{ letterSpacing: "4px" }}>
-            MUVAFFAQIYATLI YAKUNLANDI
+            {t.completed}
           </text>
           {titleLines.map((line, i) => (
             <text key={i} x={96} y={600 + i * 78.2} fontFamily={HEADING_FONT} fontWeight={800} fontSize={68} fill="#FFFFFF">
@@ -711,7 +787,7 @@ export function ProofCardModal({
           <rect x={-7} y={-7} width={14} height={14} transform="translate(96 818) rotate(45)" fill={BRASS} />
           <rect x={-7} y={-7} width={14} height={14} transform="translate(836 818) rotate(45)" fill={BRASS} />
           <text x={132} y={819} dominantBaseline="middle" fontFamily={BODY_FONT} fontWeight={700} fontSize={25} fill="#FFFFFF">
-            TALABA: {(name.trim() || "Karvon o‘quvchisi").toUpperCase()}
+            {t.studentPrefix}: {(name.trim() || t.defaultStudent).toUpperCase()}
           </text>
 
           {/* Right column, centered at x = 1230 */}
@@ -725,7 +801,7 @@ export function ProofCardModal({
             fill={TEXT_META}
             style={{ letterSpacing: "4px" }}
           >
-            BEKAT SINOVI &#8226; {bekatLabel} / 05
+            {t.quizLabel} &#8226; {bekatLabel} / 05
           </text>
 
           <svg x={1010} y={225} width={440} height={440} viewBox="0 0 240 240" fill="none">
@@ -754,7 +830,7 @@ export function ProofCardModal({
             fill={TEXT_META}
             style={{ letterSpacing: "1.5px" }}
           >
-            {trackId} / 5 BEKAT &#8226; {score}/5 NATIJA
+            {t.resultLabel(trackId, score)}
           </text>
 
           <g>
@@ -794,7 +870,7 @@ export function ProofCardModal({
         <input
           value={name}
           onChange={(e) => setName(e.target.value)}
-          placeholder="Ismingizni kiriting"
+          placeholder={m.namePlaceholder}
           className="mb-3 w-full rounded-full border border-(--color-hairline) px-4 py-2 text-sm outline-none focus:border-(--color-teal)"
         />
 
@@ -803,7 +879,7 @@ export function ProofCardModal({
             onClick={handleDownload}
             className="flex flex-1 items-center justify-center gap-2 rounded-full bg-(--color-teal) px-4 py-2.5 text-sm font-semibold text-white"
           >
-            <Download size={16} /> Kartani yuklab olish (PNG)
+            <Download size={16} /> {m.download}
           </button>
           {canShareFiles && (
             <button
@@ -811,7 +887,7 @@ export function ProofCardModal({
               disabled={sharing}
               className="flex flex-1 items-center justify-center gap-2 rounded-full border border-(--color-hairline) px-4 py-2.5 text-sm font-semibold text-(--color-slate) hover:border-(--color-teal)/40 disabled:opacity-60"
             >
-              <Share2 size={15} /> Ulashish
+              <Share2 size={15} /> {m.share}
             </button>
           )}
         </div>
@@ -821,7 +897,7 @@ export function ProofCardModal({
             onClick={onRetake}
             className="mt-2 flex w-full items-center justify-center gap-2 rounded-full border border-(--color-hairline) px-4 py-2.5 text-sm font-semibold text-(--color-slate) hover:border-(--color-teal)/40"
           >
-            <RotateCcw size={15} /> Sinovni qayta topshirish
+            <RotateCcw size={15} /> {m.retake}
           </button>
         )}
 
@@ -831,7 +907,7 @@ export function ProofCardModal({
             onClick={onClose}
             className="mt-2 flex w-full items-center justify-center gap-2 rounded-full border border-(--color-hairline) px-4 py-2.5 text-sm font-semibold text-(--color-slate) hover:border-(--color-teal)/40"
           >
-            Keyingi Bekatga O‘tish <ArrowRight size={15} />
+            {m.nextBekat} <ArrowRight size={15} />
           </Link>
         )}
       </div>
