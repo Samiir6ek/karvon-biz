@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowLeft, BookOpen } from "lucide-react";
 import { getCompanyStory } from "@/data/companyStories";
 import { EventOnMount } from "@/components/analytics/EventOnMount";
+import { FallbackLanguageBadge } from "@/components/i18n/FallbackLanguageBadge";
 
 export default async function CompanyStoryPage({
   params,
@@ -22,6 +23,8 @@ export default async function CompanyStoryPage({
       >
         <ArrowLeft size={15} /> Hafta Hikoyasi
       </Link>
+
+      <FallbackLanguageBadge className="mb-6" />
 
       <div className="flex flex-wrap items-center gap-2">
         <span className="inline-flex items-center rounded-full bg-(--color-amber)/15 px-3 py-1 text-xs font-bold tracking-wide text-(--color-amber)">

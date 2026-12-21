@@ -4,11 +4,13 @@ import Link from "next/link";
 import { Lock, CheckCircle2, ChevronRight } from "lucide-react";
 import { Pill } from "@/components/ui/Pill";
 import { useBekatLocked } from "@/lib/useProgress";
-import { getTrackQuizHref } from "@/data/curriculum";
+import { getTrackQuizHref, getLessonTitle } from "@/data/curriculum";
 import type { Track } from "@/data/curriculum";
+import { useLanguage } from "@/lib/i18n";
 
 export function TrackLessonsPanel({ track }: { track: Track }) {
   const { locked, prevTrackId } = useBekatLocked(track.id);
+  const { language } = useLanguage();
 
   if (locked) {
     const quizHref = prevTrackId ? getTrackQuizHref(prevTrackId) : "/library";
@@ -42,7 +44,7 @@ export function TrackLessonsPanel({ track }: { track: Track }) {
             <CheckCircle2 size={18} className="shrink-0 text-(--color-teal)" />
             <div className="flex-1">
               <p className="font-medium text-(--color-slate)">
-                {lesson.id}. {lesson.title}
+                {lesson.id}. {getLessonTitle(lesson, language)}
               </p>
               <p className="mt-0.5 text-xs text-(--color-slate)/50">
                 {lesson.companies.join(" · ")} — {lesson.syllabus}
@@ -55,7 +57,7 @@ export function TrackLessonsPanel({ track }: { track: Track }) {
             <Lock size={18} className="shrink-0 text-(--color-slate)/30" />
             <div className="flex-1">
               <p className="font-medium text-(--color-slate)/70">
-                {lesson.id}. {lesson.title}
+                {lesson.id}. {getLessonTitle(lesson, language)}
               </p>
               <p className="mt-0.5 text-xs text-(--color-slate)/40">
                 {lesson.companies.join(" · ")} — {lesson.syllabus}

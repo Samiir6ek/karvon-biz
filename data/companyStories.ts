@@ -20,6 +20,12 @@ export type StorySection = {
   glossary?: GlossaryCallout;
 };
 
+export type StoryTranslation = {
+  title: string;
+  subtitle: string;
+  content: string[];
+};
+
 export type CompanyStory = {
   issueNumber: number;
   slug: string;
@@ -32,6 +38,10 @@ export type CompanyStory = {
   timeline: TimelineEntry[];
   sections: StorySection[];
   publishedAt: string;
+  translations?: {
+    ru?: StoryTranslation;
+    en?: StoryTranslation;
+  };
 };
 
 export const companyStories: CompanyStory[] = [

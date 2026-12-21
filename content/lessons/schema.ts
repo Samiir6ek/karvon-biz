@@ -45,6 +45,25 @@ export type SandboxConfig =
   | { type: "fx-stress-test" }
   | { type: "ceo-turnaround" };
 
+export type LessonKeyTerm = {
+  term: string;
+  definition: string;
+};
+
+/**
+ * A condensed, independent translation of a lesson — used when the reader's
+ * language isn't Uzbek. Intentionally simpler than LessonContent's rich
+ * `sections`/`sandbox`/`proBox` structure: a summary + plain paragraphs +
+ * key terms is enough to teach the lesson's core ideas in another language
+ * without having to transcribe every Uzbek section 1:1.
+ */
+export type LessonContentTranslation = {
+  title: string;
+  summary: string;
+  content: string[];
+  keyTerms: LessonKeyTerm[];
+};
+
 export type LessonContent = {
   lessonId: string;
   hook: string[];

@@ -1,3 +1,7 @@
+export type LessonTranslation = {
+  title: string;
+};
+
 export type Lesson = {
   id: string;
   trackId: number;
@@ -9,6 +13,15 @@ export type Lesson = {
   published: boolean;
   readingTime?: string;
   youtubeId?: string;
+  translations?: {
+    ru?: LessonTranslation;
+    en?: LessonTranslation;
+  };
+};
+
+export type TrackTranslation = {
+  title: string;
+  description: string;
 };
 
 export type Track = {
@@ -16,13 +29,42 @@ export type Track = {
   titleUz: string;
   subtitleEn: string;
   lessons: Lesson[];
+  translations?: {
+    ru?: TrackTranslation;
+    en?: TrackTranslation;
+  };
 };
+
+export function getLessonTitle(lesson: Lesson, language: "uz" | "ru" | "en"): string {
+  if (language === "uz") return lesson.title;
+  return lesson.translations?.[language]?.title ?? lesson.title;
+}
+
+export function getTrackTitle(track: Track, language: "uz" | "ru" | "en"): string {
+  if (language === "uz") return track.titleUz;
+  return track.translations?.[language]?.title ?? track.titleUz;
+}
+
+export function getTrackDescription(track: Track, language: "uz" | "ru" | "en"): string {
+  if (language === "uz") return track.subtitleEn;
+  return track.translations?.[language]?.description ?? track.subtitleEn;
+}
 
 export const tracks: Track[] = [
   {
     id: 1,
     titleUz: "Biznes va uning muhiti",
     subtitleEn: "Biznes va uning muhiti",
+    translations: {
+      ru: {
+        title: "Бизнес и его среда",
+        description: "Добавленная стоимость, бизнес-модели, поиск клиентов и правовые формы",
+      },
+      en: {
+        title: "Business and its Environment",
+        description: "Added value, business models, customer discovery, and legal structures",
+      },
+    },
     lessons: [
       {
         id: "1.1",
@@ -35,6 +77,14 @@ export const tracks: Track[] = [
         syllabus: "Cambridge 9609 1.1.3 / IB 1.1",
         published: true,
         readingTime: "4 daqiqa",
+        translations: {
+          ru: {
+            title: "Как обычная кондитерская превращает муку за 5 000 сум в торт за 25 000 сум?",
+          },
+          en: {
+            title: "How does an ordinary bakery turn 5,000 UZS of flour into a 25,000 UZS cake?",
+          },
+        },
       },
       {
         id: "1.2",
@@ -52,6 +102,14 @@ export const tracks: Track[] = [
         syllabus: "Cambridge 1.1 / IB 1.1",
         published: true,
         readingTime: "4 daqiqa",
+        translations: {
+          ru: {
+            title: "4 денежных двигателя: как на самом деле зарабатывают Korzinka, Netflix и Yandex Go?",
+          },
+          en: {
+            title: "4 Money Engines: how do Korzinka, Netflix, and Yandex Go actually make money?",
+          },
+        },
       },
       {
         id: "1.3",
@@ -68,6 +126,14 @@ export const tracks: Track[] = [
         syllabus: "Lean Startup / YC",
         published: true,
         readingTime: "4 daqiqa",
+        translations: {
+          ru: {
+            title: "Как проверить идею, не потеряв все сбережения?",
+          },
+          en: {
+            title: "How can you test an idea without losing your savings?",
+          },
+        },
       },
       {
         id: "1.4",
@@ -83,6 +149,14 @@ export const tracks: Track[] = [
         syllabus: "Cambridge 1.4-1.5 / IB 1.3-1.4",
         published: true,
         readingTime: "4 daqiqa",
+        translations: {
+          ru: {
+            title: "Кто должен выигрывать, чтобы бизнес выжил?",
+          },
+          en: {
+            title: "Who needs to win for a business to survive?",
+          },
+        },
       },
       {
         id: "1.5",
@@ -98,6 +172,14 @@ export const tracks: Track[] = [
         syllabus: "Cambridge 1.2 / IB 1.2",
         published: true,
         readingTime: "4 daqiqa",
+        translations: {
+          ru: {
+            title: "Оформление бизнеса: когда открывать ИП, а когда ООО?",
+          },
+          en: {
+            title: "Getting legal: when should you register as a sole proprietor vs. an LLC?",
+          },
+        },
       },
     ],
   },
@@ -105,6 +187,16 @@ export const tracks: Track[] = [
     id: 2,
     titleUz: "Pul va Omon Qolish Matematikasi",
     subtitleEn: "Omon qolish matematikasi",
+    translations: {
+      ru: {
+        title: "Деньги и математика выживания",
+        description: "Денежный поток, точка безубыточности, финансовая отчётность и источники финансирования",
+      },
+      en: {
+        title: "Money and the Math of Survival",
+        description: "Cash flow, break-even point, reading financial statements, and sources of finance",
+      },
+    },
     lessons: [
       {
         id: "2.1",
@@ -193,6 +285,16 @@ export const tracks: Track[] = [
     id: 3,
     titleUz: "Mijoz Topish va Narx Sirlari",
     subtitleEn: "Mijozlar va narx siyosati",
+    translations: {
+      ru: {
+        title: "Поиск клиентов и секреты ценообразования",
+        description: "Исследование рынка, стратегии ценообразования, каналы сбыта и жизненный цикл продукта",
+      },
+      en: {
+        title: "Finding Customers and Pricing Secrets",
+        description: "Market research, pricing strategy, distribution channels, and the product life cycle",
+      },
+    },
     lessons: [
       {
         id: "3.1",
@@ -273,6 +375,16 @@ export const tracks: Track[] = [
     id: 4,
     titleUz: "Tizim va Masshtab",
     subtitleEn: "Tizim va masshtab",
+    translations: {
+      ru: {
+        title: "Системы и масштаб",
+        description: "Узкие места в операциях, управление запасами, качество, структура и мотивация",
+      },
+      en: {
+        title: "Systems and Scale",
+        description: "Operational bottlenecks, inventory management, quality, structure, and motivation",
+      },
+    },
     lessons: [
       {
         id: "4.1",
@@ -355,6 +467,16 @@ export const tracks: Track[] = [
     id: 5,
     titleUz: "Raqobat va Katta Strategiya",
     subtitleEn: "Raqobat va strategiya",
+    translations: {
+      ru: {
+        title: "Конкуренция и большая стратегия",
+        description: "Пять сил Портера, конкурентные преимущества, матрица Ансоффа, PESTLE и стратегия CEO",
+      },
+      en: {
+        title: "Competition and Grand Strategy",
+        description: "Porter's Five Forces, competitive moats, the Ansoff Matrix, PESTLE, and CEO-level strategy",
+      },
+    },
     lessons: [
       {
         id: "5.1",
